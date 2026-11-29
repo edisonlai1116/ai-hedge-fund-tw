@@ -1097,9 +1097,9 @@
    "previous_1_month": 32.9
   },
   "cnn_validation": {
-   "n_days": 250,
-   "corr": 0.84,
-   "mean_abs_diff": 8.9
+   "n_days": 249,
+   "corr": 0.85,
+   "mean_abs_diff": 8.7
   },
   "vix": {
    "value": 23.81,
@@ -1526,7 +1526,7 @@
    }
   ]
  },
- "generated_at": "2026-11-29T01:21:13+08:00",
+ "generated_at": "2026-11-29T11:09:03+08:00",
  "strategy": {
   "name": "長線低檔布局 30% ＋ 動能輪動 70%",
   "lookback_days": 126,
@@ -3843,9 +3843,7 @@
       "why": "低檔＋排名中等（Tier B）＋基本面未明顯破壞（TEMPORARY_SHOCK）：可分批、降低部位，不是因為跌很多而買。",
       "tier": "B",
       "drawdown_type": "TEMPORARY_SHOCK",
-      "confirmations": [
-       "CATALYST"
-      ]
+      "confirmations": []
      }
     },
     {
@@ -4723,9 +4721,7 @@
       "why": "價格跌深，但排名偏後（Tier C）：只列低檔觀察，等排名或基本面改善再考慮。",
       "tier": "C",
       "drawdown_type": "TEMPORARY_SHOCK",
-      "confirmations": [
-       "CATALYST"
-      ]
+      "confirmations": []
      }
     },
     {
@@ -5035,7 +5031,8 @@
       "drawdown_type": "TEMPORARY_SHOCK",
       "confirmations": [
        "EARNINGS_ACCELERATION",
-       "FUNDAMENTAL_RECOVERY"
+       "FUNDAMENTAL_RECOVERY",
+       "CATALYST"
       ]
      }
     },
@@ -5911,8 +5908,7 @@
       "drawdown_type": "SPECULATIVE_DE_RATING",
       "confirmations": [
        "EARNINGS_ACCELERATION",
-       "FUNDAMENTAL_RECOVERY",
-       "CATALYST"
+       "FUNDAMENTAL_RECOVERY"
       ]
      }
     },
@@ -8585,12 +8581,6 @@
     "CATALYST"
    ]
   },
-  "AVGO": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "WAIT",
-   "confirmations": []
-  },
   "VRT": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
@@ -8600,6 +8590,12 @@
     "FUNDAMENTAL_RECOVERY",
     "CATALYST"
    ]
+  },
+  "AVGO": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "WAIT",
+   "confirmations": []
   },
   "3324.TWO": {
    "type": "UNKNOWN",
@@ -8637,12 +8633,30 @@
     "FUNDAMENTAL_RECOVERY"
    ]
   },
+  "STX": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "WAIT",
+   "confirmations": [
+    "EARNINGS_ACCELERATION",
+    "FUNDAMENTAL_RECOVERY",
+    "CATALYST"
+   ]
+  },
   "2327.TW": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "WAIT",
    "confirmations": [
     "EARNINGS_ACCELERATION"
+   ]
+  },
+  "5274.TWO": {
+   "type": "FUNDAMENTAL_DISCOUNT",
+   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
+   "status": "WAIT",
+   "confirmations": [
+    "FUNDAMENTAL_RECOVERY"
    ]
   },
   "CDW": {
@@ -8654,23 +8668,6 @@
     "POSITIVE_REVERSAL"
    ]
   },
-  "5274.TWO": {
-   "type": "FUNDAMENTAL_DISCOUNT",
-   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
-   "status": "WAIT",
-   "confirmations": [
-    "FUNDAMENTAL_RECOVERY"
-   ]
-  },
-  "STX": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "WAIT",
-   "confirmations": [
-    "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY"
-   ]
-  },
   "6274.TWO": {
    "type": "FUNDAMENTAL_DISCOUNT",
    "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
@@ -8678,14 +8675,6 @@
    "confirmations": [
     "EARNINGS_ACCELERATION",
     "FUNDAMENTAL_RECOVERY"
-   ]
-  },
-  "KLAC": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "BUY_NOW",
-   "confirmations": [
-    "CATALYST"
    ]
   },
   "ROP": {
@@ -8712,6 +8701,12 @@
    "confirmations": [
     "CATALYST"
    ]
+  },
+  "KLAC": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "BUY_NOW",
+   "confirmations": []
   },
   "TER": {
    "type": "TEMPORARY_SHOCK",
@@ -8745,6 +8740,14 @@
     "CATALYST"
    ]
   },
+  "PTC": {
+   "type": "NONE",
+   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": [
+    "CATALYST"
+   ]
+  },
   "RMBS": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
@@ -8770,12 +8773,6 @@
     "EARNINGS_ACCELERATION",
     "CATALYST"
    ]
-  },
-  "PTC": {
-   "type": "NONE",
-   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
-   "status": "WAIT",
-   "confirmations": []
   },
   "TYL": {
    "type": "NONE",
@@ -8807,9 +8804,7 @@
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "WAIT",
-   "confirmations": [
-    "CATALYST"
-   ]
+   "confirmations": []
   },
   "3037.TW": {
    "type": "VALUATION_RESET",
@@ -8859,16 +8854,6 @@
    "status": "WAIT",
    "confirmations": []
   },
-  "OKLO": {
-   "type": "SPECULATIVE_DE_RATING",
-   "why": "虧損或尚無營收：股價反映的是未來預期，下跌是預期修正，不代表便宜（營業利益率 -8587%（虧損）；FCF 率 -17981%（燒錢））",
-   "status": "WAIT",
-   "confirmations": [
-    "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY",
-    "CATALYST"
-   ]
-  },
   "2474.TW": {
    "type": "NONE",
    "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
@@ -8880,6 +8865,15 @@
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "WAIT",
    "confirmations": []
+  },
+  "OKLO": {
+   "type": "SPECULATIVE_DE_RATING",
+   "why": "虧損或尚無營收：股價反映的是未來預期，下跌是預期修正，不代表便宜（營業利益率 -8587%（虧損）；FCF 率 -17981%（燒錢））",
+   "status": "WAIT",
+   "confirmations": [
+    "EARNINGS_ACCELERATION",
+    "FUNDAMENTAL_RECOVERY"
+   ]
   },
   "INTC": {
    "type": "TEMPORARY_SHOCK",
