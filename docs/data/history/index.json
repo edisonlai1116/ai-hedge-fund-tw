@@ -1528,5 +1528,14 @@
     "top_score": 67,
     "strong_buy": 0,
     "pick_count": 50
+  },
+  {
+    "date": "2026-11-30",
+    "generated_at": "2026-11-30T01:25:29+08:00",
+    "macro_score": 32,
+    "top_ticker": "HD",
+    "top_score": 64,
+    "strong_buy": 0,
+    "pick_count": 50
   }
 ]

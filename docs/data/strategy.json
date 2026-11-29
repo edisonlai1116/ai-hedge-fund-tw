@@ -1526,7 +1526,7 @@
    }
   ]
  },
- "generated_at": "2026-11-29T11:09:03+08:00",
+ "generated_at": "2026-11-30T01:25:30+08:00",
  "strategy": {
   "name": "長線低檔布局 30% ＋ 動能輪動 70%",
   "lookback_days": 126,
@@ -1566,8 +1566,8 @@
    },
    "tw": {
     "every": "每週",
-    "next": "2026-11-30",
-    "in_window": false,
+    "next": "2026-12-07",
+    "in_window": true,
     "max_swaps": 2
    }
   }
@@ -3843,7 +3843,9 @@
       "why": "低檔＋排名中等（Tier B）＋基本面未明顯破壞（TEMPORARY_SHOCK）：可分批、降低部位，不是因為跌很多而買。",
       "tier": "B",
       "drawdown_type": "TEMPORARY_SHOCK",
-      "confirmations": []
+      "confirmations": [
+       "CATALYST"
+      ]
      }
     },
     {
@@ -4488,9 +4490,7 @@
       "why": "價格跌深，但排名偏後（Tier C）：只列低檔觀察，等排名或基本面改善再考慮。",
       "tier": "C",
       "drawdown_type": "TEMPORARY_SHOCK",
-      "confirmations": [
-       "CATALYST"
-      ]
+      "confirmations": []
      }
     },
     {
@@ -4770,7 +4770,8 @@
       "tier": "C",
       "drawdown_type": "TEMPORARY_SHOCK",
       "confirmations": [
-       "EARNINGS_ACCELERATION"
+       "EARNINGS_ACCELERATION",
+       "CATALYST"
       ]
      }
     },
@@ -5031,8 +5032,7 @@
       "drawdown_type": "TEMPORARY_SHOCK",
       "confirmations": [
        "EARNINGS_ACCELERATION",
-       "FUNDAMENTAL_RECOVERY",
-       "CATALYST"
+       "FUNDAMENTAL_RECOVERY"
       ]
      }
     },
@@ -5768,11 +5768,12 @@
       "state": "LOW_PRICE_SPECULATIVE",
       "recommendation": "BUY_ON_CONFIRMATION",
       "label": "反轉候選：等確認後小量",
-      "why": "排名偏低（Tier D），但有獨立證據（FUNDAMENTAL_RECOVERY）：屬反轉候選，確認後小量分批，不是因為跌深而買。",
+      "why": "排名偏低（Tier D），但有獨立證據（FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。",
       "tier": "D",
       "drawdown_type": "TEMPORARY_SHOCK",
       "confirmations": [
-       "FUNDAMENTAL_RECOVERY"
+       "FUNDAMENTAL_RECOVERY",
+       "CATALYST"
       ]
      }
     },
@@ -8581,6 +8582,12 @@
     "CATALYST"
    ]
   },
+  "AVGO": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "WAIT",
+   "confirmations": []
+  },
   "VRT": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
@@ -8590,12 +8597,6 @@
     "FUNDAMENTAL_RECOVERY",
     "CATALYST"
    ]
-  },
-  "AVGO": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "WAIT",
-   "confirmations": []
   },
   "3324.TWO": {
    "type": "UNKNOWN",
@@ -8633,14 +8634,22 @@
     "FUNDAMENTAL_RECOVERY"
    ]
   },
+  "CDW": {
+   "type": "NONE",
+   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": [
+    "CATALYST",
+    "POSITIVE_REVERSAL"
+   ]
+  },
   "STX": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "WAIT",
    "confirmations": [
     "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY",
-    "CATALYST"
+    "FUNDAMENTAL_RECOVERY"
    ]
   },
   "2327.TW": {
@@ -8657,15 +8666,6 @@
    "status": "WAIT",
    "confirmations": [
     "FUNDAMENTAL_RECOVERY"
-   ]
-  },
-  "CDW": {
-   "type": "NONE",
-   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": [
-    "CATALYST",
-    "POSITIVE_REVERSAL"
    ]
   },
   "6274.TWO": {
@@ -8685,6 +8685,14 @@
     "POSITIVE_REVERSAL"
    ]
   },
+  "KLAC": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "BUY_NOW",
+   "confirmations": [
+    "CATALYST"
+   ]
+  },
   "OKTA": {
    "type": "NONE",
    "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
@@ -8694,34 +8702,13 @@
     "CATALYST"
    ]
   },
-  "VST": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "WAIT",
-   "confirmations": [
-    "CATALYST"
-   ]
-  },
-  "KLAC": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "BUY_NOW",
-   "confirmations": []
-  },
-  "TER": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "WAIT",
-   "confirmations": [
-    "FUNDAMENTAL_RECOVERY"
-   ]
-  },
   "LRCX": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "WAIT",
    "confirmations": [
-    "EARNINGS_ACCELERATION"
+    "EARNINGS_ACCELERATION",
+    "CATALYST"
    ]
   },
   "MSI": {
@@ -8732,18 +8719,18 @@
     "POSITIVE_REVERSAL"
    ]
   },
+  "TER": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "WAIT",
+   "confirmations": [
+    "FUNDAMENTAL_RECOVERY"
+   ]
+  },
   "AMAT": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "BUY_NOW",
-   "confirmations": [
-    "CATALYST"
-   ]
-  },
-  "PTC": {
-   "type": "NONE",
-   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
-   "status": "BUY_ON_PULLBACK",
    "confirmations": [
     "CATALYST"
    ]
@@ -8757,12 +8744,26 @@
     "CATALYST"
    ]
   },
+  "VST": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "WAIT",
+   "confirmations": []
+  },
   "2303.TW": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "WAIT",
    "confirmations": [
     "EARNINGS_ACCELERATION"
+   ]
+  },
+  "TYL": {
+   "type": "NONE",
+   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
+   "status": "WAIT",
+   "confirmations": [
+    "POSITIVE_REVERSAL"
    ]
   },
   "CEG": {
@@ -8774,13 +8775,11 @@
     "CATALYST"
    ]
   },
-  "TYL": {
+  "PTC": {
    "type": "NONE",
    "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
    "status": "WAIT",
-   "confirmations": [
-    "POSITIVE_REVERSAL"
-   ]
+   "confirmations": []
   },
   "CIEN": {
    "type": "TEMPORARY_SHOCK",
@@ -8806,6 +8805,15 @@
    "status": "WAIT",
    "confirmations": []
   },
+  "FLEX": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": [
+    "FUNDAMENTAL_RECOVERY",
+    "CATALYST"
+   ]
+  },
   "3037.TW": {
    "type": "VALUATION_RESET",
    "why": "跌深後估值分數仍僅 13：是昂貴估值的修正，尚未便宜",
@@ -8819,14 +8827,6 @@
    "why": "基本面證據不足以判定為折價或受損",
    "status": "WAIT",
    "confirmations": []
-  },
-  "FLEX": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": [
-    "FUNDAMENTAL_RECOVERY"
-   ]
   },
   "NRG": {
    "type": "UNKNOWN",
