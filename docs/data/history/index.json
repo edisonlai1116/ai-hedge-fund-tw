@@ -1537,5 +1537,14 @@
     "top_score": 66,
     "strong_buy": 0,
     "pick_count": 50
+  },
+  {
+    "date": "2026-12-01",
+    "generated_at": "2026-12-01T05:56:41+08:00",
+    "macro_score": 43,
+    "top_ticker": "REPL",
+    "top_score": 76,
+    "strong_buy": 5,
+    "pick_count": 50
   }
 ]
