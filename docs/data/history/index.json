@@ -1546,5 +1546,14 @@
     "top_score": 78,
     "strong_buy": 4,
     "pick_count": 50
+  },
+  {
+    "date": "2026-12-02",
+    "generated_at": "2026-12-02T14:30:43+08:00",
+    "macro_score": 51,
+    "top_ticker": "SMMT",
+    "top_score": 73,
+    "strong_buy": 2,
+    "pick_count": 50
   }
 ]
