@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-04T17:42:49",
- "n_signals": 2973,
+ "generated_at": "2026-12-05T03:44:48",
+ "n_signals": 3022,
  "n_with_outcomes": 1476,
  "rolling_days": 252,
  "min_sample": 30,
  "signal_accuracy": {
   "BUY_NOW": {
    "5d": {
-    "n": 421,
-    "hit_rate_pct": 36.3,
+    "n": 427,
+    "hit_rate_pct": 35.8,
     "ci95": [
-     31.9,
-     41.0
+     31.4,
+     40.5
     ],
-    "mean_excess_pct": -3.91,
+    "mean_excess_pct": -3.93,
     "conclusive": true,
     "note": ""
    },
@@ -44,13 +44,13 @@
   },
   "BUY_ON_PULLBACK": {
    "5d": {
-    "n": 1024,
-    "hit_rate_pct": 40.4,
+    "n": 1043,
+    "hit_rate_pct": 41.5,
     "ci95": [
-     37.5,
-     43.5
+     38.6,
+     44.5
     ],
-    "mean_excess_pct": -2.42,
+    "mean_excess_pct": -2.26,
     "conclusive": true,
     "note": ""
    },
@@ -77,17 +77,17 @@
     "note": "樣本 < 30，不下結論"
    },
    "avg_mfe_60d_pct": 8.9,
-   "avg_mae_60d_pct": -18.0
+   "avg_mae_60d_pct": -17.9
   },
   "WAIT": {
    "5d": {
-    "n": 1211,
-    "hit_rate_pct": 60.0,
+    "n": 1247,
+    "hit_rate_pct": 59.0,
     "ci95": [
-     57.2,
-     62.8
+     56.3,
+     61.7
     ],
-    "mean_excess_pct": -2.13,
+    "mean_excess_pct": -1.8,
     "conclusive": true,
     "note": ""
    },
@@ -98,7 +98,7 @@
      80.4,
      85.9
     ],
-    "mean_excess_pct": -11.91,
+    "mean_excess_pct": -11.93,
     "conclusive": true,
     "note": ""
    },
@@ -113,7 +113,7 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 8.2,
+   "avg_mfe_60d_pct": 8.3,
    "avg_mae_60d_pct": -17.8
   }
  },
@@ -126,7 +126,7 @@
      5.8,
      10.1
     ],
-    "mean_excess_pct": -17.85,
+    "mean_excess_pct": -17.84,
     "conclusive": true,
     "note": ""
    },
@@ -148,7 +148,7 @@
      72.7,
      79.1
     ],
-    "mean_excess_pct": -8.58,
+    "mean_excess_pct": -8.6,
     "conclusive": true,
     "note": ""
    }
@@ -161,7 +161,7 @@
      11.8,
      16.1
     ],
-    "mean_excess_pct": -14.81,
+    "mean_excess_pct": -14.82,
     "conclusive": true,
     "note": ""
    },
@@ -183,7 +183,7 @@
      75.9,
      88.3
     ],
-    "mean_excess_pct": -5.61,
+    "mean_excess_pct": -5.59,
     "conclusive": true,
     "note": ""
    }
@@ -218,7 +218,7 @@
      87.7,
      92.6
     ],
-    "mean_excess_pct": -16.13,
+    "mean_excess_pct": -16.15,
     "conclusive": true,
     "note": ""
    }
@@ -231,7 +231,7 @@
      11.2,
      16.4
     ],
-    "mean_excess_pct": -13.83,
+    "mean_excess_pct": -13.84,
     "conclusive": true,
     "note": ""
    },
@@ -253,7 +253,7 @@
      76.1,
      85.0
     ],
-    "mean_excess_pct": -12.92,
+    "mean_excess_pct": -12.97,
     "conclusive": true,
     "note": ""
    }
@@ -266,7 +266,7 @@
      8.5,
      12.9
     ],
-    "mean_excess_pct": -16.83,
+    "mean_excess_pct": -16.85,
     "conclusive": true,
     "note": ""
    },
@@ -288,7 +288,7 @@
      77.1,
      84.8
     ],
-    "mean_excess_pct": -9.81,
+    "mean_excess_pct": -9.82,
     "conclusive": true,
     "note": ""
    }
@@ -301,7 +301,7 @@
      17.9,
      25.0
     ],
-    "mean_excess_pct": -10.7,
+    "mean_excess_pct": -10.74,
     "conclusive": true,
     "note": ""
    },
@@ -323,7 +323,7 @@
      73.5,
      86.3
     ],
-    "mean_excess_pct": -10.41,
+    "mean_excess_pct": -10.4,
     "conclusive": true,
     "note": ""
    }
@@ -336,7 +336,7 @@
      15.7,
      22.5
     ],
-    "mean_excess_pct": -12.73,
+    "mean_excess_pct": -12.76,
     "conclusive": true,
     "note": ""
    },
@@ -358,7 +358,7 @@
      91.5,
      98.1
     ],
-    "mean_excess_pct": -21.87,
+    "mean_excess_pct": -21.88,
     "conclusive": true,
     "note": ""
    }
@@ -371,7 +371,7 @@
      15.2,
      23.7
     ],
-    "mean_excess_pct": -14.19,
+    "mean_excess_pct": -14.2,
     "conclusive": true,
     "note": ""
    },
@@ -393,7 +393,7 @@
      82.0,
      88.8
     ],
-    "mean_excess_pct": -15.01,
+    "mean_excess_pct": -15.03,
     "conclusive": true,
     "note": ""
    }
@@ -428,7 +428,7 @@
      75.4,
      81.7
     ],
-    "mean_excess_pct": -9.31,
+    "mean_excess_pct": -9.33,
     "conclusive": true,
     "note": ""
    }
@@ -441,7 +441,7 @@
      5.6,
      9.9
     ],
-    "mean_excess_pct": -18.97,
+    "mean_excess_pct": -18.96,
     "conclusive": true,
     "note": ""
    },
@@ -463,7 +463,7 @@
      71.8,
      78.3
     ],
-    "mean_excess_pct": -7.42,
+    "mean_excess_pct": -7.45,
     "conclusive": true,
     "note": ""
    }
