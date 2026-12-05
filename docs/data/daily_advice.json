@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T11:44:48+08:00",
- "date": "2026-12-05",
+ "generated_at": "2026-12-06T01:49:00+08:00",
+ "date": "2026-12-06",
  "headline": "今天不用買賣，留意觀察名單｜恐懼貪婪 29（恐懼）、VIX 21.7",
  "panic_no_sell": false,
  "in_rebalance_window": false,
@@ -218,7 +218,7 @@
       "stat_arb": null
      },
      "type": "low_entry_not_buyable",
-     "drawdown_type": "TEMPORARY_SHOCK",
+     "drawdown_type": "VALUATION_RESET",
      "low_state": "LOW_PRICE_SPECULATIVE",
      "quality_tier": "D",
      "action": "反轉候選：等確認後小量",
@@ -1120,7 +1120,7 @@
       "stat_arb": null
      },
      "type": "low_entry_not_buyable",
-     "drawdown_type": "UNKNOWN",
+     "drawdown_type": "TEMPORARY_SHOCK",
      "low_state": "LOW_PRICE_SPECULATIVE",
      "quality_tier": "D",
      "action": "高風險反轉觀察（不買）",
