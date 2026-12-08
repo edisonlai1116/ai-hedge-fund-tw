@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-07T22:28:54",
- "n_signals": 3124,
+ "generated_at": "2026-12-08T07:49:53",
+ "n_signals": 3173,
  "n_with_outcomes": 1631,
  "rolling_days": 252,
  "min_sample": 30,
@@ -40,7 +40,7 @@
     "note": "樣本 < 30，不下結論"
    },
    "avg_mfe_60d_pct": 6.4,
-   "avg_mae_60d_pct": -23.5
+   "avg_mae_60d_pct": -23.3
   },
   "BUY_ON_PULLBACK": {
    "5d": {
@@ -76,7 +76,7 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 8.1,
+   "avg_mfe_60d_pct": 8.2,
    "avg_mae_60d_pct": -17.8
   },
   "WAIT": {
@@ -113,8 +113,8 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 7.7,
-   "avg_mae_60d_pct": -17.8
+   "avg_mfe_60d_pct": 7.8,
+   "avg_mae_60d_pct": -17.6
   }
  },
  "analyst_accuracy": {
