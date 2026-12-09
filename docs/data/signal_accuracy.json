@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-08T21:08:44",
- "n_signals": 3178,
+ "generated_at": "2026-12-09T06:56:28",
+ "n_signals": 3227,
  "n_with_outcomes": 1683,
  "rolling_days": 252,
  "min_sample": 30,
  "signal_accuracy": {
   "BUY_NOW": {
    "5d": {
-    "n": 438,
+    "n": 440,
     "hit_rate_pct": 36.1,
     "ci95": [
-     31.7,
+     31.8,
      40.7
     ],
     "mean_excess_pct": -3.89,
@@ -40,17 +40,17 @@
     "note": "樣本 < 30，不下結論"
    },
    "avg_mfe_60d_pct": 6.4,
-   "avg_mae_60d_pct": -23.6
+   "avg_mae_60d_pct": -23.3
   },
   "BUY_ON_PULLBACK": {
    "5d": {
-    "n": 1072,
+    "n": 1082,
     "hit_rate_pct": 41.5,
     "ci95": [
      38.6,
      44.5
     ],
-    "mean_excess_pct": -2.26,
+    "mean_excess_pct": -2.28,
     "conclusive": true,
     "note": ""
    },
@@ -76,18 +76,18 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 8.1,
-   "avg_mae_60d_pct": -17.7
+   "avg_mfe_60d_pct": 8.2,
+   "avg_mae_60d_pct": -17.8
   },
   "WAIT": {
    "5d": {
-    "n": 1285,
-    "hit_rate_pct": 59.3,
+    "n": 1294,
+    "hit_rate_pct": 59.6,
     "ci95": [
-     56.6,
-     62.0
+     56.9,
+     62.2
     ],
-    "mean_excess_pct": -1.87,
+    "mean_excess_pct": -1.9,
     "conclusive": true,
     "note": ""
    },
@@ -113,8 +113,8 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 7.7,
-   "avg_mae_60d_pct": -17.6
+   "avg_mfe_60d_pct": 7.9,
+   "avg_mae_60d_pct": -17.4
   }
  },
  "analyst_accuracy": {
@@ -301,7 +301,7 @@
      24.8,
      32.0
     ],
-    "mean_excess_pct": -8.52,
+    "mean_excess_pct": -8.53,
     "conclusive": true,
     "note": ""
    },
