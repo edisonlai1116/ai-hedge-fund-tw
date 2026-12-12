@@ -2,7 +2,7 @@
   "_source": "尼可拉斯楊Live",
   "_analyst": "Nicholas Yang",
   "_note": "全自動：由其 YouTube 頻道(@nicolasyounglive)抓最新一集→讀自動字幕→關鍵字擷取他點名的個股(無需人工、無需 Whisper)。每日 pipeline 與每 2h 背景更新；opinions 反映他最新一集的實際點名。",
-  "last_episode_id": "yt:Foi9OnV4njw",
+  "last_episode_id": "yt:WQ-G66ilU4A",
   "opinions": [
     {
       "target_ticker": "MU",
@@ -123,11 +123,11 @@
     }
   ],
   "latest_episode": {
-    "title": "比特幣腰斬！緊急警告：舊密碼即將失效！2027「後量子硬體大換機潮」引爆，6檔半導體受惠股深度解析！",
-    "published": "2026-12-07T11:00:34+00:00",
-    "url": "https://www.youtube.com/watch?v=Foi9OnV4njw",
-    "id": "yt:Foi9OnV4njw",
-    "checked_at": "2026-12-11T19:39:03+08:00"
+    "title": "1995大牛市還是2000年大崩盤？聯準會鷹派加息引爆AI融資斷鏈！三份研報揭開美股真相！",
+    "published": "2026-12-11T11:54:04+00:00",
+    "url": "https://www.youtube.com/watch?v=WQ-G66ilU4A",
+    "id": "yt:WQ-G66ilU4A",
+    "checked_at": "2026-12-12T10:06:06+08:00"
   },
   "_episode_for_opinions": "yt:awVvGmwheLk",
   "_auto_extracted": true
