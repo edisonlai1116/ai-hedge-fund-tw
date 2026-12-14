@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T17:44:53+08:00",
-  "generated_date": "2026-12-13",
+  "generated_at": "2026-12-14T08:29:16+08:00",
+  "generated_date": "2026-12-14",
   "mode": "免 Key（台美股 Top 50：美股熱門榜 + 台灣50 + 股癌共識 + Yahoo 技術面 + 籌碼面/法人 + 新聞輿情 + 催化/風險警報）",
   "universe": {
     "us_movers": 40,
@@ -14,18 +14,18 @@
     "ignition_radar": 10
   },
   "macro": {
-    "score": 26,
+    "score": 32,
     "label": "偏空",
     "headline_count": 50,
     "sample_headlines": [
-      "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
-      "The 2 biggest threats to the stock market in 2027: Strategist - Yahoo Finance",
-      "Prediction: A Stock Market Crash Is Coming in 2027. Here's What Investors Should Do, According to History. - The Motley Fool",
-      "2027 US Stock Market Outlook: The Year AI Makes It or Breaks It - Morningstar",
-      "5 Bold Predictions for the Stock Market in 2027 -- and How My 2026 Calls Turned Out - Yahoo Finance",
       "More inflation data, AI earnings next week as hopes of a year-end rally dim - CNBC",
+      "Strap In: A Violent End to 2026 Could Lead to a Sweet 2027 for Stocks - Barron's",
+      "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week - CNBC",
       "Wall St Week Ahead Fed interest rate outlook set to test US stocks' fragile rebound - Reuters",
-      "Markets in 2027: Stocks Take the Lead - Morgan Stanley"
+      "Markets in 2027: Stocks Take the Lead - Morgan Stanley",
+      "Here are the 2027 stock market predictions from all of Wall Street's top banks - Business Insider",
+      "Stock market outlook: The correction is over, and the ‘next leg of the bull market is beginning’ - Fortune",
+      "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead - CNBC"
     ]
   },
   "gooaye_status": {
@@ -58,8 +58,8 @@
         "relative_strength": 41,
         "chip_flow": 68,
         "gooaye": 66,
-        "ticker_news": 95,
-        "macro": 26
+        "ticker_news": 84,
+        "macro": 32
       },
       "technical": {
         "composite_score": 67,
@@ -93,21 +93,17 @@
         "catalysts": [
           {
             "tag": "調升財測/上修",
-            "headline": "Remaining Bullish on AI Stocks: NVDA, VRT, AVGO - Zacks Investment Research"
+            "headline": "Broadcom Pays Its Next Dividend on Dec. 31. Here's How Much $20,000 Earns Each Year After the Latest 11% Raise - The Motley Fool"
           },
           {
-            "tag": "訂單/接單",
-            "headline": "Broadcom Climbs 8% as Citi Says 'Google Demand Is Increasing,' Weeks After Reports That Google Cut Its Chip Orders Sank the Stock - 24/7 Wall St."
-          },
-          {
-            "tag": "財報優於預期",
-            "headline": "Broadcom gives upbeat outlook, tops revenue and earnings estimates - Yahoo Finance"
+            "tag": "分割/股息",
+            "headline": "Broadcom Pays Its Next Dividend on Dec. 31. Here's How Much $20,000 Earns Each Year After the Latest 11% Raise - The Motley Fool"
           }
         ],
         "risks": [
           {
-            "tag": "調查/訴訟",
-            "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% - CNBC"
+            "tag": "法規/關稅風險",
+            "headline": "Bank of America resets Broadcom price target after earnings - TheStreet"
           }
         ]
       },
@@ -119,7 +115,7 @@
         "top_quote": "导体 ETF 但内容差很多 SMH 前三大持股是英伟达台积电博通 集中度高 SOXX 平均化一点 moomoo 的 ETF 持仓透视 可以让你直接看到 每一只 ETF 的完整持股 权重"
       },
       "news": {
-        "score": 95,
+        "score": 84,
         "label": "偏多"
       },
       "ai_chain_layer": "🌐 網路互聯 Networking",
@@ -318,15 +314,15 @@
       "held": false,
       "gooaye_named": true,
       "market_mover": false,
-      "buy_score": 66,
+      "buy_score": 67,
       "recommendation": "偏多分批",
       "components": {
         "technical": 76,
         "relative_strength": 45,
         "chip_flow": 69,
         "gooaye": 91,
-        "ticker_news": 72,
-        "macro": 26
+        "ticker_news": 80,
+        "macro": 32
       },
       "technical": {
         "composite_score": 76,
@@ -359,12 +355,16 @@
       "events": {
         "catalysts": [
           {
+            "tag": "庫藏股/回購",
+            "headline": "Micron Could Buy Back $150 Billion of Its Own Stock by the End of 2027. Should You Buy the Stock Before It Does? - Yahoo Finance"
+          },
+          {
             "tag": "分割/股息",
             "headline": "Will Micron Be the Next Memory Stock to Split Its Shares? - The Motley Fool"
           },
           {
-            "tag": "庫藏股/回購",
-            "headline": "Micron Just Unleashed Up to $35 Billion in Share Buybacks. Is the Stock a Buy Before Its Dec. 17 Report? - The Motley Fool"
+            "tag": "調升財測/上修",
+            "headline": "Micron Stock Has Formed a Rare Bullish Pattern: Will it Surge After Earnings? - Benzinga"
           }
         ],
         "risks": []
@@ -377,7 +377,7 @@
         "top_quote": "普通人慢慢变富的核心，在于在好公司被低估、技术面拉回超跌时，保持纪律性地持续买进。"
       },
       "news": {
-        "score": 72,
+        "score": 80,
         "label": "偏多"
       },
       "ai_chain_layer": "💾 儲存與記憶體 Memory & Storage",
@@ -577,7 +577,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 74,
+      "buy_score": 75,
       "recommendation": "強力買進",
       "components": {
         "technical": 60,
@@ -585,7 +585,7 @@
         "chip_flow": 89,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 60,
@@ -830,15 +830,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 69,
-      "recommendation": "偏多分批",
+      "buy_score": 70,
+      "recommendation": "強力買進",
       "components": {
         "technical": 51,
         "relative_strength": 100,
         "chip_flow": 77,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 51,
@@ -1078,15 +1078,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 68,
+      "buy_score": 69,
       "recommendation": "偏多分批",
       "components": {
         "technical": 66,
         "relative_strength": 98,
         "chip_flow": 57,
         "gooaye": 50,
-        "ticker_news": 68,
-        "macro": 26
+        "ticker_news": 77,
+        "macro": 32
       },
       "technical": {
         "composite_score": 66,
@@ -1133,7 +1133,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 68,
+        "score": 77,
         "label": "偏多"
       },
       "ignition_reason": "爆量長紅點火（今天 +13.91%、量 2.24 倍）",
@@ -1338,8 +1338,8 @@
         "relative_strength": 95,
         "chip_flow": 100,
         "gooaye": 50,
-        "ticker_news": 72,
-        "macro": 26
+        "ticker_news": 75,
+        "macro": 32
       },
       "technical": {
         "composite_score": 59,
@@ -1386,7 +1386,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 72,
+        "score": 75,
         "label": "偏多"
       },
       "ignition_reason": "爆量長紅點火（今天 +13.18%、量 3.05 倍）",
@@ -1592,7 +1592,7 @@
         "chip_flow": 43,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 51,
@@ -1832,7 +1832,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 52,
+      "buy_score": 53,
       "recommendation": "中性觀望",
       "components": {
         "technical": 51,
@@ -1840,7 +1840,7 @@
         "chip_flow": 58,
         "gooaye": 50,
         "ticker_news": 59,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 51,
@@ -2080,15 +2080,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 59,
+      "buy_score": 60,
       "recommendation": "偏多分批",
       "components": {
         "technical": 69,
         "relative_strength": 58,
         "chip_flow": 57,
         "gooaye": 50,
-        "ticker_news": 69,
-        "macro": 26
+        "ticker_news": 95,
+        "macro": 32
       },
       "technical": {
         "composite_score": 69,
@@ -2121,8 +2121,16 @@
       "events": {
         "catalysts": [
           {
-            "tag": "調升財測/上修",
-            "headline": "Allegiant (ALGT) Stock Is Up 6.4% Today: Seaport Price Target Raise - GuruFocus"
+            "tag": "法說會/投資人日",
+            "headline": "Allegiant Travel Company (ALGT) Analyst/Investor Day - Slideshow (ALGT) 2026-12-10 - Seeking Alpha"
+          },
+          {
+            "tag": "購併/合作",
+            "headline": "Allegiant Travel Company (ALGT) Stock Has Upside as Sun Country Merger Synergies Build - Yahoo Finance"
+          },
+          {
+            "tag": "財報優於預期",
+            "headline": "Allegiant Travel (ALGT) Beat Expectations, Is The Stock Still Cheap? - Yahoo Finance"
           }
         ],
         "risks": []
@@ -2135,7 +2143,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 69,
+        "score": 95,
         "label": "偏多"
       },
       "ignition_reason": "爆量長紅點火（今天 +10.58%、量 1.33 倍）",
@@ -2333,7 +2341,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 70,
+      "buy_score": 71,
       "recommendation": "強力買進",
       "components": {
         "technical": 60,
@@ -2341,7 +2349,7 @@
         "chip_flow": 100,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 60,
@@ -2375,7 +2383,7 @@
         "catalysts": [
           {
             "tag": "分割/股息",
-            "headline": "The 5 Best Dividend Stocks to Buy Right Now for 2027 - Nasdaq"
+            "headline": "3 Dividend Stocks to Buy in December and Hold Forever - Nasdaq"
           },
           {
             "tag": "調升財測/上修",
@@ -2383,7 +2391,7 @@
           },
           {
             "tag": "購併/合作",
-            "headline": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Motley Fool"
+            "headline": "Should You Buy Tesla Stock After the Failed Merger With SpaceX? - The Motley Fool"
           }
         ],
         "risks": []
@@ -2603,8 +2611,8 @@
         "relative_strength": 45,
         "chip_flow": 8,
         "gooaye": 50,
-        "ticker_news": 44,
-        "macro": 26
+        "ticker_news": 39,
+        "macro": 32
       },
       "technical": {
         "composite_score": 37,
@@ -2637,6 +2645,10 @@
       "events": {
         "catalysts": [
           {
+            "tag": "調升財測/上修",
+            "headline": "Nebius: Nvidia's Warning Makes Me More Bullish (NASDAQ:NBIS) - Seeking Alpha"
+          },
+          {
             "tag": "購併/合作",
             "headline": "Nebius Group (NBIS) Stock May Look Reasonable On Fresh AI Partner Expansion - Yahoo Finance"
           }
@@ -2644,11 +2656,7 @@
         "risks": [
           {
             "tag": "調查/訴訟",
-            "headline": "CRWV, NBIS, IREN In Focus: Broadcom Says It Won’t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand - Yahoo Finance"
-          },
-          {
-            "tag": "降評",
-            "headline": "Nebius: Expect More Delays And Downgrades In 2027 (NASDAQ:NBIS) - Seeking Alpha"
+            "headline": "Nebius Group (NBIS) Draws Investigation Over $40 Billion AI Cloud Revenue Claims - Yahoo Finance"
           }
         ]
       },
@@ -2660,7 +2668,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 44,
+        "score": 39,
         "label": "偏空"
       },
       "ai_chain_layer": "⚡ 資料中心基礎設施 DC Infra",
@@ -2859,15 +2867,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 44,
+      "buy_score": 43,
       "recommendation": "偏空減碼",
       "components": {
         "technical": 34,
         "relative_strength": 45,
         "chip_flow": 56,
         "gooaye": 50,
-        "ticker_news": 50,
-        "macro": 26
+        "ticker_news": 32,
+        "macro": 32
       },
       "technical": {
         "composite_score": 34,
@@ -2898,12 +2906,7 @@
         "source": "CMF"
       },
       "events": {
-        "catalysts": [
-          {
-            "tag": "分割/股息",
-            "headline": "Sandisk (SNDK) Implements 8 For 1 Stock Split - Yahoo Finance"
-          }
-        ],
+        "catalysts": [],
         "risks": []
       },
       "gooaye": {
@@ -2914,8 +2917,8 @@
         "top_quote": ""
       },
       "news": {
-        "score": 50,
-        "label": "中性"
+        "score": 32,
+        "label": "偏空"
       },
       "ai_chain_layer": "💾 儲存與記憶體 Memory & Storage",
       "dip_reason": "距 60 日高點 -64%、RSI 39 超賣",
@@ -3120,8 +3123,8 @@
         "relative_strength": 45,
         "chip_flow": 82,
         "gooaye": 78,
-        "ticker_news": 39,
-        "macro": 26
+        "ticker_news": 23,
+        "macro": 32
       },
       "technical": {
         "composite_score": 38,
@@ -3154,24 +3157,15 @@
       "events": {
         "catalysts": [
           {
-            "tag": "獲利創高",
-            "headline": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took. - Yahoo Finance"
+            "tag": "調升財測/上修",
+            "headline": "Intel: Sold Out Is Not The Same As Slowing Down (Rating Upgrade) (NASDAQ:INTC) - Seeking Alpha"
           },
           {
             "tag": "分割/股息",
             "headline": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks - Yahoo Finance"
           }
         ],
-        "risks": [
-          {
-            "tag": "調查/訴訟",
-            "headline": "INTC EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Intel (NASDAQ: INTC) Investors of Securities Class Action Lawsuit Deadline on January 12, 2027 - Morningstar"
-          },
-          {
-            "tag": "淨利衰退",
-            "headline": "Intel Stock $54.65: Lagged Chip Rally After 6.6% Weekly Loss - FinanceFeeds"
-          }
-        ]
+        "risks": []
       },
       "gooaye": {
         "score": 78,
@@ -3181,7 +3175,7 @@
         "top_quote": "的 大家就可以看到 规律就是这些股票就是台积电 日月光美国的英特尔 还有一个叫艾克尔 AMKR AMKR可以多看看 寻找一些合适的机会 它和英特尔一样都是美国的封装厂 这个非常重要 大家"
       },
       "news": {
-        "score": 39,
+        "score": 23,
         "label": "偏空"
       },
       "ai_chain_layer": "🎮 計算核心 Compute Core",
@@ -3387,8 +3381,8 @@
         "relative_strength": 45,
         "chip_flow": 14,
         "gooaye": 50,
-        "ticker_news": 18,
-        "macro": 26
+        "ticker_news": 5,
+        "macro": 32
       },
       "technical": {
         "composite_score": 37,
@@ -3419,12 +3413,7 @@
         "source": "CMF"
       },
       "events": {
-        "catalysts": [
-          {
-            "tag": "調升財測/上修",
-            "headline": "Jim Cramer Is Bullish on CoreWeave Stock and Bearish on Archer Aviation - 24/7 Wall St."
-          }
-        ],
+        "catalysts": [],
         "risks": []
       },
       "gooaye": {
@@ -3435,7 +3424,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 18,
+        "score": 5,
         "label": "偏空"
       },
       "ai_chain_layer": "⚡ 資料中心基礎設施 DC Infra",
@@ -3634,15 +3623,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": false,
-      "buy_score": 39,
+      "buy_score": 40,
       "recommendation": "偏空減碼",
       "components": {
         "technical": 37,
         "relative_strength": 45,
         "chip_flow": 21,
         "gooaye": 50,
-        "ticker_news": 65,
-        "macro": 26
+        "ticker_news": 82,
+        "macro": 32
       },
       "technical": {
         "composite_score": 37,
@@ -3694,7 +3683,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 65,
+        "score": 82,
         "label": "偏多"
       },
       "ai_chain_layer": "⚡ 資料中心基礎設施 DC Infra",
@@ -3900,8 +3889,8 @@
         "relative_strength": 45,
         "chip_flow": 18,
         "gooaye": 50,
-        "ticker_news": 31,
-        "macro": 26
+        "ticker_news": 35,
+        "macro": 32
       },
       "technical": {
         "composite_score": 39,
@@ -3943,7 +3932,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 31,
+        "score": 35,
         "label": "偏空"
       },
       "ai_chain_layer": "💡 IP & 軟體 IP & Software",
@@ -4149,8 +4138,8 @@
         "relative_strength": 45,
         "chip_flow": 77,
         "gooaye": 50,
-        "ticker_news": 59,
-        "macro": 26
+        "ticker_news": 50,
+        "macro": 32
       },
       "technical": {
         "composite_score": 40,
@@ -4187,7 +4176,12 @@
             "headline": "Marvell (MRVL) Stock Gets Fair Value Trim As Analysts Split On Lumentum Deal - Yahoo Finance"
           }
         ],
-        "risks": []
+        "risks": [
+          {
+            "tag": "降評",
+            "headline": "MRVL Stock Price Target Slashed In Half: ‘Material Headwinds’ After Lumentum Deal, TD Cowen Says In Downgrade - Yahoo Finance"
+          }
+        ]
       },
       "gooaye": {
         "score": 50,
@@ -4197,7 +4191,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 59,
+        "score": 50,
         "label": "中性"
       },
       "ai_chain_layer": "🌐 網路互聯 Networking",
@@ -4396,15 +4390,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 46,
+      "buy_score": 49,
       "recommendation": "中性觀望",
       "components": {
         "technical": 63,
         "relative_strength": 45,
         "chip_flow": 27,
         "gooaye": 50,
-        "ticker_news": 28,
-        "macro": 26
+        "ticker_news": 95,
+        "macro": 32
       },
       "technical": {
         "composite_score": 63,
@@ -4446,8 +4440,8 @@
         "top_quote": ""
       },
       "news": {
-        "score": 28,
-        "label": "偏空"
+        "score": 95,
+        "label": "偏多"
       },
       "ai_chain_layer": "🎮 計算核心 Compute Core",
       "dip_reason": "距 60 日高點 -47%、RSI 33 超賣",
@@ -4645,7 +4639,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": false,
-      "buy_score": 48,
+      "buy_score": 49,
       "recommendation": "中性觀望",
       "components": {
         "technical": 34,
@@ -4653,7 +4647,7 @@
         "chip_flow": 67,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 34,
@@ -4902,7 +4896,7 @@
         "chip_flow": 54,
         "gooaye": 68,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 41,
@@ -5154,7 +5148,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 76,
+      "buy_score": 77,
       "recommendation": "強力買進",
       "components": {
         "technical": 66,
@@ -5162,7 +5156,7 @@
         "chip_flow": 100,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 66,
@@ -5402,7 +5396,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 74,
+      "buy_score": 75,
       "recommendation": "強力買進",
       "components": {
         "technical": 60,
@@ -5410,7 +5404,7 @@
         "chip_flow": 89,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 60,
@@ -5662,8 +5656,8 @@
         "relative_strength": 95,
         "chip_flow": 100,
         "gooaye": 50,
-        "ticker_news": 72,
-        "macro": 26
+        "ticker_news": 75,
+        "macro": 32
       },
       "technical": {
         "composite_score": 59,
@@ -5710,7 +5704,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 72,
+        "score": 75,
         "label": "偏多"
       },
       "ignition_reason": "爆量長紅點火（今天 +13.18%、量 3.05 倍）",
@@ -5908,15 +5902,15 @@
       "held": false,
       "gooaye_named": true,
       "market_mover": false,
-      "buy_score": 66,
+      "buy_score": 67,
       "recommendation": "偏多分批",
       "components": {
         "technical": 76,
         "relative_strength": 45,
         "chip_flow": 69,
         "gooaye": 91,
-        "ticker_news": 72,
-        "macro": 26
+        "ticker_news": 80,
+        "macro": 32
       },
       "technical": {
         "composite_score": 76,
@@ -5949,12 +5943,16 @@
       "events": {
         "catalysts": [
           {
+            "tag": "庫藏股/回購",
+            "headline": "Micron Could Buy Back $150 Billion of Its Own Stock by the End of 2027. Should You Buy the Stock Before It Does? - Yahoo Finance"
+          },
+          {
             "tag": "分割/股息",
             "headline": "Will Micron Be the Next Memory Stock to Split Its Shares? - The Motley Fool"
           },
           {
-            "tag": "庫藏股/回購",
-            "headline": "Micron Just Unleashed Up to $35 Billion in Share Buybacks. Is the Stock a Buy Before Its Dec. 17 Report? - The Motley Fool"
+            "tag": "調升財測/上修",
+            "headline": "Micron Stock Has Formed a Rare Bullish Pattern: Will it Surge After Earnings? - Benzinga"
           }
         ],
         "risks": []
@@ -5967,7 +5965,7 @@
         "top_quote": "普通人慢慢变富的核心，在于在好公司被低估、技术面拉回超跌时，保持纪律性地持续买进。"
       },
       "news": {
-        "score": 72,
+        "score": 80,
         "label": "偏多"
       },
       "ai_chain_layer": "💾 儲存與記憶體 Memory & Storage",
@@ -6167,15 +6165,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 62,
+      "buy_score": 61,
       "recommendation": "偏多分批",
       "components": {
         "technical": 61,
         "relative_strength": 76,
         "chip_flow": 54,
         "gooaye": 50,
-        "ticker_news": 95,
-        "macro": 26
+        "ticker_news": 72,
+        "macro": 32
       },
       "technical": {
         "composite_score": 61,
@@ -6222,7 +6220,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 95,
+        "score": 72,
         "label": "偏多"
       },
       "ai_chain_layer": "🌈 光通訊 Photonic / Optical",
@@ -6428,8 +6426,8 @@
         "relative_strength": 41,
         "chip_flow": 68,
         "gooaye": 66,
-        "ticker_news": 95,
-        "macro": 26
+        "ticker_news": 84,
+        "macro": 32
       },
       "technical": {
         "composite_score": 67,
@@ -6463,21 +6461,17 @@
         "catalysts": [
           {
             "tag": "調升財測/上修",
-            "headline": "Remaining Bullish on AI Stocks: NVDA, VRT, AVGO - Zacks Investment Research"
+            "headline": "Broadcom Pays Its Next Dividend on Dec. 31. Here's How Much $20,000 Earns Each Year After the Latest 11% Raise - The Motley Fool"
           },
           {
-            "tag": "訂單/接單",
-            "headline": "Broadcom Climbs 8% as Citi Says 'Google Demand Is Increasing,' Weeks After Reports That Google Cut Its Chip Orders Sank the Stock - 24/7 Wall St."
-          },
-          {
-            "tag": "財報優於預期",
-            "headline": "Broadcom gives upbeat outlook, tops revenue and earnings estimates - Yahoo Finance"
+            "tag": "分割/股息",
+            "headline": "Broadcom Pays Its Next Dividend on Dec. 31. Here's How Much $20,000 Earns Each Year After the Latest 11% Raise - The Motley Fool"
           }
         ],
         "risks": [
           {
-            "tag": "調查/訴訟",
-            "headline": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245% - CNBC"
+            "tag": "法規/關稅風險",
+            "headline": "Bank of America resets Broadcom price target after earnings - TheStreet"
           }
         ]
       },
@@ -6489,7 +6483,7 @@
         "top_quote": "导体 ETF 但内容差很多 SMH 前三大持股是英伟达台积电博通 集中度高 SOXX 平均化一点 moomoo 的 ETF 持仓透视 可以让你直接看到 每一只 ETF 的完整持股 权重"
       },
       "news": {
-        "score": 95,
+        "score": 84,
         "label": "偏多"
       },
       "ai_chain_layer": "🌐 網路互聯 Networking",
@@ -6695,8 +6689,8 @@
         "relative_strength": 45,
         "chip_flow": 82,
         "gooaye": 78,
-        "ticker_news": 39,
-        "macro": 26
+        "ticker_news": 23,
+        "macro": 32
       },
       "technical": {
         "composite_score": 38,
@@ -6729,24 +6723,15 @@
       "events": {
         "catalysts": [
           {
-            "tag": "獲利創高",
-            "headline": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took. - Yahoo Finance"
+            "tag": "調升財測/上修",
+            "headline": "Intel: Sold Out Is Not The Same As Slowing Down (Rating Upgrade) (NASDAQ:INTC) - Seeking Alpha"
           },
           {
             "tag": "分割/股息",
             "headline": "Intel (INTC) Stock Gets Fair Value Trim As Analysts Split On AI And PC Risks - Yahoo Finance"
           }
         ],
-        "risks": [
-          {
-            "tag": "調查/訴訟",
-            "headline": "INTC EQUITY ACTION REMINDER: Faruqi & Faruqi, LLP Reminds Intel (NASDAQ: INTC) Investors of Securities Class Action Lawsuit Deadline on January 12, 2027 - Morningstar"
-          },
-          {
-            "tag": "淨利衰退",
-            "headline": "Intel Stock $54.65: Lagged Chip Rally After 6.6% Weekly Loss - FinanceFeeds"
-          }
-        ]
+        "risks": []
       },
       "gooaye": {
         "score": 78,
@@ -6756,7 +6741,7 @@
         "top_quote": "的 大家就可以看到 规律就是这些股票就是台积电 日月光美国的英特尔 还有一个叫艾克尔 AMKR AMKR可以多看看 寻找一些合适的机会 它和英特尔一样都是美国的封装厂 这个非常重要 大家"
       },
       "news": {
-        "score": 39,
+        "score": 23,
         "label": "偏空"
       },
       "ai_chain_layer": "🎮 計算核心 Compute Core",
@@ -6963,7 +6948,7 @@
         "chip_flow": 21,
         "gooaye": 85,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 58,
@@ -7001,7 +6986,7 @@
           },
           {
             "tag": "分割/股息",
-            "headline": "Taiwan Semiconductor Fills Dividend Gap Instantly at the Open for 24th Time; Taiwan Weighted Index Surges Over 900 Points to Reclaim 39,000 - BigGo Finance"
+            "headline": "TSMC's November Revenue Hits NT$561.9 Billion, a Record for the Month; Shares Close Lower at NT$2,110 on Ex-Dividend Day - BigGo Finance"
           }
         ],
         "risks": []
@@ -7221,7 +7206,7 @@
         "chip_flow": 79,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 38,
@@ -7475,7 +7460,7 @@
         "chip_flow": 79,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 37,
@@ -7733,7 +7718,7 @@
         "chip_flow": 100,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 60,
@@ -7764,12 +7749,7 @@
         "source": "CMF"
       },
       "events": {
-        "catalysts": [
-          {
-            "tag": "分割/股息",
-            "headline": "Standard Life’s a dividend stock yielding 6.4%. But is it the FTSE 100’s red-hot income pick? - Yahoo Finance UK"
-          }
-        ],
+        "catalysts": [],
         "risks": []
       },
       "gooaye": {
@@ -7986,7 +7966,7 @@
         "chip_flow": 68,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 66,
@@ -8226,7 +8206,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 70,
+      "buy_score": 71,
       "recommendation": "強力買進",
       "components": {
         "technical": 60,
@@ -8234,7 +8214,7 @@
         "chip_flow": 100,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 60,
@@ -8268,7 +8248,7 @@
         "catalysts": [
           {
             "tag": "分割/股息",
-            "headline": "The 5 Best Dividend Stocks to Buy Right Now for 2027 - Nasdaq"
+            "headline": "3 Dividend Stocks to Buy in December and Hold Forever - Nasdaq"
           },
           {
             "tag": "調升財測/上修",
@@ -8276,7 +8256,7 @@
           },
           {
             "tag": "購併/合作",
-            "headline": "Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? - The Motley Fool"
+            "headline": "Should You Buy Tesla Stock After the Failed Merger With SpaceX? - The Motley Fool"
           }
         ],
         "risks": []
@@ -8487,15 +8467,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 69,
-      "recommendation": "偏多分批",
+      "buy_score": 70,
+      "recommendation": "強力買進",
       "components": {
         "technical": 51,
         "relative_strength": 100,
         "chip_flow": 77,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 51,
@@ -8735,15 +8715,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 68,
+      "buy_score": 69,
       "recommendation": "偏多分批",
       "components": {
         "technical": 66,
         "relative_strength": 98,
         "chip_flow": 57,
         "gooaye": 50,
-        "ticker_news": 68,
-        "macro": 26
+        "ticker_news": 77,
+        "macro": 32
       },
       "technical": {
         "composite_score": 66,
@@ -8790,7 +8770,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 68,
+        "score": 77,
         "label": "偏多"
       },
       "ignition_reason": "爆量長紅點火（今天 +13.91%、量 2.24 倍）",
@@ -8996,7 +8976,7 @@
         "chip_flow": 69,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 66,
@@ -9236,7 +9216,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 67,
+      "buy_score": 68,
       "recommendation": "偏多分批",
       "components": {
         "technical": 54,
@@ -9244,7 +9224,7 @@
         "chip_flow": 63,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 54,
@@ -9492,7 +9472,7 @@
         "chip_flow": 100,
         "gooaye": 50,
         "ticker_news": 5,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 66,
@@ -9523,7 +9503,12 @@
         "source": "CMF"
       },
       "events": {
-        "catalysts": [],
+        "catalysts": [
+          {
+            "tag": "新產品/量產",
+            "headline": "Aspen Aerogels stock drops after launching public stock offering - Yahoo Finance"
+          }
+        ],
         "risks": []
       },
       "gooaye": {
@@ -9732,7 +9717,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 64,
+      "buy_score": 65,
       "recommendation": "偏多分批",
       "components": {
         "technical": 49,
@@ -9740,7 +9725,7 @@
         "chip_flow": 55,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 49,
@@ -9772,10 +9757,6 @@
       },
       "events": {
         "catalysts": [
-          {
-            "tag": "庫藏股/回購",
-            "headline": "Kanzhun Limited Announces Proposed Offering of Approximately US$480 Million Convertible Senior Notes and Up to Approximately US$190 Million Concurrent Delta Repurchase - Nasdaq"
-          },
           {
             "tag": "財報優於預期",
             "headline": "KANZHUN LIMITED Sponsored ADR (BZ) Beats Q3 Earnings Estimates - Nasdaq"
@@ -9992,7 +9973,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 60,
+      "buy_score": 61,
       "recommendation": "偏多分批",
       "components": {
         "technical": 66,
@@ -10000,7 +9981,7 @@
         "chip_flow": 39,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 66,
@@ -10245,7 +10226,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": false,
-      "buy_score": 60,
+      "buy_score": 61,
       "recommendation": "偏多分批",
       "components": {
         "technical": 60,
@@ -10253,7 +10234,7 @@
         "chip_flow": 50,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 60,
@@ -10287,11 +10268,15 @@
         "catalysts": [
           {
             "tag": "分割/股息",
-            "headline": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over? - The Motley Fool"
+            "headline": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over? - Yahoo Finance"
           },
           {
             "tag": "財報優於預期",
-            "headline": "Why Meta stock is beating Apple, Amazon, and Google as investors rethink the AI trade - Yahoo Finance"
+            "headline": "2 Beaten-Down Magnificent Seven Stocks to Buy Ahead of 2027 and Hold for 10 Years - The Motley Fool"
+          },
+          {
+            "tag": "調升財測/上修",
+            "headline": "Wall Street Is Bullish on Meta Stock as Muse AI Gains Traction - Yahoo Finance"
           }
         ],
         "risks": []
@@ -10502,15 +10487,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 59,
+      "buy_score": 60,
       "recommendation": "偏多分批",
       "components": {
         "technical": 69,
         "relative_strength": 58,
         "chip_flow": 57,
         "gooaye": 50,
-        "ticker_news": 69,
-        "macro": 26
+        "ticker_news": 95,
+        "macro": 32
       },
       "technical": {
         "composite_score": 69,
@@ -10543,8 +10528,16 @@
       "events": {
         "catalysts": [
           {
-            "tag": "調升財測/上修",
-            "headline": "Allegiant (ALGT) Stock Is Up 6.4% Today: Seaport Price Target Raise - GuruFocus"
+            "tag": "法說會/投資人日",
+            "headline": "Allegiant Travel Company (ALGT) Analyst/Investor Day - Slideshow (ALGT) 2026-12-10 - Seeking Alpha"
+          },
+          {
+            "tag": "購併/合作",
+            "headline": "Allegiant Travel Company (ALGT) Stock Has Upside as Sun Country Merger Synergies Build - Yahoo Finance"
+          },
+          {
+            "tag": "財報優於預期",
+            "headline": "Allegiant Travel (ALGT) Beat Expectations, Is The Stock Still Cheap? - Yahoo Finance"
           }
         ],
         "risks": []
@@ -10557,7 +10550,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 69,
+        "score": 95,
         "label": "偏多"
       },
       "ignition_reason": "爆量長紅點火（今天 +10.58%、量 1.33 倍）",
@@ -10748,271 +10741,6 @@
       }
     },
     {
-      "ticker": "2474",
-      "symbol": "2474.TW",
-      "name": "可成",
-      "market": "tw",
-      "held": false,
-      "gooaye_named": false,
-      "market_mover": false,
-      "buy_score": 58,
-      "recommendation": "偏多分批",
-      "components": {
-        "technical": 53,
-        "relative_strength": 57,
-        "chip_flow": 79,
-        "gooaye": 50,
-        "ticker_news": 65,
-        "macro": 26
-      },
-      "technical": {
-        "composite_score": 53,
-        "mom_20d": 2.8205128205128105,
-        "cmf_score": null,
-        "bias": "偏多",
-        "rsi14": 54.68,
-        "drawdown_from_high_pct": -4.98,
-        "today_note": "現價仍在可執行承接區附近，建議直接分批掛單，凱利公式建議倉位 23.3%。",
-        "today_action": "今天可買",
-        "buy_zone": "197.69 - 199.87",
-        "sell_zone": "236.59 - 256.64",
-        "stop_loss": "185.83 - 191.76",
-        "latest_close": 200.5,
-        "day_change_pct": -1.23,
-        "volume_ratio": 0.47,
-        "ignition_days_ago": null,
-        "ignition_note": ""
-      },
-      "chip": {
-        "score": 79,
-        "label": "法人偏多",
-        "foreign_net": 262972,
-        "trust_net": 232000,
-        "total_net": 525573,
-        "net_trend": "買超",
-        "net_summary": "外資+262張 投信+232張",
-        "source": "TWSE T86"
-      },
-      "events": {
-        "catalysts": [
-          {
-            "tag": "調升財測/上修",
-            "headline": "KAMCO to auction 2,474 seized assets worth 641.2 billion won... “1,209 valued at 70% or less of appraised value” - 파이낸셜뉴스"
-          },
-          {
-            "tag": "分割/股息",
-            "headline": "PCBL Chemical profit surges 65% in Q1FY27; declares interim dividend - scanx.trade"
-          },
-          {
-            "tag": "新產品/量產",
-            "headline": "Glenmark Pharma jumps over 2% on launch of Olanzapine single-dose vial - Business Standard"
-          }
-        ],
-        "risks": [
-          {
-            "tag": "法規/關稅風險",
-            "headline": "Bankwell Financial Group (BWFG) director Seidman bought 2,474 shares for $168K at an average $67.90 - Quantisnow"
-          }
-        ]
-      },
-      "gooaye": {
-        "score": 50,
-        "label": "中性觀察",
-        "opinion_count": 0,
-        "top_logic": "",
-        "top_quote": ""
-      },
-      "news": {
-        "score": 65,
-        "label": "偏多"
-      },
-      "detail": {
-        "latest_close": 200.5,
-        "bias": "偏多",
-        "today_action": "今天可買",
-        "buy_zone": "197.69 - 199.87",
-        "sell_zone": "236.59 - 256.64",
-        "stop_loss": "185.83 - 191.76",
-        "expected_return_pct": 23.905343281332424,
-        "risk_reward_ratio": 4.646484375000008,
-        "agents": [
-          {
-            "name": "趨勢代理",
-            "signal": "偏多",
-            "confidence": 90,
-            "summary": "價格與均線排列顯示 偏多，MACD呈 黃金交叉，趨勢延續中。"
-          },
-          {
-            "name": "動能代理",
-            "signal": "中性",
-            "confidence": 65,
-            "summary": "RSI 與最近價格動能偏 中性，MACD柱狀圖動能偏 減弱。"
-          },
-          {
-            "name": "突破代理",
-            "signal": "中性",
-            "confidence": 60,
-            "summary": "股價距離 20 日高點不遠，量比 0.47 倍，布林頻寬呈 波動收縮 (5.8%)。"
-          },
-          {
-            "name": "回檔承接代理",
-            "signal": "中性",
-            "confidence": 50,
-            "summary": "觀察是否出現回檔後可承接的位置，目前偏 中性。"
-          },
-          {
-            "name": "風險代理",
-            "signal": "中性",
-            "confidence": 60,
-            "summary": "ATR 波動率 2.55%，風險評估為 可控。"
-          },
-          {
-            "name": "Warren Buffett (巴菲特)",
-            "signal": "Bearish",
-            "confidence": 90,
-            "summary": "財務實力虛弱 (F-Score: 0/9)，缺乏穩定盈餘與護城河，建議迴避。"
-          },
-          {
-            "name": "Charlie Munger (蒙格)",
-            "signal": "Bearish",
-            "confidence": 92,
-            "summary": "企業質量低劣，盈餘波動大且債務結構不佳，完全不符合合理估值買入偉大企業的原則。"
-          },
-          {
-            "name": "Ben Graham (葛拉漢)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "價格貼近合理價值，安全邊際不足，保持中性觀察。"
-          },
-          {
-            "name": "Aswath Damodaran (達莫達蘭)",
-            "signal": "Neutral",
-            "confidence": 75,
-            "summary": "最新定額折現模型顯示，當前市場定價已充分反映其內在價值。"
-          },
-          {
-            "name": "Cathie Wood (凱薩琳伍德)",
-            "signal": "Neutral",
-            "confidence": 60,
-            "summary": "未見顯著的顛覆性創新或硬核科技增長主線，暫不列為核心追蹤目標。"
-          },
-          {
-            "name": "Nassim Taleb (塔雷伯)",
-            "signal": "Bearish",
-            "confidence": 95,
-            "summary": "高估值 (PE: 0.0) 或財務極度脆弱，極易受尾部黑天鵝事件衝擊，屬於高風險Fragile標的。"
-          },
-          {
-            "name": "Peter Lynch (彼得林區)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "增長率與本益比匹配度適中，處於中性合理區間。"
-          },
-          {
-            "name": "Michael Burry (麥克貝瑞)",
-            "signal": "Neutral",
-            "confidence": 65,
-            "summary": "市場情緒與多空力量均衡，未見極端的非對稱套利機會。"
-          },
-          {
-            "name": "Stanley Druckenmiller (德魯肯米勒)",
-            "signal": "Bullish",
-            "confidence": 85,
-            "summary": "價格站上均線且呈多頭排列，技術動能強勁且資金持續流入，順勢做多。"
-          },
-          {
-            "name": "Bill Ackman (艾克曼)",
-            "signal": "Bearish",
-            "confidence": 85,
-            "summary": "基本面不穩定 (F-Score: 0/9)，業務結構繁雜且可預測性低，缺乏長線配置價值。"
-          },
-          {
-            "name": "股癌 (Gooaye)",
-            "signal": "中性",
-            "confidence": 40,
-            "summary": "股癌/社群輿情近期未明確點名此股，暫以中性看待。"
-          },
-          {
-            "name": "尼可拉斯楊Live",
-            "signal": "中性",
-            "confidence": 40,
-            "summary": "尼可拉斯楊最近一集未明確點名此股，暫以中性看待。"
-          }
-        ],
-        "horizons": [
-          {
-            "horizon": "短線",
-            "bias": "偏多",
-            "entry_zone": "198.33 - 201.17",
-            "take_profit_zone": "203.77 - 212.01",
-            "stop_zone": "191.39 - 195.36",
-            "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
-          },
-          {
-            "horizon": "中線",
-            "bias": "偏多",
-            "entry_zone": "193.67 - 197.49",
-            "take_profit_zone": "206.58 - 217.01",
-            "stop_zone": "182.05 - 187.86",
-            "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
-          },
-          {
-            "horizon": "長線",
-            "bias": "偏多",
-            "entry_zone": "180.45 - 190.47",
-            "take_profit_zone": "229.53 - 250.40",
-            "stop_zone": "170.43 - 178.17",
-            "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
-          }
-        ],
-        "price_forecast": {
-          "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
-          "annualized_drift_pct": -3.6,
-          "annualized_volatility_pct": 33.4,
-          "verdict": "中長線偏多·逢回分批",
-          "verdict_reason": "中長期偏多但非全數確認，建議靠近買點區分批承接、不追高。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
-          "horizons": [
-            {
-              "label": "3個月",
-              "days": 63,
-              "base": 198.7,
-              "low": 168.16,
-              "high": 234.79,
-              "expected_return_pct": -0.9,
-              "stance": "中性"
-            },
-            {
-              "label": "6個月",
-              "days": 126,
-              "base": 197.2,
-              "low": 155.75,
-              "high": 249.7,
-              "expected_return_pct": -1.6,
-              "stance": "中性"
-            },
-            {
-              "label": "9個月",
-              "days": 189,
-              "base": 195.95,
-              "low": 146.76,
-              "high": 261.62,
-              "expected_return_pct": -2.3,
-              "stance": "中性"
-            },
-            {
-              "label": "12個月",
-              "days": 252,
-              "base": 194.8,
-              "low": 139.52,
-              "high": 271.99,
-              "expected_return_pct": -2.8,
-              "stance": "中性"
-            }
-          ]
-        }
-      }
-    },
-    {
       "ticker": "2412",
       "symbol": "2412.TW",
       "name": "中華電",
@@ -11020,15 +10748,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": false,
-      "buy_score": 57,
-      "recommendation": "中性觀望",
+      "buy_score": 58,
+      "recommendation": "偏多分批",
       "components": {
         "technical": 58,
         "relative_strength": 55,
         "chip_flow": 68,
         "gooaye": 50,
         "ticker_news": 72,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 58,
@@ -11269,6 +10997,271 @@
       }
     },
     {
+      "ticker": "2474",
+      "symbol": "2474.TW",
+      "name": "可成",
+      "market": "tw",
+      "held": false,
+      "gooaye_named": false,
+      "market_mover": false,
+      "buy_score": 58,
+      "recommendation": "偏多分批",
+      "components": {
+        "technical": 53,
+        "relative_strength": 57,
+        "chip_flow": 79,
+        "gooaye": 50,
+        "ticker_news": 59,
+        "macro": 32
+      },
+      "technical": {
+        "composite_score": 53,
+        "mom_20d": 2.8205128205128105,
+        "cmf_score": null,
+        "bias": "偏多",
+        "rsi14": 54.68,
+        "drawdown_from_high_pct": -4.98,
+        "today_note": "現價仍在可執行承接區附近，建議直接分批掛單，凱利公式建議倉位 23.3%。",
+        "today_action": "今天可買",
+        "buy_zone": "197.69 - 199.87",
+        "sell_zone": "236.59 - 256.64",
+        "stop_loss": "185.83 - 191.76",
+        "latest_close": 200.5,
+        "day_change_pct": -1.23,
+        "volume_ratio": 0.47,
+        "ignition_days_ago": null,
+        "ignition_note": ""
+      },
+      "chip": {
+        "score": 79,
+        "label": "法人偏多",
+        "foreign_net": 262972,
+        "trust_net": 232000,
+        "total_net": 525573,
+        "net_trend": "買超",
+        "net_summary": "外資+262張 投信+232張",
+        "source": "TWSE T86"
+      },
+      "events": {
+        "catalysts": [
+          {
+            "tag": "財報優於預期",
+            "headline": "Gartner (IT) Stock Forecast and Price Target 2026 $IT - MarketBeat"
+          },
+          {
+            "tag": "調升財測/上修",
+            "headline": "KAMCO to auction 2,474 seized assets worth 641.2 billion won... “1,209 valued at 70% or less of appraised value” - 파이낸셜뉴스"
+          },
+          {
+            "tag": "分割/股息",
+            "headline": "PCBL Chemical profit surges 65% in Q1FY27; declares interim dividend - scanx.trade"
+          }
+        ],
+        "risks": [
+          {
+            "tag": "法規/關稅風險",
+            "headline": "Bankwell Financial Group (BWFG) director Seidman bought 2,474 shares for $168K at an average $67.90 - Quantisnow"
+          }
+        ]
+      },
+      "gooaye": {
+        "score": 50,
+        "label": "中性觀察",
+        "opinion_count": 0,
+        "top_logic": "",
+        "top_quote": ""
+      },
+      "news": {
+        "score": 59,
+        "label": "中性"
+      },
+      "detail": {
+        "latest_close": 200.5,
+        "bias": "偏多",
+        "today_action": "今天可買",
+        "buy_zone": "197.69 - 199.87",
+        "sell_zone": "236.59 - 256.64",
+        "stop_loss": "185.83 - 191.76",
+        "expected_return_pct": 23.905343281332424,
+        "risk_reward_ratio": 4.646484375000008,
+        "agents": [
+          {
+            "name": "趨勢代理",
+            "signal": "偏多",
+            "confidence": 90,
+            "summary": "價格與均線排列顯示 偏多，MACD呈 黃金交叉，趨勢延續中。"
+          },
+          {
+            "name": "動能代理",
+            "signal": "中性",
+            "confidence": 65,
+            "summary": "RSI 與最近價格動能偏 中性，MACD柱狀圖動能偏 減弱。"
+          },
+          {
+            "name": "突破代理",
+            "signal": "中性",
+            "confidence": 60,
+            "summary": "股價距離 20 日高點不遠，量比 0.47 倍，布林頻寬呈 波動收縮 (5.8%)。"
+          },
+          {
+            "name": "回檔承接代理",
+            "signal": "中性",
+            "confidence": 50,
+            "summary": "觀察是否出現回檔後可承接的位置，目前偏 中性。"
+          },
+          {
+            "name": "風險代理",
+            "signal": "中性",
+            "confidence": 60,
+            "summary": "ATR 波動率 2.55%，風險評估為 可控。"
+          },
+          {
+            "name": "Warren Buffett (巴菲特)",
+            "signal": "Bearish",
+            "confidence": 90,
+            "summary": "財務實力虛弱 (F-Score: 0/9)，缺乏穩定盈餘與護城河，建議迴避。"
+          },
+          {
+            "name": "Charlie Munger (蒙格)",
+            "signal": "Bearish",
+            "confidence": 92,
+            "summary": "企業質量低劣，盈餘波動大且債務結構不佳，完全不符合合理估值買入偉大企業的原則。"
+          },
+          {
+            "name": "Ben Graham (葛拉漢)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "價格貼近合理價值，安全邊際不足，保持中性觀察。"
+          },
+          {
+            "name": "Aswath Damodaran (達莫達蘭)",
+            "signal": "Neutral",
+            "confidence": 75,
+            "summary": "最新定額折現模型顯示，當前市場定價已充分反映其內在價值。"
+          },
+          {
+            "name": "Cathie Wood (凱薩琳伍德)",
+            "signal": "Neutral",
+            "confidence": 60,
+            "summary": "未見顯著的顛覆性創新或硬核科技增長主線，暫不列為核心追蹤目標。"
+          },
+          {
+            "name": "Nassim Taleb (塔雷伯)",
+            "signal": "Bearish",
+            "confidence": 95,
+            "summary": "高估值 (PE: 0.0) 或財務極度脆弱，極易受尾部黑天鵝事件衝擊，屬於高風險Fragile標的。"
+          },
+          {
+            "name": "Peter Lynch (彼得林區)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "增長率與本益比匹配度適中，處於中性合理區間。"
+          },
+          {
+            "name": "Michael Burry (麥克貝瑞)",
+            "signal": "Neutral",
+            "confidence": 65,
+            "summary": "市場情緒與多空力量均衡，未見極端的非對稱套利機會。"
+          },
+          {
+            "name": "Stanley Druckenmiller (德魯肯米勒)",
+            "signal": "Bullish",
+            "confidence": 85,
+            "summary": "價格站上均線且呈多頭排列，技術動能強勁且資金持續流入，順勢做多。"
+          },
+          {
+            "name": "Bill Ackman (艾克曼)",
+            "signal": "Bearish",
+            "confidence": 85,
+            "summary": "基本面不穩定 (F-Score: 0/9)，業務結構繁雜且可預測性低，缺乏長線配置價值。"
+          },
+          {
+            "name": "股癌 (Gooaye)",
+            "signal": "中性",
+            "confidence": 40,
+            "summary": "股癌/社群輿情近期未明確點名此股，暫以中性看待。"
+          },
+          {
+            "name": "尼可拉斯楊Live",
+            "signal": "中性",
+            "confidence": 40,
+            "summary": "尼可拉斯楊最近一集未明確點名此股，暫以中性看待。"
+          }
+        ],
+        "horizons": [
+          {
+            "horizon": "短線",
+            "bias": "偏多",
+            "entry_zone": "198.33 - 201.17",
+            "take_profit_zone": "203.77 - 212.01",
+            "stop_zone": "191.39 - 195.36",
+            "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
+          },
+          {
+            "horizon": "中線",
+            "bias": "偏多",
+            "entry_zone": "193.67 - 197.49",
+            "take_profit_zone": "206.58 - 217.01",
+            "stop_zone": "182.05 - 187.86",
+            "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
+          },
+          {
+            "horizon": "長線",
+            "bias": "偏多",
+            "entry_zone": "180.45 - 190.47",
+            "take_profit_zone": "229.53 - 250.40",
+            "stop_zone": "170.43 - 178.17",
+            "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
+          }
+        ],
+        "price_forecast": {
+          "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
+          "annualized_drift_pct": -3.6,
+          "annualized_volatility_pct": 33.4,
+          "verdict": "中長線偏多·逢回分批",
+          "verdict_reason": "中長期偏多但非全數確認，建議靠近買點區分批承接、不追高。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
+          "horizons": [
+            {
+              "label": "3個月",
+              "days": 63,
+              "base": 198.7,
+              "low": 168.16,
+              "high": 234.79,
+              "expected_return_pct": -0.9,
+              "stance": "中性"
+            },
+            {
+              "label": "6個月",
+              "days": 126,
+              "base": 197.2,
+              "low": 155.75,
+              "high": 249.7,
+              "expected_return_pct": -1.6,
+              "stance": "中性"
+            },
+            {
+              "label": "9個月",
+              "days": 189,
+              "base": 195.95,
+              "low": 146.76,
+              "high": 261.62,
+              "expected_return_pct": -2.3,
+              "stance": "中性"
+            },
+            {
+              "label": "12個月",
+              "days": 252,
+              "base": 194.8,
+              "low": 139.52,
+              "high": 271.99,
+              "expected_return_pct": -2.8,
+              "stance": "中性"
+            }
+          ]
+        }
+      }
+    },
+    {
       "ticker": "2207",
       "symbol": "2207.TW",
       "name": "和泰車",
@@ -11284,7 +11277,7 @@
         "chip_flow": 79,
         "gooaye": 50,
         "ticker_news": 88,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 45,
@@ -11541,15 +11534,15 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": false,
-      "buy_score": 56,
+      "buy_score": 57,
       "recommendation": "中性觀望",
       "components": {
         "technical": 40,
         "relative_strength": 67,
         "chip_flow": 70,
         "gooaye": 50,
-        "ticker_news": 86,
-        "macro": 26
+        "ticker_news": 95,
+        "macro": 32
       },
       "technical": {
         "composite_score": 40,
@@ -11596,7 +11589,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 86,
+        "score": 95,
         "label": "偏多"
       },
       "detail": {
@@ -11801,7 +11794,7 @@
         "chip_flow": 56,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 59,
@@ -11835,7 +11828,11 @@
         "catalysts": [
           {
             "tag": "調升財測/上修",
-            "headline": "Is Sezzle (SEZL) Above Fair Value After Raised Earnings Guidance? - Yahoo Finance"
+            "headline": "Sezzle Inc. (SEZL) Upgraded to Strong Buy: Here's What You Should Know - Yahoo Finance"
+          },
+          {
+            "tag": "新產品/量產",
+            "headline": "Is Sezzle (SEZL) Undervalued Following SezzleCash Launch And Early Uptake? - Yahoo Finance"
           }
         ],
         "risks": []
@@ -12046,7 +12043,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 53,
+      "buy_score": 54,
       "recommendation": "中性觀望",
       "components": {
         "technical": 43,
@@ -12054,7 +12051,7 @@
         "chip_flow": 71,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 43,
@@ -12304,7 +12301,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": false,
-      "buy_score": 53,
+      "buy_score": 54,
       "recommendation": "中性觀望",
       "components": {
         "technical": 45,
@@ -12312,7 +12309,7 @@
         "chip_flow": 68,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 45,
@@ -12565,7 +12562,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 52,
+      "buy_score": 53,
       "recommendation": "中性觀望",
       "components": {
         "technical": 51,
@@ -12573,7 +12570,7 @@
         "chip_flow": 58,
         "gooaye": 50,
         "ticker_news": 59,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 51,
@@ -12806,254 +12803,6 @@
       }
     },
     {
-      "ticker": "MTRN",
-      "symbol": "MTRN",
-      "name": "MTRN",
-      "market": "us",
-      "held": false,
-      "gooaye_named": false,
-      "market_mover": true,
-      "buy_score": 51,
-      "recommendation": "中性觀望",
-      "components": {
-        "technical": 30,
-        "relative_strength": 44,
-        "chip_flow": 85,
-        "gooaye": 50,
-        "ticker_news": 95,
-        "macro": 26
-      },
-      "technical": {
-        "composite_score": 30,
-        "mom_20d": -2.272295783586742,
-        "cmf_score": 85,
-        "bias": "中性",
-        "rsi14": 48.64,
-        "drawdown_from_high_pct": -36.26,
-        "today_note": "趨勢偏弱，今天不建議新倉進場。",
-        "today_action": "今天不要買",
-        "buy_zone": "197.33 - 201.35",
-        "sell_zone": "331.49 - 347.74",
-        "stop_loss": "185.49 - 191.41",
-        "latest_close": 203.43,
-        "day_change_pct": 6.98,
-        "volume_ratio": 1.82,
-        "ignition_days_ago": 0,
-        "ignition_note": "爆量長紅點火（今天 +6.98%、量 1.82 倍）"
-      },
-      "chip": {
-        "score": 85,
-        "label": "法人偏多",
-        "foreign_net": null,
-        "trust_net": null,
-        "total_net": null,
-        "net_trend": "CMF=+0.141",
-        "net_summary": "Chaikin Money Flow(20)=+0.141",
-        "source": "CMF"
-      },
-      "events": {
-        "catalysts": [],
-        "risks": []
-      },
-      "gooaye": {
-        "score": 50,
-        "label": "中性觀察",
-        "opinion_count": 0,
-        "top_logic": "",
-        "top_quote": ""
-      },
-      "news": {
-        "score": 95,
-        "label": "偏多"
-      },
-      "ignition_reason": "爆量長紅點火（今天 +6.98%、量 1.82 倍）",
-      "detail": {
-        "latest_close": 203.43,
-        "bias": "中性",
-        "today_action": "今天不要買",
-        "buy_zone": "197.33 - 201.35",
-        "sell_zone": "331.49 - 347.74",
-        "stop_loss": "185.49 - 191.41",
-        "expected_return_pct": 70.2800270751335,
-        "risk_reward_ratio": 12.748522055479759,
-        "agents": [
-          {
-            "name": "趨勢代理",
-            "signal": "中性",
-            "confidence": 65,
-            "summary": "價格與均線排列顯示 中性，MACD呈 黃金交叉，趨勢延續中。"
-          },
-          {
-            "name": "動能代理",
-            "signal": "偏多",
-            "confidence": 75,
-            "summary": "RSI 與最近價格動能偏 偏多，MACD柱狀圖動能偏 增強。"
-          },
-          {
-            "name": "突破代理",
-            "signal": "偏多",
-            "confidence": 70,
-            "summary": "股價距離 20 日高點不遠，量比 1.78 倍，布林頻寬呈 波動擴張 (18.0%)。"
-          },
-          {
-            "name": "回檔承接代理",
-            "signal": "中性",
-            "confidence": 50,
-            "summary": "觀察是否出現回檔後可承接的位置，目前偏 中性。"
-          },
-          {
-            "name": "風險代理",
-            "signal": "偏空",
-            "confidence": 80,
-            "summary": "ATR 波動率 6.43%，風險評估為 偏高。"
-          },
-          {
-            "name": "Warren Buffett (巴菲特)",
-            "signal": "Bearish",
-            "confidence": 90,
-            "summary": "財務實力虛弱 (F-Score: 0/9)，缺乏穩定盈餘與護城河，建議迴避。"
-          },
-          {
-            "name": "Charlie Munger (蒙格)",
-            "signal": "Bearish",
-            "confidence": 92,
-            "summary": "企業質量低劣，盈餘波動大且債務結構不佳，完全不符合合理估值買入偉大企業的原則。"
-          },
-          {
-            "name": "Ben Graham (葛拉漢)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "價格貼近合理價值，安全邊際不足，保持中性觀察。"
-          },
-          {
-            "name": "Aswath Damodaran (達莫達蘭)",
-            "signal": "Neutral",
-            "confidence": 75,
-            "summary": "最新定額折現模型顯示，當前市場定價已充分反映其內在價值。"
-          },
-          {
-            "name": "Cathie Wood (凱薩琳伍德)",
-            "signal": "Neutral",
-            "confidence": 60,
-            "summary": "未見顯著的顛覆性創新或硬核科技增長主線，暫不列為核心追蹤目標。"
-          },
-          {
-            "name": "Nassim Taleb (塔雷伯)",
-            "signal": "Bearish",
-            "confidence": 95,
-            "summary": "高估值 (PE: 0.0) 或財務極度脆弱，極易受尾部黑天鵝事件衝擊，屬於高風險Fragile標的。"
-          },
-          {
-            "name": "Peter Lynch (彼得林區)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "增長率與本益比匹配度適中，處於中性合理區間。"
-          },
-          {
-            "name": "Michael Burry (麥克貝瑞)",
-            "signal": "Neutral",
-            "confidence": 65,
-            "summary": "市場情緒與多空力量均衡，未見極端的非對稱套利機會。"
-          },
-          {
-            "name": "Stanley Druckenmiller (德魯肯米勒)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "技術面均線與價格纏繞，未形成明確的單邊趨勢信號。"
-          },
-          {
-            "name": "Bill Ackman (艾克曼)",
-            "signal": "Bearish",
-            "confidence": 85,
-            "summary": "基本面不穩定 (F-Score: 0/9)，業務結構繁雜且可預測性低，缺乏長線配置價值。"
-          },
-          {
-            "name": "股癌 (Gooaye)",
-            "signal": "中性",
-            "confidence": 40,
-            "summary": "股癌/社群輿情近期未明確點名此股，暫以中性看待。"
-          },
-          {
-            "name": "尼可拉斯楊Live",
-            "signal": "中性",
-            "confidence": 40,
-            "summary": "尼可拉斯楊最近一集未明確點名此股，暫以中性看待。"
-          }
-        ],
-        "horizons": [
-          {
-            "horizon": "短線",
-            "bias": "中性",
-            "entry_zone": "194.99 - 200.38",
-            "take_profit_zone": "198.17 - 206.18",
-            "stop_zone": "178.50 - 182.20",
-            "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
-          },
-          {
-            "horizon": "中線",
-            "bias": "中性",
-            "entry_zone": "184.97 - 193.26",
-            "take_profit_zone": "208.09 - 218.60",
-            "stop_zone": "169.00 - 174.40",
-            "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
-          },
-          {
-            "horizon": "長線",
-            "bias": "中性",
-            "entry_zone": "179.79 - 183.09",
-            "take_profit_zone": "231.21 - 252.23",
-            "stop_zone": "158.22 - 165.41",
-            "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
-          }
-        ],
-        "price_forecast": {
-          "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
-          "annualized_drift_pct": -17.3,
-          "annualized_volatility_pct": 60.6,
-          "verdict": "中長線偏弱·暫不進場",
-          "verdict_reason": "預測或趨勢偏弱，新倉宜保守，持股者注意保護停損。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
-          "horizons": [
-            {
-              "label": "3個月",
-              "days": 63,
-              "base": 194.84,
-              "low": 143.91,
-              "high": 263.79,
-              "expected_return_pct": -4.2,
-              "stance": "中性"
-            },
-            {
-              "label": "6個月",
-              "days": 126,
-              "base": 187.9,
-              "low": 122.42,
-              "high": 288.42,
-              "expected_return_pct": -7.6,
-              "stance": "偏空"
-            },
-            {
-              "label": "9個月",
-              "days": 189,
-              "base": 182.23,
-              "low": 107.83,
-              "high": 307.99,
-              "expected_return_pct": -10.4,
-              "stance": "偏空"
-            },
-            {
-              "label": "12個月",
-              "days": 252,
-              "base": 177.19,
-              "low": 96.67,
-              "high": 324.8,
-              "expected_return_pct": -12.9,
-              "stance": "偏空"
-            }
-          ]
-        }
-      }
-    },
-    {
       "ticker": "V",
       "symbol": "V",
       "name": "V",
@@ -13061,7 +12810,7 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": false,
-      "buy_score": 51,
+      "buy_score": 52,
       "recommendation": "中性觀望",
       "components": {
         "technical": 49,
@@ -13069,7 +12818,7 @@
         "chip_flow": 46,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 49,
@@ -13100,7 +12849,16 @@
         "source": "CMF"
       },
       "events": {
-        "catalysts": [],
+        "catalysts": [
+          {
+            "tag": "調升財測/上修",
+            "headline": "Visa Raised Its Dividend 16% After Buying Back $20.5 Billion of Stock - Nasdaq"
+          },
+          {
+            "tag": "分割/股息",
+            "headline": "Visa Raised Its Dividend 16% After Buying Back $20.5 Billion of Stock - Nasdaq"
+          }
+        ],
         "risks": []
       },
       "gooaye": {
@@ -13316,7 +13074,7 @@
         "chip_flow": 40,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 49,
@@ -13349,12 +13107,16 @@
       "events": {
         "catalysts": [
           {
-            "tag": "法說會/投資人日",
-            "headline": "Procter & Gamble (PG) Stock Sees Modest Fair Value Lift After Investor Day Updates - Yahoo Finance"
+            "tag": "調升財測/上修",
+            "headline": "Want Growing Dividend Income? Invest in These 4 Stocks That Raise Payouts Year After Year - The Globe and Mail"
           },
           {
-            "tag": "調升財測/上修",
-            "headline": "Procter & Gamble Shares Rise After TD Cowen Upgrades Stock to Buy and Raises Price Target to $193 - Yahoo Finance"
+            "tag": "分割/股息",
+            "headline": "Want Growing Dividend Income? Invest in These 4 Stocks That Raise Payouts Year After Year - The Globe and Mail"
+          },
+          {
+            "tag": "法說會/投資人日",
+            "headline": "Procter & Gamble (PG) Stock Sees Modest Fair Value Lift After Investor Day Updates - Yahoo Finance"
           }
         ],
         "risks": []
@@ -13572,7 +13334,7 @@
         "chip_flow": 54,
         "gooaye": 68,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 41,
@@ -13830,7 +13592,7 @@
         "chip_flow": 43,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 51,
@@ -14063,6 +13825,313 @@
       }
     },
     {
+      "ticker": "MTRN",
+      "symbol": "MTRN",
+      "name": "MTRN",
+      "market": "us",
+      "held": false,
+      "gooaye_named": false,
+      "market_mover": true,
+      "buy_score": 50,
+      "recommendation": "中性觀望",
+      "components": {
+        "technical": 30,
+        "relative_strength": 44,
+        "chip_flow": 85,
+        "gooaye": 50,
+        "ticker_news": 72,
+        "macro": 32
+      },
+      "technical": {
+        "composite_score": 30,
+        "mom_20d": -2.272295783586742,
+        "cmf_score": 85,
+        "bias": "中性",
+        "rsi14": 48.64,
+        "drawdown_from_high_pct": -36.26,
+        "today_note": "趨勢偏弱，今天不建議新倉進場。",
+        "today_action": "今天不要買",
+        "buy_zone": "197.33 - 201.35",
+        "sell_zone": "331.49 - 347.74",
+        "stop_loss": "185.49 - 191.41",
+        "latest_close": 203.43,
+        "day_change_pct": 6.98,
+        "volume_ratio": 1.82,
+        "ignition_days_ago": 0,
+        "ignition_note": "爆量長紅點火（今天 +6.98%、量 1.82 倍）"
+      },
+      "chip": {
+        "score": 85,
+        "label": "法人偏多",
+        "foreign_net": null,
+        "trust_net": null,
+        "total_net": null,
+        "net_trend": "CMF=+0.141",
+        "net_summary": "Chaikin Money Flow(20)=+0.141",
+        "source": "CMF"
+      },
+      "events": {
+        "catalysts": [],
+        "risks": []
+      },
+      "gooaye": {
+        "score": 50,
+        "label": "中性觀察",
+        "opinion_count": 0,
+        "top_logic": "",
+        "top_quote": ""
+      },
+      "news": {
+        "score": 72,
+        "label": "偏多"
+      },
+      "ignition_reason": "爆量長紅點火（今天 +6.98%、量 1.82 倍）",
+      "detail": {
+        "latest_close": 203.43,
+        "bias": "中性",
+        "today_action": "今天不要買",
+        "buy_zone": "197.33 - 201.35",
+        "sell_zone": "331.49 - 347.74",
+        "stop_loss": "185.49 - 191.41",
+        "expected_return_pct": 70.2800270751335,
+        "risk_reward_ratio": 12.748522055479759,
+        "agents": [
+          {
+            "name": "趨勢代理",
+            "signal": "中性",
+            "confidence": 65,
+            "summary": "價格與均線排列顯示 中性，MACD呈 黃金交叉，趨勢延續中。"
+          },
+          {
+            "name": "動能代理",
+            "signal": "偏多",
+            "confidence": 75,
+            "summary": "RSI 與最近價格動能偏 偏多，MACD柱狀圖動能偏 增強。"
+          },
+          {
+            "name": "突破代理",
+            "signal": "偏多",
+            "confidence": 70,
+            "summary": "股價距離 20 日高點不遠，量比 1.78 倍，布林頻寬呈 波動擴張 (18.0%)。"
+          },
+          {
+            "name": "回檔承接代理",
+            "signal": "中性",
+            "confidence": 50,
+            "summary": "觀察是否出現回檔後可承接的位置，目前偏 中性。"
+          },
+          {
+            "name": "風險代理",
+            "signal": "偏空",
+            "confidence": 80,
+            "summary": "ATR 波動率 6.43%，風險評估為 偏高。"
+          },
+          {
+            "name": "Warren Buffett (巴菲特)",
+            "signal": "Bearish",
+            "confidence": 90,
+            "summary": "財務實力虛弱 (F-Score: 0/9)，缺乏穩定盈餘與護城河，建議迴避。"
+          },
+          {
+            "name": "Charlie Munger (蒙格)",
+            "signal": "Bearish",
+            "confidence": 92,
+            "summary": "企業質量低劣，盈餘波動大且債務結構不佳，完全不符合合理估值買入偉大企業的原則。"
+          },
+          {
+            "name": "Ben Graham (葛拉漢)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "價格貼近合理價值，安全邊際不足，保持中性觀察。"
+          },
+          {
+            "name": "Aswath Damodaran (達莫達蘭)",
+            "signal": "Neutral",
+            "confidence": 75,
+            "summary": "最新定額折現模型顯示，當前市場定價已充分反映其內在價值。"
+          },
+          {
+            "name": "Cathie Wood (凱薩琳伍德)",
+            "signal": "Neutral",
+            "confidence": 60,
+            "summary": "未見顯著的顛覆性創新或硬核科技增長主線，暫不列為核心追蹤目標。"
+          },
+          {
+            "name": "Nassim Taleb (塔雷伯)",
+            "signal": "Bearish",
+            "confidence": 95,
+            "summary": "高估值 (PE: 0.0) 或財務極度脆弱，極易受尾部黑天鵝事件衝擊，屬於高風險Fragile標的。"
+          },
+          {
+            "name": "Peter Lynch (彼得林區)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "增長率與本益比匹配度適中，處於中性合理區間。"
+          },
+          {
+            "name": "Michael Burry (麥克貝瑞)",
+            "signal": "Neutral",
+            "confidence": 65,
+            "summary": "市場情緒與多空力量均衡，未見極端的非對稱套利機會。"
+          },
+          {
+            "name": "Stanley Druckenmiller (德魯肯米勒)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "技術面均線與價格纏繞，未形成明確的單邊趨勢信號。"
+          },
+          {
+            "name": "Bill Ackman (艾克曼)",
+            "signal": "Bearish",
+            "confidence": 85,
+            "summary": "基本面不穩定 (F-Score: 0/9)，業務結構繁雜且可預測性低，缺乏長線配置價值。"
+          },
+          {
+            "name": "股癌 (Gooaye)",
+            "signal": "中性",
+            "confidence": 40,
+            "summary": "股癌/社群輿情近期未明確點名此股，暫以中性看待。"
+          },
+          {
+            "name": "尼可拉斯楊Live",
+            "signal": "中性",
+            "confidence": 40,
+            "summary": "尼可拉斯楊最近一集未明確點名此股，暫以中性看待。"
+          }
+        ],
+        "horizons": [
+          {
+            "horizon": "短線",
+            "bias": "中性",
+            "entry_zone": "194.99 - 200.38",
+            "take_profit_zone": "198.17 - 206.18",
+            "stop_zone": "178.50 - 182.20",
+            "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
+          },
+          {
+            "horizon": "中線",
+            "bias": "中性",
+            "entry_zone": "184.97 - 193.26",
+            "take_profit_zone": "208.09 - 218.60",
+            "stop_zone": "169.00 - 174.40",
+            "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
+          },
+          {
+            "horizon": "長線",
+            "bias": "中性",
+            "entry_zone": "179.79 - 183.09",
+            "take_profit_zone": "231.21 - 252.23",
+            "stop_zone": "158.22 - 165.41",
+            "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
+          }
+        ],
+        "price_forecast": {
+          "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
+          "annualized_drift_pct": -17.3,
+          "annualized_volatility_pct": 60.6,
+          "verdict": "中長線偏弱·暫不進場",
+          "verdict_reason": "預測或趨勢偏弱，新倉宜保守，持股者注意保護停損。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
+          "horizons": [
+            {
+              "label": "3個月",
+              "days": 63,
+              "base": 194.84,
+              "low": 143.91,
+              "high": 263.79,
+              "expected_return_pct": -4.2,
+              "stance": "中性"
+            },
+            {
+              "label": "6個月",
+              "days": 126,
+              "base": 187.9,
+              "low": 122.42,
+              "high": 288.42,
+              "expected_return_pct": -7.6,
+              "stance": "偏空"
+            },
+            {
+              "label": "9個月",
+              "days": 189,
+              "base": 182.23,
+              "low": 107.83,
+              "high": 307.99,
+              "expected_return_pct": -10.4,
+              "stance": "偏空"
+            },
+            {
+              "label": "12個月",
+              "days": 252,
+              "base": 177.19,
+              "low": 96.67,
+              "high": 324.8,
+              "expected_return_pct": -12.9,
+              "stance": "偏空"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "ticker": "SPCX",
+      "symbol": "SPCX",
+      "name": "SPCX",
+      "market": "us",
+      "held": false,
+      "gooaye_named": false,
+      "market_mover": true,
+      "buy_score": 50,
+      "recommendation": "中性觀望",
+      "components": {
+        "technical": 50,
+        "relative_strength": 50,
+        "chip_flow": 50,
+        "gooaye": 50,
+        "ticker_news": 72,
+        "macro": 32
+      },
+      "technical": null,
+      "chip": null,
+      "events": {
+        "catalysts": [
+          {
+            "tag": "調升財測/上修",
+            "headline": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade) (NASDAQ:SPCX) - Seeking Alpha"
+          },
+          {
+            "tag": "新產品/量產",
+            "headline": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate - Yahoo Finance"
+          },
+          {
+            "tag": "購併/合作",
+            "headline": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate - Yahoo Finance"
+          }
+        ],
+        "risks": [
+          {
+            "tag": "解禁/大股東減持",
+            "headline": "SpaceX Stock Rallied Into Its Lockup Expiration, Just Like It Did in August - Yahoo Finance"
+          },
+          {
+            "tag": "財測下修",
+            "headline": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock. - Investor's Business Daily"
+          }
+        ]
+      },
+      "gooaye": {
+        "score": 50,
+        "label": "中性觀察",
+        "opinion_count": 0,
+        "top_logic": "",
+        "top_quote": ""
+      },
+      "news": {
+        "score": 72,
+        "label": "偏多"
+      },
+      "detail": null
+    },
+    {
       "ticker": "PLTR",
       "symbol": "PLTR",
       "name": "PLTR",
@@ -14078,7 +14147,7 @@
         "chip_flow": 42,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 41,
@@ -14109,7 +14178,12 @@
         "source": "CMF"
       },
       "events": {
-        "catalysts": [],
+        "catalysts": [
+          {
+            "tag": "分割/股息",
+            "headline": "Will Palantir Be Paying a Dividend in 5 Years? - Nasdaq"
+          }
+        ],
         "risks": []
       },
       "gooaye": {
@@ -14326,8 +14400,8 @@
         "relative_strength": 45,
         "chip_flow": 77,
         "gooaye": 50,
-        "ticker_news": 59,
-        "macro": 26
+        "ticker_news": 50,
+        "macro": 32
       },
       "technical": {
         "composite_score": 40,
@@ -14364,7 +14438,12 @@
             "headline": "Marvell (MRVL) Stock Gets Fair Value Trim As Analysts Split On Lumentum Deal - Yahoo Finance"
           }
         ],
-        "risks": []
+        "risks": [
+          {
+            "tag": "降評",
+            "headline": "MRVL Stock Price Target Slashed In Half: ‘Material Headwinds’ After Lumentum Deal, TD Cowen Says In Downgrade - Yahoo Finance"
+          }
+        ]
       },
       "gooaye": {
         "score": 50,
@@ -14374,7 +14453,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 59,
+        "score": 50,
         "label": "中性"
       },
       "ai_chain_layer": "🌐 網路互聯 Networking",
@@ -14581,7 +14660,7 @@
         "chip_flow": 79,
         "gooaye": 50,
         "ticker_news": 62,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 37,
@@ -14834,8 +14913,8 @@
         "relative_strength": 45,
         "chip_flow": 70,
         "gooaye": 50,
-        "ticker_news": 95,
-        "macro": 26
+        "ticker_news": 82,
+        "macro": 32
       },
       "technical": {
         "composite_score": 39,
@@ -14877,7 +14956,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 95,
+        "score": 82,
         "label": "偏多"
       },
       "ai_chain_layer": "💡 IP & 軟體 IP & Software",
@@ -15069,6 +15148,255 @@
       }
     },
     {
+      "ticker": "NVDA",
+      "symbol": "NVDA",
+      "name": "NVDA",
+      "market": "us",
+      "held": false,
+      "gooaye_named": false,
+      "market_mover": true,
+      "buy_score": 49,
+      "recommendation": "中性觀望",
+      "components": {
+        "technical": 63,
+        "relative_strength": 45,
+        "chip_flow": 27,
+        "gooaye": 50,
+        "ticker_news": 95,
+        "macro": 32
+      },
+      "technical": {
+        "composite_score": 63,
+        "mom_20d": -23.26253270002795,
+        "cmf_score": 27,
+        "bias": "偏空",
+        "rsi14": 32.6,
+        "drawdown_from_high_pct": -46.69,
+        "today_note": "⚡ 好股票大跌承接機會：AI 主線核心（🎮 計算核心 Compute Core），但短線被市場恐慌錯殺至超跌（RSI 33、自近期高點回落約 47%）。優質股在非理性下殺後常出現均值回歸反彈，策略上應「別人恐懼我貪婪」分批小量承接、留銀彈攤平，建議倉位 7.6%。務必嚴設停損於 107.93 - 112.67，若真跌破再停損出場。",
+        "today_action": "今天可小量買",
+        "buy_zone": "118.60 - 121.40",
+        "sell_zone": "133.91 - 140.28",
+        "stop_loss": "107.93 - 112.67",
+        "latest_close": 127.53,
+        "day_change_pct": 1.56,
+        "volume_ratio": 0.74,
+        "ignition_days_ago": null,
+        "ignition_note": ""
+      },
+      "chip": {
+        "score": 27,
+        "label": "法人偏空",
+        "foreign_net": null,
+        "trust_net": null,
+        "total_net": null,
+        "net_trend": "CMF=-0.089",
+        "net_summary": "Chaikin Money Flow(20)=-0.089",
+        "source": "CMF"
+      },
+      "events": {
+        "catalysts": [],
+        "risks": []
+      },
+      "gooaye": {
+        "score": 50,
+        "label": "中性觀察",
+        "opinion_count": 0,
+        "top_logic": "",
+        "top_quote": ""
+      },
+      "news": {
+        "score": 95,
+        "label": "偏多"
+      },
+      "ai_chain_layer": "🎮 計算核心 Compute Core",
+      "dip_reason": "距 60 日高點 -47%、RSI 33 超賣",
+      "detail": {
+        "latest_close": 127.53,
+        "bias": "偏空",
+        "today_action": "今天可小量買",
+        "buy_zone": "118.60 - 121.40",
+        "sell_zone": "133.91 - 140.28",
+        "stop_loss": "107.93 - 112.67",
+        "expected_return_pct": 8.861714376464036,
+        "risk_reward_ratio": 0.7137831787655894,
+        "agents": [
+          {
+            "name": "趨勢代理",
+            "signal": "偏空",
+            "confidence": 85,
+            "summary": "價格與均線排列顯示 偏空，MACD呈 死亡交叉，趨勢延續中。"
+          },
+          {
+            "name": "動能代理",
+            "signal": "中性",
+            "confidence": 55,
+            "summary": "RSI 與最近價格動能偏 中性，MACD柱狀圖動能偏 增強。"
+          },
+          {
+            "name": "突破代理",
+            "signal": "中性",
+            "confidence": 50,
+            "summary": "股價距離 20 日高點不遠，量比 0.80 倍，布林頻寬呈 波動擴張 (35.0%)。"
+          },
+          {
+            "name": "回檔承接代理",
+            "signal": "偏多",
+            "confidence": 70,
+            "summary": "觀察是否出現回檔後可承接的位置，目前偏 偏多。"
+          },
+          {
+            "name": "風險代理",
+            "signal": "偏空",
+            "confidence": 90,
+            "summary": "ATR 波動率 8.85%，風險評估為 偏高。"
+          },
+          {
+            "name": "Warren Buffett (巴菲特)",
+            "signal": "Bearish",
+            "confidence": 90,
+            "summary": "財務實力虛弱 (F-Score: 0/9)，缺乏穩定盈餘與護城河，建議迴避。"
+          },
+          {
+            "name": "Charlie Munger (蒙格)",
+            "signal": "Bearish",
+            "confidence": 92,
+            "summary": "企業質量低劣，盈餘波動大且債務結構不佳，完全不符合合理估值買入偉大企業的原則。"
+          },
+          {
+            "name": "Ben Graham (葛拉漢)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "價格貼近合理價值，安全邊際不足，保持中性觀察。"
+          },
+          {
+            "name": "Aswath Damodaran (達莫達蘭)",
+            "signal": "Neutral",
+            "confidence": 75,
+            "summary": "最新定額折現模型顯示，當前市場定價已充分反映其內在價值。"
+          },
+          {
+            "name": "Cathie Wood (凱薩琳伍德)",
+            "signal": "Bullish",
+            "confidence": 90,
+            "summary": "屬於硬核 AI 科技或 AI 基礎設施關鍵鏈條 (🎮 計算核心 Compute Core)，具備爆發性長線增長潛力。"
+          },
+          {
+            "name": "Nassim Taleb (塔雷伯)",
+            "signal": "Bearish",
+            "confidence": 95,
+            "summary": "高估值 (PE: 0.0) 或財務極度脆弱，極易受尾部黑天鵝事件衝擊，屬於高風險Fragile標的。"
+          },
+          {
+            "name": "Peter Lynch (彼得林區)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "增長率與本益比匹配度適中，處於中性合理區間。"
+          },
+          {
+            "name": "Michael Burry (麥克貝瑞)",
+            "signal": "Bullish",
+            "confidence": 85,
+            "summary": "股價技術面嚴重超跌或被市場極度恐慌性低估，提供了非對稱的多頭切入契機。"
+          },
+          {
+            "name": "Stanley Druckenmiller (德魯肯米勒)",
+            "signal": "Bearish",
+            "confidence": 85,
+            "summary": "弱勢空頭排列且跌破生命線，市場缺乏流動性支持，建議順勢看空。"
+          },
+          {
+            "name": "Bill Ackman (艾克曼)",
+            "signal": "Bearish",
+            "confidence": 85,
+            "summary": "基本面不穩定 (F-Score: 0/9)，業務結構繁雜且可預測性低，缺乏長線配置價值。"
+          },
+          {
+            "name": "股癌 (Gooaye)",
+            "signal": "中性",
+            "confidence": 40,
+            "summary": "股癌/社群輿情近期未明確點名此股，暫以中性看待。"
+          },
+          {
+            "name": "尼可拉斯楊Live",
+            "signal": "中性",
+            "confidence": 40,
+            "summary": "尼可拉斯楊最近一集未明確點名此股，暫以中性看待。"
+          }
+        ],
+        "horizons": [
+          {
+            "horizon": "短線",
+            "bias": "中性",
+            "entry_zone": "125.62 - 127.85",
+            "take_profit_zone": "129.31 - 134.53",
+            "stop_zone": "118.51 - 120.96",
+            "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
+          },
+          {
+            "horizon": "中線",
+            "bias": "中性",
+            "entry_zone": "121.15 - 122.80",
+            "take_profit_zone": "134.30 - 141.08",
+            "stop_zone": "112.83 - 116.44",
+            "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
+          },
+          {
+            "horizon": "長線",
+            "bias": "中性",
+            "entry_zone": "120.04 - 123.88",
+            "take_profit_zone": "149.22 - 162.79",
+            "stop_zone": "105.63 - 110.43",
+            "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
+          }
+        ],
+        "price_forecast": {
+          "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
+          "annualized_drift_pct": 5.0,
+          "annualized_volatility_pct": 46.0,
+          "verdict": "中長線中性·觀望",
+          "verdict_reason": "多空訊號互見，等趨勢或預測更明確再動作。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
+          "horizons": [
+            {
+              "label": "3個月",
+              "days": 63,
+              "base": 129.13,
+              "low": 102.59,
+              "high": 162.54,
+              "expected_return_pct": 1.3,
+              "stance": "中性"
+            },
+            {
+              "label": "6個月",
+              "days": 126,
+              "base": 130.5,
+              "low": 94.25,
+              "high": 180.69,
+              "expected_return_pct": 2.3,
+              "stance": "中性"
+            },
+            {
+              "label": "9個月",
+              "days": 189,
+              "base": 131.66,
+              "low": 88.38,
+              "high": 196.13,
+              "expected_return_pct": 3.2,
+              "stance": "中性"
+            },
+            {
+              "label": "12個月",
+              "days": 252,
+              "base": 132.73,
+              "low": 83.78,
+              "high": 210.3,
+              "expected_return_pct": 4.1,
+              "stance": "中性"
+            }
+          ]
+        }
+      }
+    },
+    {
       "ticker": "WDC",
       "symbol": "WDC",
       "name": "WDC",
@@ -15084,7 +15412,7 @@
         "chip_flow": 72,
         "gooaye": 50,
         "ticker_news": 54,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 40,
@@ -15119,10 +15447,6 @@
           {
             "tag": "分割/股息",
             "headline": "Sandisk's stock swings since the Western Digital split, explained - qz.com"
-          },
-          {
-            "tag": "財報優於預期",
-            "headline": "Western Digital Earnings Easily Beat Estimates. Why The Stock Is Falling Anyway. - Investor's Business Daily"
           }
         ],
         "risks": []
@@ -15327,9 +15651,9 @@
       }
     },
     {
-      "ticker": "ANET",
-      "symbol": "ANET",
-      "name": "ANET",
+      "ticker": "STX",
+      "symbol": "STX",
+      "name": "STX",
       "market": "us",
       "held": false,
       "gooaye_named": false,
@@ -15337,39 +15661,39 @@
       "buy_score": 49,
       "recommendation": "中性觀望",
       "components": {
-        "technical": 48,
+        "technical": 34,
         "relative_strength": 45,
-        "chip_flow": 49,
+        "chip_flow": 67,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
-        "composite_score": 48,
-        "mom_20d": -8.26114645542393,
-        "cmf_score": 49,
-        "bias": "中性",
-        "rsi14": 51.05,
-        "drawdown_from_high_pct": -12.54,
-        "today_note": "⚡ 好股票大跌承接機會：長線結構未破（仍站穩年線 MA120），但短線被市場恐慌錯殺至超跌（RSI 51、自近期高點回落約 13%）。優質股在非理性下殺後常出現均值回歸反彈，策略上應「別人恐懼我貪婪」分批小量承接、留銀彈攤平，建議倉位 19.9%。務必嚴設停損於 172.84 - 178.36，若真跌破再停損出場。",
+        "composite_score": 34,
+        "mom_20d": -6.530433493581311,
+        "cmf_score": 67,
+        "bias": "偏空",
+        "rsi14": 44.06,
+        "drawdown_from_high_pct": -46.11,
+        "today_note": "⚡ 好股票大跌承接機會：AI 主線核心（💾 儲存與記憶體 Memory & Storage），但短線被市場恐慌錯殺至超跌（RSI 44、自近期高點回落約 46%）。優質股在非理性下殺後常出現均值回歸反彈，策略上應「別人恐懼我貪婪」分批小量承接、留銀彈攤平，建議倉位 5.0%。務必嚴設停損於 393.16 - 410.44，若真跌破再停損出場。 (偵測到K線訊號: 錘頭線(看多))",
         "today_action": "今天可小量買",
-        "buy_zone": "183.87 - 188.07",
-        "sell_zone": "221.76 - 235.05",
-        "stop_loss": "172.84 - 178.36",
-        "latest_close": 189.56,
-        "day_change_pct": 0.79,
-        "volume_ratio": 0.69,
+        "buy_zone": "432.04 - 448.40",
+        "sell_zone": "535.02 - 560.49",
+        "stop_loss": "393.16 - 410.44",
+        "latest_close": 509.54,
+        "day_change_pct": 0.98,
+        "volume_ratio": 0.84,
         "ignition_days_ago": null,
         "ignition_note": ""
       },
       "chip": {
-        "score": 49,
-        "label": "法人中性",
+        "score": 67,
+        "label": "法人偏多",
         "foreign_net": null,
         "trust_net": null,
         "total_net": null,
-        "net_trend": "CMF=-0.002",
-        "net_summary": "Chaikin Money Flow(20)=-0.002",
+        "net_trend": "CMF=+0.070",
+        "net_summary": "Chaikin Money Flow(20)=+0.070",
         "source": "CMF"
       },
       "events": {
@@ -15387,17 +15711,17 @@
         "score": 95,
         "label": "偏多"
       },
-      "ai_chain_layer": "🌐 網路互聯 Networking",
-      "dip_reason": "距 60 日高點 -13%",
+      "ai_chain_layer": "💾 儲存與記憶體 Memory & Storage",
+      "dip_reason": "距 60 日高點 -46%",
       "detail": {
-        "latest_close": 189.56,
-        "bias": "中性",
+        "latest_close": 509.54,
+        "bias": "偏空",
         "today_action": "今天可小量買",
-        "buy_zone": "183.87 - 188.07",
-        "sell_zone": "221.76 - 235.05",
-        "stop_loss": "172.84 - 178.36",
-        "expected_return_pct": 22.017735990170408,
-        "risk_reward_ratio": 3.5560828300258907,
+        "buy_zone": "432.04 - 448.40",
+        "sell_zone": "535.02 - 560.49",
+        "stop_loss": "393.16 - 410.44",
+        "expected_return_pct": 8.860822386072286,
+        "risk_reward_ratio": 0.4398244056426943,
         "agents": [
           {
             "name": "趨勢代理",
@@ -15408,26 +15732,26 @@
           {
             "name": "動能代理",
             "signal": "中性",
-            "confidence": 55,
+            "confidence": 65,
             "summary": "RSI 與最近價格動能偏 中性，MACD柱狀圖動能偏 減弱。"
           },
           {
             "name": "突破代理",
             "signal": "中性",
             "confidence": 50,
-            "summary": "股價距離 20 日高點不遠，量比 0.70 倍，布林頻寬呈 波動擴張 (23.5%)。"
+            "summary": "股價距離 20 日高點不遠，量比 0.85 倍，布林頻寬呈 波動擴張 (27.3%)。"
           },
           {
             "name": "回檔承接代理",
             "signal": "中性",
-            "confidence": 50,
+            "confidence": 60,
             "summary": "觀察是否出現回檔後可承接的位置，目前偏 中性。"
           },
           {
             "name": "風險代理",
-            "signal": "中性",
-            "confidence": 70,
-            "summary": "ATR 波動率 5.94%，風險評估為 可控。"
+            "signal": "偏空",
+            "confidence": 80,
+            "summary": "ATR 波動率 8.78%，風險評估為 偏高。"
           },
           {
             "name": "Warren Buffett (巴菲特)",
@@ -15457,7 +15781,7 @@
             "name": "Cathie Wood (凱薩琳伍德)",
             "signal": "Bullish",
             "confidence": 90,
-            "summary": "屬於硬核 AI 科技或 AI 基礎設施關鍵鏈條 (🌐 網路互聯 Networking)，具備爆發性長線增長潛力。"
+            "summary": "屬於硬核 AI 科技或 AI 基礎設施關鍵鏈條 (💾 儲存與記憶體 Memory & Storage)，具備爆發性長線增長潛力。"
           },
           {
             "name": "Nassim Taleb (塔雷伯)",
@@ -15479,9 +15803,9 @@
           },
           {
             "name": "Stanley Druckenmiller (德魯肯米勒)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "技術面均線與價格纏繞，未形成明確的單邊趨勢信號。"
+            "signal": "Bearish",
+            "confidence": 85,
+            "summary": "弱勢空頭排列且跌破生命線，市場缺乏流動性支持，建議順勢看空。"
           },
           {
             "name": "Bill Ackman (艾克曼)",
@@ -15506,70 +15830,70 @@
           {
             "horizon": "短線",
             "bias": "中性",
-            "entry_zone": "186.72 - 190.51",
-            "take_profit_zone": "195.35 - 203.25",
-            "stop_zone": "176.82 - 180.49",
+            "entry_zone": "501.90 - 512.09",
+            "take_profit_zone": "527.76 - 549.08",
+            "stop_zone": "472.81 - 482.61",
             "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
           },
           {
             "horizon": "中線",
             "bias": "中性",
-            "entry_zone": "180.08 - 183.24",
-            "take_profit_zone": "204.52 - 214.85",
-            "stop_zone": "167.70 - 173.05",
+            "entry_zone": "484.06 - 489.96",
+            "take_profit_zone": "555.99 - 584.07",
+            "stop_zone": "446.83 - 461.09",
             "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
           },
           {
             "horizon": "長線",
-            "bias": "偏多",
-            "entry_zone": "170.60 - 178.40",
-            "take_profit_zone": "227.24 - 247.90",
-            "stop_zone": "156.99 - 164.13",
+            "bias": "中性",
+            "entry_zone": "458.59 - 475.35",
+            "take_profit_zone": "617.77 - 673.93",
+            "stop_zone": "418.31 - 437.32",
             "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
           }
         ],
         "price_forecast": {
           "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
-          "annualized_drift_pct": 21.5,
-          "annualized_volatility_pct": 56.6,
-          "verdict": "中長線偏多·逢回分批",
-          "verdict_reason": "中長期偏多但非全數確認，建議靠近買點區分批承接、不追高。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
+          "annualized_drift_pct": -22.0,
+          "annualized_volatility_pct": 72.6,
+          "verdict": "中長線偏空·建議減碼",
+          "verdict_reason": "趨勢與中長期預測同向偏空，宜降低部位或避開。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
           "horizons": [
             {
               "label": "3個月",
               "days": 63,
-              "base": 200.01,
-              "low": 150.7,
-              "high": 265.44,
-              "expected_return_pct": 5.5,
-              "stance": "偏多"
+              "base": 482.27,
+              "low": 335.54,
+              "high": 693.17,
+              "expected_return_pct": -5.4,
+              "stance": "偏空"
             },
             {
               "label": "6個月",
               "days": 126,
-              "base": 209.22,
-              "low": 140.21,
-              "high": 312.21,
-              "expected_return_pct": 10.4,
-              "stance": "偏多"
+              "base": 460.5,
+              "low": 275.69,
+              "high": 769.19,
+              "expected_return_pct": -9.6,
+              "stance": "偏空"
             },
             {
               "label": "9個月",
               "days": 189,
-              "base": 217.34,
-              "low": 133.12,
-              "high": 354.86,
-              "expected_return_pct": 14.7,
-              "stance": "偏多"
+              "base": 442.86,
+              "low": 236.26,
+              "high": 830.13,
+              "expected_return_pct": -13.1,
+              "stance": "偏空"
             },
             {
               "label": "12個月",
               "days": 252,
-              "base": 225.06,
-              "low": 127.77,
-              "high": 396.41,
-              "expected_return_pct": 18.7,
-              "stance": "看多"
+              "base": 427.31,
+              "low": 206.85,
+              "high": 882.74,
+              "expected_return_pct": -16.1,
+              "stance": "看空"
             }
           ]
         }
@@ -15590,8 +15914,8 @@
         "relative_strength": 52,
         "chip_flow": 70,
         "gooaye": 50,
-        "ticker_news": 95,
-        "macro": 26
+        "ticker_news": 80,
+        "macro": 32
       },
       "technical": {
         "composite_score": 28,
@@ -15638,7 +15962,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 95,
+        "score": 80,
         "label": "偏多"
       },
       "detail": {
@@ -15843,7 +16167,7 @@
         "chip_flow": 73,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 37,
@@ -16095,8 +16419,8 @@
         "relative_strength": 57,
         "chip_flow": 11,
         "gooaye": 50,
-        "ticker_news": 68,
-        "macro": 26
+        "ticker_news": 72,
+        "macro": 32
       },
       "technical": {
         "composite_score": 63,
@@ -16134,11 +16458,7 @@
           },
           {
             "tag": "庫藏股/回購",
-            "headline": "Ryanair shares higher as buyback and dividend offsets \"cost cliff\" warning (RYAAY:NASDAQ) - Seeking Alpha"
-          },
-          {
-            "tag": "分割/股息",
-            "headline": "Ryanair shares higher as buyback and dividend offsets \"cost cliff\" warning (RYAAY:NASDAQ) - Seeking Alpha"
+            "headline": "Ryanair: Fare Recovery And Another Buyback Support Our Buy Rating (NASDAQ:RYAAY) - Seeking Alpha"
           }
         ],
         "risks": []
@@ -16151,7 +16471,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 68,
+        "score": 72,
         "label": "偏多"
       },
       "ignition_reason": "爆量長紅點火（今天 +6.95%、量 2.11 倍）",
@@ -16342,563 +16662,6 @@
       }
     },
     {
-      "ticker": "SPCX",
-      "symbol": "SPCX",
-      "name": "SPCX",
-      "market": "us",
-      "held": false,
-      "gooaye_named": false,
-      "market_mover": true,
-      "buy_score": 48,
-      "recommendation": "中性觀望",
-      "components": {
-        "technical": 50,
-        "relative_strength": 50,
-        "chip_flow": 50,
-        "gooaye": 50,
-        "ticker_news": 41,
-        "macro": 26
-      },
-      "technical": null,
-      "chip": null,
-      "events": {
-        "catalysts": [
-          {
-            "tag": "購併/合作",
-            "headline": "Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off. - The Motley Fool"
-          },
-          {
-            "tag": "調升財測/上修",
-            "headline": "SpaceX: A $1.4 Trillion Problem Just Disappeared (Rating Upgrade) (NASDAQ:SPCX) - Seeking Alpha"
-          }
-        ],
-        "risks": [
-          {
-            "tag": "解禁/大股東減持",
-            "headline": "SpaceX Stock Rallied Into Its Lockup Expiration, Just Like It Did in August - Yahoo Finance"
-          },
-          {
-            "tag": "財測下修",
-            "headline": "Musk Makes Merger Jokes As Space Force Taps SpaceX, Rocket Lab For Mission. ARK Buys SPCX Stock. - Investor's Business Daily"
-          }
-        ]
-      },
-      "gooaye": {
-        "score": 50,
-        "label": "中性觀察",
-        "opinion_count": 0,
-        "top_logic": "",
-        "top_quote": ""
-      },
-      "news": {
-        "score": 41,
-        "label": "偏空"
-      },
-      "detail": null
-    },
-    {
-      "ticker": "STX",
-      "symbol": "STX",
-      "name": "STX",
-      "market": "us",
-      "held": false,
-      "gooaye_named": false,
-      "market_mover": false,
-      "buy_score": 48,
-      "recommendation": "中性觀望",
-      "components": {
-        "technical": 34,
-        "relative_strength": 45,
-        "chip_flow": 67,
-        "gooaye": 50,
-        "ticker_news": 95,
-        "macro": 26
-      },
-      "technical": {
-        "composite_score": 34,
-        "mom_20d": -6.530433493581311,
-        "cmf_score": 67,
-        "bias": "偏空",
-        "rsi14": 44.06,
-        "drawdown_from_high_pct": -46.11,
-        "today_note": "⚡ 好股票大跌承接機會：AI 主線核心（💾 儲存與記憶體 Memory & Storage），但短線被市場恐慌錯殺至超跌（RSI 44、自近期高點回落約 46%）。優質股在非理性下殺後常出現均值回歸反彈，策略上應「別人恐懼我貪婪」分批小量承接、留銀彈攤平，建議倉位 5.0%。務必嚴設停損於 393.16 - 410.44，若真跌破再停損出場。 (偵測到K線訊號: 錘頭線(看多))",
-        "today_action": "今天可小量買",
-        "buy_zone": "432.04 - 448.40",
-        "sell_zone": "535.02 - 560.49",
-        "stop_loss": "393.16 - 410.44",
-        "latest_close": 509.54,
-        "day_change_pct": 0.98,
-        "volume_ratio": 0.84,
-        "ignition_days_ago": null,
-        "ignition_note": ""
-      },
-      "chip": {
-        "score": 67,
-        "label": "法人偏多",
-        "foreign_net": null,
-        "trust_net": null,
-        "total_net": null,
-        "net_trend": "CMF=+0.070",
-        "net_summary": "Chaikin Money Flow(20)=+0.070",
-        "source": "CMF"
-      },
-      "events": {
-        "catalysts": [],
-        "risks": []
-      },
-      "gooaye": {
-        "score": 50,
-        "label": "中性觀察",
-        "opinion_count": 0,
-        "top_logic": "",
-        "top_quote": ""
-      },
-      "news": {
-        "score": 95,
-        "label": "偏多"
-      },
-      "ai_chain_layer": "💾 儲存與記憶體 Memory & Storage",
-      "dip_reason": "距 60 日高點 -46%",
-      "detail": {
-        "latest_close": 509.54,
-        "bias": "偏空",
-        "today_action": "今天可小量買",
-        "buy_zone": "432.04 - 448.40",
-        "sell_zone": "535.02 - 560.49",
-        "stop_loss": "393.16 - 410.44",
-        "expected_return_pct": 8.860822386072286,
-        "risk_reward_ratio": 0.4398244056426943,
-        "agents": [
-          {
-            "name": "趨勢代理",
-            "signal": "中性",
-            "confidence": 65,
-            "summary": "價格與均線排列顯示 中性，MACD呈 黃金交叉，趨勢延續中。"
-          },
-          {
-            "name": "動能代理",
-            "signal": "中性",
-            "confidence": 65,
-            "summary": "RSI 與最近價格動能偏 中性，MACD柱狀圖動能偏 減弱。"
-          },
-          {
-            "name": "突破代理",
-            "signal": "中性",
-            "confidence": 50,
-            "summary": "股價距離 20 日高點不遠，量比 0.85 倍，布林頻寬呈 波動擴張 (27.3%)。"
-          },
-          {
-            "name": "回檔承接代理",
-            "signal": "中性",
-            "confidence": 60,
-            "summary": "觀察是否出現回檔後可承接的位置，目前偏 中性。"
-          },
-          {
-            "name": "風險代理",
-            "signal": "偏空",
-            "confidence": 80,
-            "summary": "ATR 波動率 8.78%，風險評估為 偏高。"
-          },
-          {
-            "name": "Warren Buffett (巴菲特)",
-            "signal": "Bearish",
-            "confidence": 90,
-            "summary": "財務實力虛弱 (F-Score: 0/9)，缺乏穩定盈餘與護城河，建議迴避。"
-          },
-          {
-            "name": "Charlie Munger (蒙格)",
-            "signal": "Bearish",
-            "confidence": 92,
-            "summary": "企業質量低劣，盈餘波動大且債務結構不佳，完全不符合合理估值買入偉大企業的原則。"
-          },
-          {
-            "name": "Ben Graham (葛拉漢)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "價格貼近合理價值，安全邊際不足，保持中性觀察。"
-          },
-          {
-            "name": "Aswath Damodaran (達莫達蘭)",
-            "signal": "Neutral",
-            "confidence": 75,
-            "summary": "最新定額折現模型顯示，當前市場定價已充分反映其內在價值。"
-          },
-          {
-            "name": "Cathie Wood (凱薩琳伍德)",
-            "signal": "Bullish",
-            "confidence": 90,
-            "summary": "屬於硬核 AI 科技或 AI 基礎設施關鍵鏈條 (💾 儲存與記憶體 Memory & Storage)，具備爆發性長線增長潛力。"
-          },
-          {
-            "name": "Nassim Taleb (塔雷伯)",
-            "signal": "Bearish",
-            "confidence": 95,
-            "summary": "高估值 (PE: 0.0) 或財務極度脆弱，極易受尾部黑天鵝事件衝擊，屬於高風險Fragile標的。"
-          },
-          {
-            "name": "Peter Lynch (彼得林區)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "增長率與本益比匹配度適中，處於中性合理區間。"
-          },
-          {
-            "name": "Michael Burry (麥克貝瑞)",
-            "signal": "Neutral",
-            "confidence": 65,
-            "summary": "市場情緒與多空力量均衡，未見極端的非對稱套利機會。"
-          },
-          {
-            "name": "Stanley Druckenmiller (德魯肯米勒)",
-            "signal": "Bearish",
-            "confidence": 85,
-            "summary": "弱勢空頭排列且跌破生命線，市場缺乏流動性支持，建議順勢看空。"
-          },
-          {
-            "name": "Bill Ackman (艾克曼)",
-            "signal": "Bearish",
-            "confidence": 85,
-            "summary": "基本面不穩定 (F-Score: 0/9)，業務結構繁雜且可預測性低，缺乏長線配置價值。"
-          },
-          {
-            "name": "股癌 (Gooaye)",
-            "signal": "中性",
-            "confidence": 40,
-            "summary": "股癌/社群輿情近期未明確點名此股，暫以中性看待。"
-          },
-          {
-            "name": "尼可拉斯楊Live",
-            "signal": "中性",
-            "confidence": 40,
-            "summary": "尼可拉斯楊最近一集未明確點名此股，暫以中性看待。"
-          }
-        ],
-        "horizons": [
-          {
-            "horizon": "短線",
-            "bias": "中性",
-            "entry_zone": "501.90 - 512.09",
-            "take_profit_zone": "527.76 - 549.08",
-            "stop_zone": "472.81 - 482.61",
-            "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
-          },
-          {
-            "horizon": "中線",
-            "bias": "中性",
-            "entry_zone": "484.06 - 489.96",
-            "take_profit_zone": "555.99 - 584.07",
-            "stop_zone": "446.83 - 461.09",
-            "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
-          },
-          {
-            "horizon": "長線",
-            "bias": "中性",
-            "entry_zone": "458.59 - 475.35",
-            "take_profit_zone": "617.77 - 673.93",
-            "stop_zone": "418.31 - 437.32",
-            "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
-          }
-        ],
-        "price_forecast": {
-          "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
-          "annualized_drift_pct": -22.0,
-          "annualized_volatility_pct": 72.6,
-          "verdict": "中長線偏空·建議減碼",
-          "verdict_reason": "趨勢與中長期預測同向偏空，宜降低部位或避開。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
-          "horizons": [
-            {
-              "label": "3個月",
-              "days": 63,
-              "base": 482.27,
-              "low": 335.54,
-              "high": 693.17,
-              "expected_return_pct": -5.4,
-              "stance": "偏空"
-            },
-            {
-              "label": "6個月",
-              "days": 126,
-              "base": 460.5,
-              "low": 275.69,
-              "high": 769.19,
-              "expected_return_pct": -9.6,
-              "stance": "偏空"
-            },
-            {
-              "label": "9個月",
-              "days": 189,
-              "base": 442.86,
-              "low": 236.26,
-              "high": 830.13,
-              "expected_return_pct": -13.1,
-              "stance": "偏空"
-            },
-            {
-              "label": "12個月",
-              "days": 252,
-              "base": 427.31,
-              "low": 206.85,
-              "high": 882.74,
-              "expected_return_pct": -16.1,
-              "stance": "看空"
-            }
-          ]
-        }
-      }
-    },
-    {
-      "ticker": "AAL",
-      "symbol": "AAL",
-      "name": "AAL",
-      "market": "us",
-      "held": false,
-      "gooaye_named": false,
-      "market_mover": true,
-      "buy_score": 47,
-      "recommendation": "中性觀望",
-      "components": {
-        "technical": 41,
-        "relative_strength": 43,
-        "chip_flow": 52,
-        "gooaye": 50,
-        "ticker_news": 95,
-        "macro": 26
-      },
-      "technical": {
-        "composite_score": 41,
-        "mom_20d": -2.930130210574289,
-        "cmf_score": 52,
-        "bias": "中性",
-        "rsi14": 53.83,
-        "drawdown_from_high_pct": -8.76,
-        "today_note": "🔥 爆量長紅點火：今天單日 +9.3%、量 1.5 倍均量。歷史回測顯示點火後 1~3 個月平均跑贏同族群，今天先買第一批（約 10%），隔天回測不破點火日低點再加碼；停損設點火日低點 12.26，收盤跌破就走。",
-        "today_action": "今天可小量買",
-        "buy_zone": "12.53 - 12.58",
-        "sell_zone": "14.99 - 16.02",
-        "stop_loss": "11.78 - 12.16",
-        "latest_close": 12.92,
-        "day_change_pct": 9.31,
-        "volume_ratio": 1.46,
-        "ignition_days_ago": 0,
-        "ignition_note": "爆量長紅點火（今天 +9.31%、量 1.46 倍）"
-      },
-      "chip": {
-        "score": 52,
-        "label": "法人中性",
-        "foreign_net": null,
-        "trust_net": null,
-        "total_net": null,
-        "net_trend": "CMF=+0.012",
-        "net_summary": "Chaikin Money Flow(20)=+0.012",
-        "source": "CMF"
-      },
-      "events": {
-        "catalysts": [
-          {
-            "tag": "獲利創高",
-            "headline": "Warren Buffett's Favorite Stock Market Indicator Just Hit an All-Time High. Here's What That Means for Investors - The Motley Fool"
-          }
-        ],
-        "risks": []
-      },
-      "gooaye": {
-        "score": 50,
-        "label": "中性觀察",
-        "opinion_count": 0,
-        "top_logic": "",
-        "top_quote": ""
-      },
-      "news": {
-        "score": 95,
-        "label": "偏多"
-      },
-      "ignition_reason": "爆量長紅點火（今天 +9.31%、量 1.46 倍）",
-      "detail": {
-        "latest_close": 12.92,
-        "bias": "中性",
-        "today_action": "今天可小量買",
-        "buy_zone": "12.53 - 12.58",
-        "sell_zone": "14.99 - 16.02",
-        "stop_loss": "11.78 - 12.16",
-        "expected_return_pct": 21.36986301369861,
-        "risk_reward_ratio": 5.3009708737863965,
-        "agents": [
-          {
-            "name": "趨勢代理",
-            "signal": "中性",
-            "confidence": 65,
-            "summary": "價格與均線排列顯示 中性，MACD呈 死亡交叉，趨勢延續中。"
-          },
-          {
-            "name": "動能代理",
-            "signal": "偏多",
-            "confidence": 85,
-            "summary": "RSI 與最近價格動能偏 偏多，MACD柱狀圖動能偏 增強。"
-          },
-          {
-            "name": "突破代理",
-            "signal": "偏多",
-            "confidence": 70,
-            "summary": "股價距離 20 日高點不遠，量比 1.42 倍，布林頻寬呈 波動擴張 (15.6%)。"
-          },
-          {
-            "name": "回檔承接代理",
-            "signal": "中性",
-            "confidence": 60,
-            "summary": "觀察是否出現回檔後可承接的位置，目前偏 中性。"
-          },
-          {
-            "name": "風險代理",
-            "signal": "中性",
-            "confidence": 60,
-            "summary": "ATR 波動率 4.46%，風險評估為 可控。"
-          },
-          {
-            "name": "Warren Buffett (巴菲特)",
-            "signal": "Bearish",
-            "confidence": 90,
-            "summary": "財務實力虛弱 (F-Score: 0/9)，缺乏穩定盈餘與護城河，建議迴避。"
-          },
-          {
-            "name": "Charlie Munger (蒙格)",
-            "signal": "Bearish",
-            "confidence": 92,
-            "summary": "企業質量低劣，盈餘波動大且債務結構不佳，完全不符合合理估值買入偉大企業的原則。"
-          },
-          {
-            "name": "Ben Graham (葛拉漢)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "價格貼近合理價值，安全邊際不足，保持中性觀察。"
-          },
-          {
-            "name": "Aswath Damodaran (達莫達蘭)",
-            "signal": "Neutral",
-            "confidence": 75,
-            "summary": "最新定額折現模型顯示，當前市場定價已充分反映其內在價值。"
-          },
-          {
-            "name": "Cathie Wood (凱薩琳伍德)",
-            "signal": "Neutral",
-            "confidence": 60,
-            "summary": "未見顯著的顛覆性創新或硬核科技增長主線，暫不列為核心追蹤目標。"
-          },
-          {
-            "name": "Nassim Taleb (塔雷伯)",
-            "signal": "Bearish",
-            "confidence": 95,
-            "summary": "高估值 (PE: 0.0) 或財務極度脆弱，極易受尾部黑天鵝事件衝擊，屬於高風險Fragile標的。"
-          },
-          {
-            "name": "Peter Lynch (彼得林區)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "增長率與本益比匹配度適中，處於中性合理區間。"
-          },
-          {
-            "name": "Michael Burry (麥克貝瑞)",
-            "signal": "Neutral",
-            "confidence": 65,
-            "summary": "市場情緒與多空力量均衡，未見極端的非對稱套利機會。"
-          },
-          {
-            "name": "Stanley Druckenmiller (德魯肯米勒)",
-            "signal": "Neutral",
-            "confidence": 70,
-            "summary": "技術面均線與價格纏繞，未形成明確的單邊趨勢信號。"
-          },
-          {
-            "name": "Bill Ackman (艾克曼)",
-            "signal": "Bearish",
-            "confidence": 85,
-            "summary": "基本面不穩定 (F-Score: 0/9)，業務結構繁雜且可預測性低，缺乏長線配置價值。"
-          },
-          {
-            "name": "股癌 (Gooaye)",
-            "signal": "中性",
-            "confidence": 40,
-            "summary": "股癌/社群輿情近期未明確點名此股，暫以中性看待。"
-          },
-          {
-            "name": "尼可拉斯楊Live",
-            "signal": "中性",
-            "confidence": 40,
-            "summary": "尼可拉斯楊最近一集未明確點名此股，暫以中性看待。"
-          }
-        ],
-        "horizons": [
-          {
-            "horizon": "短線",
-            "bias": "偏多",
-            "entry_zone": "12.00 - 12.73",
-            "take_profit_zone": "12.06 - 12.55",
-            "stop_zone": "11.23 - 11.46",
-            "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
-          },
-          {
-            "horizon": "中線",
-            "bias": "中性",
-            "entry_zone": "11.63 - 12.27",
-            "take_profit_zone": "12.42 - 13.05",
-            "stop_zone": "10.76 - 11.10",
-            "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
-          },
-          {
-            "horizon": "長線",
-            "bias": "中性",
-            "entry_zone": "11.45 - 11.63",
-            "take_profit_zone": "13.80 - 15.06",
-            "stop_zone": "10.07 - 10.53",
-            "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
-          }
-        ],
-        "price_forecast": {
-          "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
-          "annualized_drift_pct": -5.9,
-          "annualized_volatility_pct": 48.6,
-          "verdict": "中長線偏弱·暫不進場",
-          "verdict_reason": "預測或趨勢偏弱，新倉宜保守，持股者注意保護停損。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
-          "horizons": [
-            {
-              "label": "3個月",
-              "days": 63,
-              "base": 12.73,
-              "low": 9.99,
-              "high": 16.23,
-              "expected_return_pct": -1.5,
-              "stance": "中性"
-            },
-            {
-              "label": "6個月",
-              "days": 126,
-              "base": 12.57,
-              "low": 8.92,
-              "high": 17.72,
-              "expected_return_pct": -2.7,
-              "stance": "中性"
-            },
-            {
-              "label": "9個月",
-              "days": 189,
-              "base": 12.44,
-              "low": 8.17,
-              "high": 18.94,
-              "expected_return_pct": -3.7,
-              "stance": "中性"
-            },
-            {
-              "label": "12個月",
-              "days": 252,
-              "base": 12.32,
-              "low": 7.58,
-              "high": 20.02,
-              "expected_return_pct": -4.6,
-              "stance": "中性"
-            }
-          ]
-        }
-      }
-    },
-    {
       "ticker": "ANT",
       "symbol": "ANT",
       "name": "ANT",
@@ -16906,24 +16669,29 @@
       "held": false,
       "gooaye_named": false,
       "market_mover": true,
-      "buy_score": 47,
+      "buy_score": 48,
       "recommendation": "中性觀望",
       "components": {
         "technical": 50,
         "relative_strength": 50,
         "chip_flow": 50,
         "gooaye": 50,
-        "ticker_news": 5,
-        "macro": 26
+        "ticker_news": 28,
+        "macro": 32
       },
       "technical": null,
       "chip": null,
       "events": {
-        "catalysts": [],
+        "catalysts": [
+          {
+            "tag": "調升財測/上修",
+            "headline": "Anthropic Gets Bullish Rating On This Long-Term Opportunity - Investor's Business Daily"
+          }
+        ],
         "risks": [
           {
             "tag": "解禁/大股東減持",
-            "headline": "Prediction: Anthropic Stock Will Do This After the Dec. 15 Lock-Up Expiration, According to History - Nasdaq"
+            "headline": "Ratings Monday, 303 Million Shares Unlock Tuesday: Anthropic's Biggest Week Since Its IPO - FinanceFeeds"
           }
         ]
       },
@@ -16935,7 +16703,7 @@
         "top_quote": ""
       },
       "news": {
-        "score": 5,
+        "score": 28,
         "label": "偏空"
       },
       "detail": null
@@ -16956,7 +16724,7 @@
         "chip_flow": 35,
         "gooaye": 50,
         "ticker_news": 95,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 44,
@@ -16989,12 +16757,12 @@
       "events": {
         "catalysts": [
           {
-            "tag": "分割/股息",
-            "headline": "Mastercard Just Hiked Its Dividend by Almost 15%. If You Can Be Patient, MA Stock Is a Good Buy Here. - Barchart.com"
-          },
-          {
             "tag": "財報優於預期",
             "headline": "Mastercard (MA) Stock Forecast and Price Target 2026 $MA - MarketBeat"
+          },
+          {
+            "tag": "分割/股息",
+            "headline": "Mastercard Just Hiked Its Dividend by Almost 15%. If You Can Be Patient, MA Stock Is a Good Buy Here. - Barchart.com"
           }
         ],
         "risks": [
@@ -17202,6 +16970,255 @@
       }
     },
     {
+      "ticker": "ANET",
+      "symbol": "ANET",
+      "name": "ANET",
+      "market": "us",
+      "held": false,
+      "gooaye_named": false,
+      "market_mover": false,
+      "buy_score": 47,
+      "recommendation": "中性觀望",
+      "components": {
+        "technical": 48,
+        "relative_strength": 45,
+        "chip_flow": 49,
+        "gooaye": 50,
+        "ticker_news": 50,
+        "macro": 32
+      },
+      "technical": {
+        "composite_score": 48,
+        "mom_20d": -8.26114645542393,
+        "cmf_score": 49,
+        "bias": "中性",
+        "rsi14": 51.05,
+        "drawdown_from_high_pct": -12.54,
+        "today_note": "⚡ 好股票大跌承接機會：長線結構未破（仍站穩年線 MA120），但短線被市場恐慌錯殺至超跌（RSI 51、自近期高點回落約 13%）。優質股在非理性下殺後常出現均值回歸反彈，策略上應「別人恐懼我貪婪」分批小量承接、留銀彈攤平，建議倉位 19.9%。務必嚴設停損於 172.84 - 178.36，若真跌破再停損出場。",
+        "today_action": "今天可小量買",
+        "buy_zone": "183.87 - 188.07",
+        "sell_zone": "221.76 - 235.05",
+        "stop_loss": "172.84 - 178.36",
+        "latest_close": 189.56,
+        "day_change_pct": 0.79,
+        "volume_ratio": 0.69,
+        "ignition_days_ago": null,
+        "ignition_note": ""
+      },
+      "chip": {
+        "score": 49,
+        "label": "法人中性",
+        "foreign_net": null,
+        "trust_net": null,
+        "total_net": null,
+        "net_trend": "CMF=-0.002",
+        "net_summary": "Chaikin Money Flow(20)=-0.002",
+        "source": "CMF"
+      },
+      "events": {
+        "catalysts": [],
+        "risks": []
+      },
+      "gooaye": {
+        "score": 50,
+        "label": "中性觀察",
+        "opinion_count": 0,
+        "top_logic": "",
+        "top_quote": ""
+      },
+      "news": {
+        "score": 50,
+        "label": "中性"
+      },
+      "ai_chain_layer": "🌐 網路互聯 Networking",
+      "dip_reason": "距 60 日高點 -13%",
+      "detail": {
+        "latest_close": 189.56,
+        "bias": "中性",
+        "today_action": "今天可小量買",
+        "buy_zone": "183.87 - 188.07",
+        "sell_zone": "221.76 - 235.05",
+        "stop_loss": "172.84 - 178.36",
+        "expected_return_pct": 22.017735990170408,
+        "risk_reward_ratio": 3.5560828300258907,
+        "agents": [
+          {
+            "name": "趨勢代理",
+            "signal": "中性",
+            "confidence": 65,
+            "summary": "價格與均線排列顯示 中性，MACD呈 黃金交叉，趨勢延續中。"
+          },
+          {
+            "name": "動能代理",
+            "signal": "中性",
+            "confidence": 55,
+            "summary": "RSI 與最近價格動能偏 中性，MACD柱狀圖動能偏 減弱。"
+          },
+          {
+            "name": "突破代理",
+            "signal": "中性",
+            "confidence": 50,
+            "summary": "股價距離 20 日高點不遠，量比 0.70 倍，布林頻寬呈 波動擴張 (23.5%)。"
+          },
+          {
+            "name": "回檔承接代理",
+            "signal": "中性",
+            "confidence": 50,
+            "summary": "觀察是否出現回檔後可承接的位置，目前偏 中性。"
+          },
+          {
+            "name": "風險代理",
+            "signal": "中性",
+            "confidence": 70,
+            "summary": "ATR 波動率 5.94%，風險評估為 可控。"
+          },
+          {
+            "name": "Warren Buffett (巴菲特)",
+            "signal": "Bearish",
+            "confidence": 90,
+            "summary": "財務實力虛弱 (F-Score: 0/9)，缺乏穩定盈餘與護城河，建議迴避。"
+          },
+          {
+            "name": "Charlie Munger (蒙格)",
+            "signal": "Bearish",
+            "confidence": 92,
+            "summary": "企業質量低劣，盈餘波動大且債務結構不佳，完全不符合合理估值買入偉大企業的原則。"
+          },
+          {
+            "name": "Ben Graham (葛拉漢)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "價格貼近合理價值，安全邊際不足，保持中性觀察。"
+          },
+          {
+            "name": "Aswath Damodaran (達莫達蘭)",
+            "signal": "Neutral",
+            "confidence": 75,
+            "summary": "最新定額折現模型顯示，當前市場定價已充分反映其內在價值。"
+          },
+          {
+            "name": "Cathie Wood (凱薩琳伍德)",
+            "signal": "Bullish",
+            "confidence": 90,
+            "summary": "屬於硬核 AI 科技或 AI 基礎設施關鍵鏈條 (🌐 網路互聯 Networking)，具備爆發性長線增長潛力。"
+          },
+          {
+            "name": "Nassim Taleb (塔雷伯)",
+            "signal": "Bearish",
+            "confidence": 95,
+            "summary": "高估值 (PE: 0.0) 或財務極度脆弱，極易受尾部黑天鵝事件衝擊，屬於高風險Fragile標的。"
+          },
+          {
+            "name": "Peter Lynch (彼得林區)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "增長率與本益比匹配度適中，處於中性合理區間。"
+          },
+          {
+            "name": "Michael Burry (麥克貝瑞)",
+            "signal": "Neutral",
+            "confidence": 65,
+            "summary": "市場情緒與多空力量均衡，未見極端的非對稱套利機會。"
+          },
+          {
+            "name": "Stanley Druckenmiller (德魯肯米勒)",
+            "signal": "Neutral",
+            "confidence": 70,
+            "summary": "技術面均線與價格纏繞，未形成明確的單邊趨勢信號。"
+          },
+          {
+            "name": "Bill Ackman (艾克曼)",
+            "signal": "Bearish",
+            "confidence": 85,
+            "summary": "基本面不穩定 (F-Score: 0/9)，業務結構繁雜且可預測性低，缺乏長線配置價值。"
+          },
+          {
+            "name": "股癌 (Gooaye)",
+            "signal": "中性",
+            "confidence": 40,
+            "summary": "股癌/社群輿情近期未明確點名此股，暫以中性看待。"
+          },
+          {
+            "name": "尼可拉斯楊Live",
+            "signal": "中性",
+            "confidence": 40,
+            "summary": "尼可拉斯楊最近一集未明確點名此股，暫以中性看待。"
+          }
+        ],
+        "horizons": [
+          {
+            "horizon": "短線",
+            "bias": "中性",
+            "entry_zone": "186.72 - 190.51",
+            "take_profit_zone": "195.35 - 203.25",
+            "stop_zone": "176.82 - 180.49",
+            "summary": "短線以 1 到 3 週為主，進場區錨定前日 Pivots 支撐 s1 與 pp。"
+          },
+          {
+            "horizon": "中線",
+            "bias": "中性",
+            "entry_zone": "180.08 - 183.24",
+            "take_profit_zone": "204.52 - 214.85",
+            "stop_zone": "167.70 - 173.05",
+            "summary": "中線要求 20% 的預期報酬空間，進場區間位於阻力關卡 s2 至 s1。"
+          },
+          {
+            "horizon": "長線",
+            "bias": "偏多",
+            "entry_zone": "170.60 - 178.40",
+            "take_profit_zone": "227.24 - 247.90",
+            "stop_zone": "156.99 - 164.13",
+            "summary": "長線順應大趨勢，進場區置於 s2 以下以拉開足夠的安全邊際。"
+          }
+        ],
+        "price_forecast": {
+          "method": "歷史漂移 + 波動度錐（±1σ）統計推估，已對長天期衰減並收斂分析師目標價。",
+          "annualized_drift_pct": 21.5,
+          "annualized_volatility_pct": 56.6,
+          "verdict": "中長線偏多·逢回分批",
+          "verdict_reason": "中長期偏多但非全數確認，建議靠近買點區分批承接、不追高。（此為 3–12 個月中長線觀點；今天該不該進場，以上方『今日操作結論』的短線買賣點為準。）",
+          "horizons": [
+            {
+              "label": "3個月",
+              "days": 63,
+              "base": 200.01,
+              "low": 150.7,
+              "high": 265.44,
+              "expected_return_pct": 5.5,
+              "stance": "偏多"
+            },
+            {
+              "label": "6個月",
+              "days": 126,
+              "base": 209.22,
+              "low": 140.21,
+              "high": 312.21,
+              "expected_return_pct": 10.4,
+              "stance": "偏多"
+            },
+            {
+              "label": "9個月",
+              "days": 189,
+              "base": 217.34,
+              "low": 133.12,
+              "high": 354.86,
+              "expected_return_pct": 14.7,
+              "stance": "偏多"
+            },
+            {
+              "label": "12個月",
+              "days": 252,
+              "base": 225.06,
+              "low": 127.77,
+              "high": 396.41,
+              "expected_return_pct": 18.7,
+              "stance": "看多"
+            }
+          ]
+        }
+      }
+    },
+    {
       "ticker": "3017",
       "symbol": "3017.TW",
       "name": "奇鋐",
@@ -17217,7 +17234,7 @@
         "chip_flow": 35,
         "gooaye": 68,
         "ticker_news": 39,
-        "macro": 26
+        "macro": 32
       },
       "technical": {
         "composite_score": 51,
