@@ -1672,5 +1672,14 @@
     "top_score": 80,
     "strong_buy": 5,
     "pick_count": 50
+  },
+  {
+    "date": "2026-12-16",
+    "generated_at": "2026-12-16T00:08:12+08:00",
+    "macro_score": 41,
+    "top_ticker": "RLAY",
+    "top_score": 79,
+    "strong_buy": 6,
+    "pick_count": 50
   }
 ]
