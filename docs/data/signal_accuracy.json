@@ -1,19 +1,19 @@
 {
- "generated_at": "2026-12-16T19:18:01",
- "n_signals": 3576,
+ "generated_at": "2026-12-17T02:40:06",
+ "n_signals": 3626,
  "n_with_outcomes": 2108,
  "rolling_days": 252,
  "min_sample": 30,
  "signal_accuracy": {
   "BUY_NOW": {
    "5d": {
-    "n": 461,
+    "n": 464,
     "hit_rate_pct": 37.3,
     "ci95": [
      33.0,
      41.8
     ],
-    "mean_excess_pct": -3.62,
+    "mean_excess_pct": -3.61,
     "conclusive": true,
     "note": ""
    },
@@ -24,7 +24,7 @@
      9.1,
      16.3
     ],
-    "mean_excess_pct": -15.8,
+    "mean_excess_pct": -15.78,
     "conclusive": true,
     "note": ""
    },
@@ -39,18 +39,18 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 6.3,
-   "avg_mae_60d_pct": -22.9
+   "avg_mfe_60d_pct": 7.1,
+   "avg_mae_60d_pct": -22.5
   },
   "BUY_ON_PULLBACK": {
    "5d": {
-    "n": 1232,
-    "hit_rate_pct": 40.3,
+    "n": 1240,
+    "hit_rate_pct": 40.4,
     "ci95": [
-     37.6,
-     43.1
+     37.7,
+     43.2
     ],
-    "mean_excess_pct": -2.55,
+    "mean_excess_pct": -2.53,
     "conclusive": true,
     "note": ""
    },
@@ -76,18 +76,18 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 7.9,
-   "avg_mae_60d_pct": -18.8
+   "avg_mfe_60d_pct": 8.8,
+   "avg_mae_60d_pct": -18.5
   },
   "WAIT": {
    "5d": {
-    "n": 1514,
+    "n": 1524,
     "hit_rate_pct": 61.3,
     "ci95": [
      58.8,
      63.7
     ],
-    "mean_excess_pct": -1.97,
+    "mean_excess_pct": -1.96,
     "conclusive": true,
     "note": ""
    },
@@ -98,7 +98,7 @@
      72.5,
      77.9
     ],
-    "mean_excess_pct": -8.52,
+    "mean_excess_pct": -8.51,
     "conclusive": true,
     "note": ""
    },
@@ -113,18 +113,18 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 8.0,
-   "avg_mae_60d_pct": -17.6
+   "avg_mfe_60d_pct": 8.6,
+   "avg_mae_60d_pct": -17.3
   }
  },
  "analyst_accuracy": {
   "momentum_rank": {
    "bullish_20d": {
     "n": 813,
-    "hit_rate_pct": 18.8,
+    "hit_rate_pct": 18.7,
     "ci95": [
-     16.3,
-     21.7
+     16.2,
+     21.5
     ],
     "mean_excess_pct": -13.16,
     "conclusive": true,
@@ -143,12 +143,12 @@
    },
    "bearish_20d": {
     "n": 970,
-    "hit_rate_pct": 66.8,
+    "hit_rate_pct": 66.7,
     "ci95": [
-     63.8,
-     69.7
+     63.7,
+     69.6
     ],
-    "mean_excess_pct": -5.46,
+    "mean_excess_pct": -5.44,
     "conclusive": true,
     "note": ""
    }
@@ -156,12 +156,12 @@
   "earnings_acceleration": {
    "bullish_20d": {
     "n": 1417,
-    "hit_rate_pct": 24.3,
+    "hit_rate_pct": 24.4,
     "ci95": [
-     22.2,
-     26.6
+     22.3,
+     26.7
     ],
-    "mean_excess_pct": -10.49,
+    "mean_excess_pct": -10.47,
     "conclusive": true,
     "note": ""
    },
@@ -191,12 +191,12 @@
   "valuation": {
    "bullish_20d": {
     "n": 817,
-    "hit_rate_pct": 29.9,
+    "hit_rate_pct": 30.0,
     "ci95": [
-     26.8,
-     33.1
+     26.9,
+     33.2
     ],
-    "mean_excess_pct": -7.44,
+    "mean_excess_pct": -7.43,
     "conclusive": true,
     "note": ""
    },
@@ -218,7 +218,7 @@
      79.2,
      84.8
     ],
-    "mean_excess_pct": -12.21,
+    "mean_excess_pct": -12.2,
     "conclusive": true,
     "note": ""
    }
@@ -231,7 +231,7 @@
      21.7,
      27.2
     ],
-    "mean_excess_pct": -9.65,
+    "mean_excess_pct": -9.64,
     "conclusive": true,
     "note": ""
    },
@@ -261,12 +261,12 @@
   "growth": {
    "bullish_20d": {
     "n": 1070,
-    "hit_rate_pct": 20.0,
+    "hit_rate_pct": 20.1,
     "ci95": [
-     17.7,
-     22.5
+     17.8,
+     22.6
     ],
-    "mean_excess_pct": -12.42,
+    "mean_excess_pct": -12.4,
     "conclusive": true,
     "note": ""
    },
@@ -283,10 +283,10 @@
    },
    "bearish_20d": {
     "n": 534,
-    "hit_rate_pct": 70.2,
+    "hit_rate_pct": 70.4,
     "ci95": [
-     66.2,
-     73.9
+     66.4,
+     74.1
     ],
     "mean_excess_pct": -6.87,
     "conclusive": true,
@@ -296,12 +296,12 @@
   "catalyst": {
    "bullish_20d": {
     "n": 788,
-    "hit_rate_pct": 35.5,
+    "hit_rate_pct": 35.7,
     "ci95": [
-     32.3,
-     38.9
+     32.4,
+     39.1
     ],
-    "mean_excess_pct": -5.95,
+    "mean_excess_pct": -5.92,
     "conclusive": true,
     "note": ""
    },
@@ -323,7 +323,7 @@
      74.6,
      86.3
     ],
-    "mean_excess_pct": -9.79,
+    "mean_excess_pct": -9.78,
     "conclusive": true,
     "note": ""
    }
@@ -331,12 +331,12 @@
   "ai_exposure": {
    "bullish_20d": {
     "n": 745,
-    "hit_rate_pct": 26.6,
+    "hit_rate_pct": 26.7,
     "ci95": [
-     23.5,
-     29.9
+     23.7,
+     30.0
     ],
-    "mean_excess_pct": -9.3,
+    "mean_excess_pct": -9.29,
     "conclusive": true,
     "note": ""
    },
@@ -358,7 +358,7 @@
      85.7,
      94.0
     ],
-    "mean_excess_pct": -17.78,
+    "mean_excess_pct": -17.77,
     "conclusive": true,
     "note": ""
    }
@@ -371,7 +371,7 @@
      23.4,
      31.4
     ],
-    "mean_excess_pct": -10.17,
+    "mean_excess_pct": -10.15,
     "conclusive": true,
     "note": ""
    },
@@ -393,7 +393,7 @@
      73.7,
      80.6
     ],
-    "mean_excess_pct": -11.15,
+    "mean_excess_pct": -11.14,
     "conclusive": true,
     "note": ""
    }
@@ -401,10 +401,10 @@
   "relative_strength": {
    "bullish_20d": {
     "n": 618,
-    "hit_rate_pct": 22.3,
+    "hit_rate_pct": 22.2,
     "ci95": [
-     19.2,
-     25.8
+     19.1,
+     25.6
     ],
     "mean_excess_pct": -11.86,
     "conclusive": true,
@@ -428,7 +428,7 @@
      69.1,
      74.8
     ],
-    "mean_excess_pct": -7.05,
+    "mean_excess_pct": -7.04,
     "conclusive": true,
     "note": ""
    }
@@ -436,10 +436,10 @@
   "technical": {
    "bullish_20d": {
     "n": 764,
-    "hit_rate_pct": 17.5,
+    "hit_rate_pct": 17.4,
     "ci95": [
-     15.0,
-     20.4
+     14.9,
+     20.3
     ],
     "mean_excess_pct": -14.57,
     "conclusive": true,
@@ -458,12 +458,12 @@
    },
    "bearish_20d": {
     "n": 1070,
-    "hit_rate_pct": 66.9,
+    "hit_rate_pct": 66.8,
     "ci95": [
-     64.0,
-     69.7
+     63.9,
+     69.6
     ],
-    "mean_excess_pct": -4.84,
+    "mean_excess_pct": -4.82,
     "conclusive": true,
     "note": ""
    }
