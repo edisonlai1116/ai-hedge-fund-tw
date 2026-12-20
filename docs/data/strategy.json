@@ -1526,7 +1526,7 @@
    }
   ]
  },
- "generated_at": "2026-12-20T09:16:14+08:00",
+ "generated_at": "2026-12-20T23:02:28+08:00",
  "strategy": {
   "name": "長線低檔布局 30% ＋ 動能輪動 70%",
   "lookback_days": 126,
@@ -4064,6 +4064,7 @@
       "confirmations": [
        "EARNINGS_ACCELERATION",
        "FUNDAMENTAL_RECOVERY",
+       "CATALYST",
        "POSITIVE_REVERSAL"
       ]
      }
@@ -5777,14 +5778,12 @@
      "name": "",
      "low_view": {
       "state": "LOW_PRICE_SPECULATIVE",
-      "recommendation": "BUY_ON_CONFIRMATION",
-      "label": "反轉候選：等確認後小量",
-      "why": "排名偏低（Tier D），但有獨立證據（CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。",
+      "recommendation": "SPECULATIVE_WATCH",
+      "label": "高風險反轉觀察（不買）",
+      "why": "深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。",
       "tier": "D",
       "drawdown_type": "FUNDAMENTAL_DISCOUNT",
-      "confirmations": [
-       "CATALYST"
-      ]
+      "confirmations": []
      }
     },
     {
@@ -8704,6 +8703,7 @@
    "confirmations": [
     "EARNINGS_ACCELERATION",
     "FUNDAMENTAL_RECOVERY",
+    "CATALYST",
     "POSITIVE_REVERSAL"
    ]
   },
@@ -8765,17 +8765,28 @@
    "status": "BUY_ON_PULLBACK",
    "confirmations": []
   },
+  "2368.TW": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌為公司特有，但財報動能與預估未轉差：基本面未受損",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": [
+    "FUNDAMENTAL_RECOVERY"
+   ]
+  },
   "ROP": {
    "type": "NONE",
    "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
    "status": "BUY_ON_PULLBACK",
    "confirmations": []
   },
-  "2337.TW": {
-   "type": "FUNDAMENTAL_DAMAGE",
-   "why": "基本面受損：大跌伴隨基本面確認（預估下修／財報、成長轉弱）或極強的負面證據",
-   "status": "WAIT",
-   "confirmations": []
+  "VST": {
+   "type": "FUNDAMENTAL_DISCOUNT",
+   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": [
+    "CATALYST",
+    "POSITIVE_REVERSAL"
+   ]
   },
   "STX": {
    "type": "FUNDAMENTAL_DISCOUNT",
@@ -8787,13 +8798,11 @@
     "POSITIVE_REVERSAL"
    ]
   },
-  "2368.TW": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌為公司特有，但財報動能與預估未轉差：基本面未受損",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": [
-    "FUNDAMENTAL_RECOVERY"
-   ]
+  "2337.TW": {
+   "type": "FUNDAMENTAL_DAMAGE",
+   "why": "基本面受損：大跌伴隨基本面確認（預估下修／財報、成長轉弱）或極強的負面證據",
+   "status": "WAIT",
+   "confirmations": []
   },
   "6274.TWO": {
    "type": "TEMPORARY_SHOCK",
@@ -8811,14 +8820,6 @@
    "confirmations": [
     "EARNINGS_ACCELERATION",
     "FUNDAMENTAL_RECOVERY",
-    "POSITIVE_REVERSAL"
-   ]
-  },
-  "VST": {
-   "type": "FUNDAMENTAL_DISCOUNT",
-   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": [
     "POSITIVE_REVERSAL"
    ]
   },
@@ -8960,14 +8961,6 @@
    "status": "WAIT",
    "confirmations": []
   },
-  "AMAT": {
-   "type": "FUNDAMENTAL_DISCOUNT",
-   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": [
-    "CATALYST"
-   ]
-  },
   "NRG": {
    "type": "UNKNOWN",
    "why": "基本面證據不足以判定為折價或受損",
@@ -8983,6 +8976,12 @@
    "confirmations": [
     "POSITIVE_REVERSAL"
    ]
+  },
+  "AMAT": {
+   "type": "FUNDAMENTAL_DISCOUNT",
+   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
+   "status": "WAIT",
+   "confirmations": []
   },
   "GLW": {
    "type": "UNKNOWN",
