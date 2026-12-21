@@ -1726,5 +1726,14 @@
     "top_score": 80,
     "strong_buy": 22,
     "pick_count": 50
+  },
+  {
+    "date": "2026-12-22",
+    "generated_at": "2026-12-22T02:36:30+08:00",
+    "macro_score": 63,
+    "top_ticker": "MU",
+    "top_score": 85,
+    "strong_buy": 26,
+    "pick_count": 50
   }
 ]
