@@ -1735,5 +1735,14 @@
     "top_score": 90,
     "strong_buy": 29,
     "pick_count": 50
+  },
+  {
+    "date": "2026-12-23",
+    "generated_at": "2026-12-23T00:29:38+08:00",
+    "macro_score": 45,
+    "top_ticker": "VST",
+    "top_score": 88,
+    "strong_buy": 12,
+    "pick_count": 50
   }
 ]
