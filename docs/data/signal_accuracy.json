@@ -1,30 +1,30 @@
 {
- "generated_at": "2026-12-22T16:30:23",
- "n_signals": 3887,
- "n_with_outcomes": 2419,
+ "generated_at": "2026-12-23T02:42:38",
+ "n_signals": 3937,
+ "n_with_outcomes": 2364,
  "rolling_days": 252,
  "min_sample": 30,
  "signal_accuracy": {
   "BUY_NOW": {
    "5d": {
-    "n": 504,
-    "hit_rate_pct": 41.5,
+    "n": 501,
+    "hit_rate_pct": 41.1,
     "ci95": [
-     37.2,
-     45.8
+     36.9,
+     45.5
     ],
-    "mean_excess_pct": -2.6,
+    "mean_excess_pct": -2.65,
     "conclusive": true,
     "note": ""
    },
    "20d": {
-    "n": 379,
-    "hit_rate_pct": 18.2,
+    "n": 369,
+    "hit_rate_pct": 16.5,
     "ci95": [
-     14.6,
-     22.4
+     13.1,
+     20.7
     ],
-    "mean_excess_pct": -12.53,
+    "mean_excess_pct": -13.08,
     "conclusive": true,
     "note": ""
    },
@@ -39,29 +39,29 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 9.1,
-   "avg_mae_60d_pct": -21.9
+   "avg_mfe_60d_pct": 9.4,
+   "avg_mae_60d_pct": -22.1
   },
   "BUY_ON_PULLBACK": {
    "5d": {
-    "n": 1325,
+    "n": 1317,
     "hit_rate_pct": 41.8,
     "ci95": [
-     39.2,
-     44.5
+     39.1,
+     44.4
     ],
-    "mean_excess_pct": -2.14,
+    "mean_excess_pct": -2.16,
     "conclusive": true,
     "note": ""
    },
    "20d": {
-    "n": 940,
-    "hit_rate_pct": 34.9,
+    "n": 921,
+    "hit_rate_pct": 33.9,
     "ci95": [
-     31.9,
-     38.0
+     30.9,
+     37.0
     ],
-    "mean_excess_pct": -6.57,
+    "mean_excess_pct": -6.95,
     "conclusive": true,
     "note": ""
    },
@@ -76,29 +76,29 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 10.5,
-   "avg_mae_60d_pct": -17.1
+   "avg_mfe_60d_pct": 10.7,
+   "avg_mae_60d_pct": -17.8
   },
   "WAIT": {
    "5d": {
-    "n": 1675,
-    "hit_rate_pct": 57.7,
+    "n": 1658,
+    "hit_rate_pct": 58.0,
     "ci95": [
-     55.3,
-     60.0
+     55.6,
+     60.3
     ],
-    "mean_excess_pct": -1.16,
+    "mean_excess_pct": -1.2,
     "conclusive": true,
     "note": ""
    },
    "20d": {
-    "n": 1100,
-    "hit_rate_pct": 69.3,
+    "n": 1074,
+    "hit_rate_pct": 69.9,
     "ci95": [
-     66.5,
-     71.9
+     67.1,
+     72.6
     ],
-    "mean_excess_pct": -5.97,
+    "mean_excess_pct": -6.27,
     "conclusive": true,
     "note": ""
    },
@@ -113,20 +113,20 @@
     "conclusive": false,
     "note": "樣本 < 30，不下結論"
    },
-   "avg_mfe_60d_pct": 11.0,
-   "avg_mae_60d_pct": -16.2
+   "avg_mfe_60d_pct": 11.2,
+   "avg_mae_60d_pct": -16.3
   }
  },
  "analyst_accuracy": {
   "momentum_rank": {
    "bullish_20d": {
-    "n": 922,
-    "hit_rate_pct": 23.4,
+    "n": 902,
+    "hit_rate_pct": 22.3,
     "ci95": [
-     20.8,
-     26.3
+     19.7,
+     25.1
     ],
-    "mean_excess_pct": -11.07,
+    "mean_excess_pct": -11.52,
     "conclusive": true,
     "note": ""
    },
@@ -142,26 +142,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 1117,
-    "hit_rate_pct": 61.2,
+    "n": 1092,
+    "hit_rate_pct": 61.9,
     "ci95": [
-     58.3,
-     64.0
+     59.0,
+     64.7
     ],
-    "mean_excess_pct": -3.15,
+    "mean_excess_pct": -3.39,
     "conclusive": true,
     "note": ""
    }
   },
   "earnings_acceleration": {
    "bullish_20d": {
-    "n": 1609,
-    "hit_rate_pct": 30.6,
+    "n": 1577,
+    "hit_rate_pct": 29.7,
     "ci95": [
-     28.4,
-     32.9
+     27.5,
+     32.0
     ],
-    "mean_excess_pct": -7.93,
+    "mean_excess_pct": -8.3,
     "conclusive": true,
     "note": ""
    },
@@ -177,26 +177,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 196,
-    "hit_rate_pct": 75.5,
+    "n": 192,
+    "hit_rate_pct": 76.6,
     "ci95": [
-     69.0,
-     81.0
+     70.1,
+     82.0
     ],
-    "mean_excess_pct": -3.58,
+    "mean_excess_pct": -3.85,
     "conclusive": true,
     "note": ""
    }
   },
   "valuation": {
    "bullish_20d": {
-    "n": 987,
-    "hit_rate_pct": 37.5,
+    "n": 951,
+    "hit_rate_pct": 36.0,
     "ci95": [
-     34.5,
-     40.6
+     33.0,
+     39.1
     ],
-    "mean_excess_pct": -4.08,
+    "mean_excess_pct": -4.61,
     "conclusive": true,
     "note": ""
    },
@@ -212,26 +212,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 774,
-    "hit_rate_pct": 77.1,
+    "n": 762,
+    "hit_rate_pct": 77.6,
     "ci95": [
-     74.0,
-     80.0
+     74.5,
+     80.4
     ],
-    "mean_excess_pct": -10.52,
+    "mean_excess_pct": -10.79,
     "conclusive": true,
     "note": ""
    }
   },
   "quality": {
    "bullish_20d": {
-    "n": 1097,
-    "hit_rate_pct": 29.7,
+    "n": 1073,
+    "hit_rate_pct": 29.0,
     "ci95": [
-     27.1,
-     32.5
+     26.3,
+     31.8
     ],
-    "mean_excess_pct": -7.26,
+    "mean_excess_pct": -7.56,
     "conclusive": true,
     "note": ""
    },
@@ -247,26 +247,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 472,
-    "hit_rate_pct": 68.4,
+    "n": 462,
+    "hit_rate_pct": 69.3,
     "ci95": [
-     64.1,
-     72.5
+     64.9,
+     73.3
     ],
-    "mean_excess_pct": -7.27,
+    "mean_excess_pct": -7.55,
     "conclusive": true,
     "note": ""
    }
   },
   "growth": {
    "bullish_20d": {
-    "n": 1240,
-    "hit_rate_pct": 27.6,
+    "n": 1207,
+    "hit_rate_pct": 26.3,
     "ci95": [
-     25.2,
-     30.1
+     23.9,
+     28.8
     ],
-    "mean_excess_pct": -9.0,
+    "mean_excess_pct": -9.54,
     "conclusive": true,
     "note": ""
    },
@@ -282,26 +282,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 601,
-    "hit_rate_pct": 67.2,
+    "n": 589,
+    "hit_rate_pct": 67.7,
     "ci95": [
-     63.4,
-     70.9
+     63.9,
+     71.4
     ],
-    "mean_excess_pct": -5.76,
+    "mean_excess_pct": -5.96,
     "conclusive": true,
     "note": ""
    }
   },
   "catalyst": {
    "bullish_20d": {
-    "n": 898,
-    "hit_rate_pct": 41.8,
+    "n": 877,
+    "hit_rate_pct": 40.9,
     "ci95": [
-     38.6,
-     45.0
+     37.7,
+     44.2
     ],
-    "mean_excess_pct": -3.35,
+    "mean_excess_pct": -3.64,
     "conclusive": true,
     "note": ""
    },
@@ -317,26 +317,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 178,
-    "hit_rate_pct": 79.2,
+    "n": 176,
+    "hit_rate_pct": 79.5,
     "ci95": [
-     72.7,
-     84.5
+     73.0,
+     84.8
     ],
-    "mean_excess_pct": -9.16,
+    "mean_excess_pct": -9.35,
     "conclusive": true,
     "note": ""
    }
   },
   "ai_exposure": {
    "bullish_20d": {
-    "n": 863,
-    "hit_rate_pct": 34.1,
+    "n": 841,
+    "hit_rate_pct": 32.8,
     "ci95": [
-     31.0,
-     37.3
+     29.7,
+     36.1
     ],
-    "mean_excess_pct": -5.89,
+    "mean_excess_pct": -6.38,
     "conclusive": true,
     "note": ""
    },
@@ -352,26 +352,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 213,
-    "hit_rate_pct": 83.6,
+    "n": 210,
+    "hit_rate_pct": 84.3,
     "ci95": [
-     78.0,
-     87.9
+     78.8,
+     88.6
     ],
-    "mean_excess_pct": -15.34,
+    "mean_excess_pct": -15.67,
     "conclusive": true,
     "note": ""
    }
   },
   "industry_momentum": {
    "bullish_20d": {
-    "n": 553,
-    "hit_rate_pct": 34.5,
+    "n": 540,
+    "hit_rate_pct": 33.3,
     "ci95": [
-     30.7,
-     38.6
+     29.5,
+     37.4
     ],
-    "mean_excess_pct": -6.97,
+    "mean_excess_pct": -7.37,
     "conclusive": true,
     "note": ""
    },
@@ -387,26 +387,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 624,
-    "hit_rate_pct": 71.5,
+    "n": 613,
+    "hit_rate_pct": 72.4,
     "ci95": [
-     67.8,
-     74.9
+     68.8,
+     75.8
     ],
-    "mean_excess_pct": -8.48,
+    "mean_excess_pct": -8.81,
     "conclusive": true,
     "note": ""
    }
   },
   "relative_strength": {
    "bullish_20d": {
-    "n": 701,
-    "hit_rate_pct": 26.1,
+    "n": 688,
+    "hit_rate_pct": 25.1,
     "ci95": [
-     23.0,
-     29.5
+     22.0,
+     28.5
     ],
-    "mean_excess_pct": -9.99,
+    "mean_excess_pct": -10.4,
     "conclusive": true,
     "note": ""
    },
@@ -422,26 +422,26 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 1078,
-    "hit_rate_pct": 66.0,
+    "n": 1051,
+    "hit_rate_pct": 66.8,
     "ci95": [
-     63.1,
-     68.7
+     63.9,
+     69.6
     ],
-    "mean_excess_pct": -4.68,
+    "mean_excess_pct": -4.98,
     "conclusive": true,
     "note": ""
    }
   },
   "technical": {
    "bullish_20d": {
-    "n": 836,
-    "hit_rate_pct": 20.7,
+    "n": 824,
+    "hit_rate_pct": 19.9,
     "ci95": [
-     18.1,
-     23.6
+     17.3,
+     22.8
     ],
-    "mean_excess_pct": -13.03,
+    "mean_excess_pct": -13.37,
     "conclusive": true,
     "note": ""
    },
@@ -457,13 +457,13 @@
     "note": "樣本 < 30，不下結論"
    },
    "bearish_20d": {
-    "n": 1276,
-    "hit_rate_pct": 60.3,
+    "n": 1242,
+    "hit_rate_pct": 61.0,
     "ci95": [
-     57.6,
-     62.9
+     58.2,
+     63.6
     ],
-    "mean_excess_pct": -2.21,
+    "mean_excess_pct": -2.45,
     "conclusive": true,
     "note": ""
    }
