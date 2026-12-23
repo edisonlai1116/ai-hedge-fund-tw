@@ -2,7 +2,7 @@
   "_source": "尼可拉斯楊Live",
   "_analyst": "Nicholas Yang",
   "_note": "全自動：由其 YouTube 頻道(@nicolasyounglive)抓最新一集→讀自動字幕→關鍵字擷取他點名的個股(無需人工、無需 Whisper)。每日 pipeline 與每 2h 背景更新；opinions 反映他最新一集的實際點名。",
-  "last_episode_id": "yt:idpp0LIVl2A",
+  "last_episode_id": "yt:haUZMJkTRKs",
   "opinions": [
     {
       "target_ticker": "MU",
@@ -123,11 +123,11 @@
     }
   ],
   "latest_episode": {
-    "title": "參議院連夜通過「史上最嚴」AI晶片法案！美光MU、輝達要扛3季？微軟納德拉長文暗藏資安股大雷！",
-    "published": "2026-12-21T12:16:09+00:00",
-    "url": "https://www.youtube.com/watch?v=idpp0LIVl2A",
-    "id": "yt:idpp0LIVl2A",
-    "checked_at": "2026-12-23T10:40:24+08:00"
+    "title": "穩住！！美國最嚴晶片法案重演1986美日晶片戰？震盪過後真正起飛的前奏！實體AI新主線將會在2027年開始！",
+    "published": "2026-12-23T11:00:21+00:00",
+    "url": "https://www.youtube.com/watch?v=haUZMJkTRKs",
+    "id": "yt:haUZMJkTRKs",
+    "checked_at": "2026-12-24T00:14:46+08:00"
   },
   "_episode_for_opinions": "yt:awVvGmwheLk",
   "_auto_extracted": true
