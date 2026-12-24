@@ -1753,5 +1753,14 @@
     "top_score": 88,
     "strong_buy": 16,
     "pick_count": 50
+  },
+  {
+    "date": "2026-12-25",
+    "generated_at": "2026-12-25T00:06:59+08:00",
+    "macro_score": 62,
+    "top_ticker": "AVGO",
+    "top_score": 85,
+    "strong_buy": 22,
+    "pick_count": 50
   }
 ]
