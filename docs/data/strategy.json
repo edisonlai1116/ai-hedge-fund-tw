@@ -435,7 +435,7 @@
     },
     {
      "date": "2026-05-05",
-     "fg": 72.0
+     "fg": 71.9
     },
     {
      "date": "2026-05-06",
@@ -1526,7 +1526,7 @@
    }
   ]
  },
- "generated_at": "2026-12-26T00:13:52+08:00",
+ "generated_at": "2026-12-26T10:29:50+08:00",
  "strategy": {
   "name": "長線低檔布局 30% ＋ 動能輪動 70%",
   "lookback_days": 126,
@@ -8335,13 +8335,12 @@
       "state": "LOW_PRICE_SPECULATIVE",
       "recommendation": "BUY_ON_CONFIRMATION",
       "label": "反轉候選：等確認後小量",
-      "why": "排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。",
+      "why": "排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY）：屬反轉候選，確認後小量分批，不是因為跌深而買。",
       "tier": "D",
       "drawdown_type": "TEMPORARY_SHOCK",
       "confirmations": [
        "EARNINGS_ACCELERATION",
-       "FUNDAMENTAL_RECOVERY",
-       "CATALYST"
+       "FUNDAMENTAL_RECOVERY"
       ]
      }
     }
@@ -8396,6 +8395,15 @@
     "POSITIVE_REVERSAL"
    ]
   },
+  "LITE": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "BUY_NOW",
+   "confirmations": [
+    "EARNINGS_ACCELERATION",
+    "FUNDAMENTAL_RECOVERY"
+   ]
+  },
   "P": {
    "type": "NONE",
    "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
@@ -8404,15 +8412,6 @@
     "EARNINGS_ACCELERATION",
     "FUNDAMENTAL_RECOVERY",
     "POSITIVE_REVERSAL"
-   ]
-  },
-  "LITE": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "BUY_NOW",
-   "confirmations": [
-    "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY"
    ]
   },
   "3105.TWO": {
@@ -8604,19 +8603,18 @@
     "POSITIVE_REVERSAL"
    ]
   },
-  "6274.TWO": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": [
-    "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY",
-    "CATALYST"
-   ]
-  },
   "3037.TW": {
    "type": "VALUATION_RESET",
    "why": "跌深後估值分數仍僅 26：是昂貴估值的修正，尚未便宜",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": [
+    "EARNINGS_ACCELERATION",
+    "FUNDAMENTAL_RECOVERY"
+   ]
+  },
+  "6274.TWO": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "BUY_ON_PULLBACK",
    "confirmations": [
     "EARNINGS_ACCELERATION",
@@ -8667,26 +8665,18 @@
    "status": "WAIT",
    "confirmations": []
   },
-  "LRCX": {
-   "type": "TEMPORARY_SHOCK",
-   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": [
-    "EARNINGS_ACCELERATION"
-   ]
-  },
   "2449.TW": {
    "type": "UNKNOWN",
    "why": "基本面證據不足以判定為折價或受損",
    "status": "WAIT",
    "confirmations": []
   },
-  "KLAC": {
+  "LRCX": {
    "type": "TEMPORARY_SHOCK",
    "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
    "status": "BUY_ON_PULLBACK",
    "confirmations": [
-    "CATALYST"
+    "EARNINGS_ACCELERATION"
    ]
   },
   "FLEX": {
@@ -8696,6 +8686,14 @@
    "confirmations": [
     "FUNDAMENTAL_RECOVERY",
     "POSITIVE_REVERSAL"
+   ]
+  },
+  "KLAC": {
+   "type": "TEMPORARY_SHOCK",
+   "why": "近期大跌主因為大盤/產業/技術面：基本面未受損",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": [
+    "CATALYST"
    ]
   },
   "2303.TW": {

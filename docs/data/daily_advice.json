@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:14:23+08:00",
+ "generated_at": "2026-12-26T10:30:17+08:00",
  "date": "2026-12-26",
  "headline": "今天不用買賣，留意觀察名單｜恐懼貪婪 71（貪婪）、VIX 14.8",
  "panic_no_sell": false,
@@ -951,7 +951,7 @@
      "low_state": "LOW_PRICE_SPECULATIVE",
      "quality_tier": "D",
      "action": "反轉候選：等確認後小量",
-     "reason": "價格跌深（距高點 -73%）、排名第 55 名（Tier D）：排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。"
+     "reason": "價格跌深（距高點 -73%）、排名第 55 名（Tier D）：排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY）：屬反轉候選，確認後小量分批，不是因為跌深而買。"
     },
     {
      "symbol": "2360.TW",
