@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:23:47+08:00",
+ "generated_at": "2026-12-27T09:54:04+08:00",
  "allocation": {
   "lowentry": 0.3,
   "momentum": 0.7
@@ -9,33 +9,33 @@
    "market": "us",
    "benchmark_symbol": "VOO",
    "start_date": "2017-07-03",
-   "end_date": "2026-12-18",
+   "end_date": "2026-12-24",
    "universe_size": 104,
    "trades_per_year": 18.4,
    "periods": {
     "全期": {
      "strategy": {
-      "total_return_pct": 3684.0,
-      "cagr_pct": 46.8,
+      "total_return_pct": 3830.3,
+      "cagr_pct": 47.3,
       "max_drawdown_pct": -40.0,
-      "sharpe": 1.25
+      "sharpe": 1.26
      },
      "benchmark": {
-      "total_return_pct": 249.4,
-      "cagr_pct": 14.1,
+      "total_return_pct": 255.7,
+      "cagr_pct": 14.3,
       "max_drawdown_pct": -34.0,
-      "sharpe": 0.8
+      "sharpe": 0.81
      },
      "compare": {
       "同池等權持有": {
-       "total_return_pct": 1023.3,
-       "cagr_pct": 29.1,
+       "total_return_pct": 1016.5,
+       "cagr_pct": 29.0,
        "max_drawdown_pct": -32.1,
        "sharpe": 1.13
       },
       "QQQ": {
-       "total_return_pct": 428.5,
-       "cagr_pct": 19.2,
+       "total_return_pct": 431.8,
+       "cagr_pct": 19.3,
        "max_drawdown_pct": -35.1,
        "sharpe": 0.87
       }
@@ -71,27 +71,27 @@
     },
     "2022-今": {
      "strategy": {
-      "total_return_pct": 802.4,
-      "cagr_pct": 55.9,
+      "total_return_pct": 837.3,
+      "cagr_pct": 56.8,
       "max_drawdown_pct": -40.0,
-      "sharpe": 1.28
+      "sharpe": 1.29
      },
      "benchmark": {
-      "total_return_pct": 63.2,
-      "cagr_pct": 10.4,
+      "total_return_pct": 66.1,
+      "cagr_pct": 10.7,
       "max_drawdown_pct": -24.5,
-      "sharpe": 0.66
+      "sharpe": 0.68
      },
      "compare": {
       "同池等權持有": {
-       "total_return_pct": 224.8,
-       "cagr_pct": 26.8,
+       "total_return_pct": 222.8,
+       "cagr_pct": 26.6,
        "max_drawdown_pct": -31.4,
        "sharpe": 0.98
       },
       "QQQ": {
-       "total_return_pct": 73.7,
-       "cagr_pct": 11.8,
+       "total_return_pct": 74.7,
+       "cagr_pct": 11.9,
        "max_drawdown_pct": -34.8,
        "sharpe": 0.59
       }
@@ -767,7 +767,7 @@
     {
      "date": "2020-02-25",
      "strategy": 1.8119,
-     "benchmark": 1.3566
+     "benchmark": 1.3565
     },
     {
      "date": "2020-03-03",
@@ -2437,7 +2437,7 @@
     {
      "date": "2026-10-16",
      "strategy": 39.5782,
-     "benchmark": 3.6553
+     "benchmark": 3.6554
     },
     {
      "date": "2026-10-23",
@@ -2478,6 +2478,11 @@
      "date": "2026-12-14",
      "strategy": 34.803,
      "benchmark": 3.3397
+    },
+    {
+     "date": "2026-12-21",
+     "strategy": 38.1267,
+     "benchmark": 3.5144
     }
    ],
    "current_holdings": [
@@ -2568,16 +2573,16 @@
      "periods": {
       "全期": {
        "strategy": {
-        "total_return_pct": 2434.4,
-        "cagr_pct": 40.8,
+        "total_return_pct": 2489.8,
+        "cagr_pct": 41.0,
         "max_drawdown_pct": -46.4,
         "sharpe": 1.13
        },
        "benchmark": {
-        "total_return_pct": 248.8,
-        "cagr_pct": 14.1,
+        "total_return_pct": 255.1,
+        "cagr_pct": 14.3,
         "max_drawdown_pct": -34.0,
-        "sharpe": 0.8
+        "sharpe": 0.81
        }
       },
       "2017-2021": {
@@ -2596,16 +2601,16 @@
       },
       "2022-今": {
        "strategy": {
-        "total_return_pct": 311.6,
-        "cagr_pct": 33.0,
+        "total_return_pct": 320.6,
+        "cagr_pct": 33.5,
         "max_drawdown_pct": -46.4,
-        "sharpe": 0.9
+        "sharpe": 0.91
        },
        "benchmark": {
-        "total_return_pct": 63.2,
-        "cagr_pct": 10.4,
+        "total_return_pct": 66.1,
+        "cagr_pct": 10.7,
         "max_drawdown_pct": -24.5,
-        "sharpe": 0.66
+        "sharpe": 0.68
        }
       }
      },
@@ -2667,16 +2672,16 @@
      "periods": {
       "全期": {
        "strategy": {
-        "total_return_pct": 3510.1,
-        "cagr_pct": 46.1,
+        "total_return_pct": 3631.4,
+        "cagr_pct": 46.5,
         "max_drawdown_pct": -34.4,
         "sharpe": 1.3
        },
        "benchmark": {
-        "total_return_pct": 248.8,
-        "cagr_pct": 14.1,
+        "total_return_pct": 255.1,
+        "cagr_pct": 14.3,
         "max_drawdown_pct": -34.0,
-        "sharpe": 0.8
+        "sharpe": 0.81
        }
       },
       "2017-2021": {
@@ -2695,16 +2700,16 @@
       },
       "2022-今": {
        "strategy": {
-        "total_return_pct": 648.6,
-        "cagr_pct": 50.1,
+        "total_return_pct": 673.8,
+        "cagr_pct": 50.9,
         "max_drawdown_pct": -34.4,
-        "sharpe": 1.25
+        "sharpe": 1.26
        },
        "benchmark": {
-        "total_return_pct": 63.2,
-        "cagr_pct": 10.4,
+        "total_return_pct": 66.1,
+        "cagr_pct": 10.7,
         "max_drawdown_pct": -24.5,
-        "sharpe": 0.66
+        "sharpe": 0.68
        }
       }
      }
@@ -2714,10 +2719,10 @@
     {
      "name": "原規則（空槽現金、恐慌照賣）",
      "全期": {
-      "total_return_pct": 2376.5,
-      "cagr_pct": 40.4,
+      "total_return_pct": 2460.2,
+      "cagr_pct": 40.8,
       "max_drawdown_pct": -37.8,
-      "sharpe": 1.19
+      "sharpe": 1.2
      },
      "2017-2021": {
       "total_return_pct": 322.7,
@@ -2726,19 +2731,19 @@
       "sharpe": 1.32
      },
      "2022-今": {
-      "total_return_pct": 484.0,
-      "cagr_pct": 42.8,
+      "total_return_pct": 503.8,
+      "cagr_pct": 43.6,
       "max_drawdown_pct": -37.8,
-      "sharpe": 1.13
+      "sharpe": 1.15
      }
     },
     {
      "name": "＋ 空槽放動能",
      "全期": {
-      "total_return_pct": 2597.8,
-      "cagr_pct": 41.7,
+      "total_return_pct": 2689.0,
+      "cagr_pct": 42.1,
       "max_drawdown_pct": -37.8,
-      "sharpe": 1.21
+      "sharpe": 1.22
      },
      "2017-2021": {
       "total_return_pct": 359.9,
@@ -2747,19 +2752,19 @@
       "sharpe": 1.36
      },
      "2022-今": {
-      "total_return_pct": 484.7,
-      "cagr_pct": 42.8,
+      "total_return_pct": 504.5,
+      "cagr_pct": 43.6,
       "max_drawdown_pct": -37.8,
-      "sharpe": 1.13
+      "sharpe": 1.15
      }
     },
     {
      "name": "＋ 極度恐懼只買不賣",
      "全期": {
-      "total_return_pct": 3524.6,
-      "cagr_pct": 46.2,
+      "total_return_pct": 3648.0,
+      "cagr_pct": 46.6,
       "max_drawdown_pct": -35.4,
-      "sharpe": 1.29
+      "sharpe": 1.3
      },
      "2017-2021": {
       "total_return_pct": 381.8,
@@ -2768,17 +2773,17 @@
       "sharpe": 1.41
      },
      "2022-今": {
-      "total_return_pct": 650.5,
-      "cagr_pct": 50.2,
+      "total_return_pct": 676.0,
+      "cagr_pct": 51.0,
       "max_drawdown_pct": -35.4,
-      "sharpe": 1.25
+      "sharpe": 1.26
      }
     },
     {
      "name": "＋ 不追大長紅（目前規則）",
      "全期": {
-      "total_return_pct": 3510.1,
-      "cagr_pct": 46.1,
+      "total_return_pct": 3631.4,
+      "cagr_pct": 46.5,
       "max_drawdown_pct": -34.4,
       "sharpe": 1.3
      },
@@ -2789,10 +2794,10 @@
       "sharpe": 1.41
      },
      "2022-今": {
-      "total_return_pct": 648.6,
-      "cagr_pct": 50.1,
+      "total_return_pct": 673.8,
+      "cagr_pct": 50.9,
       "max_drawdown_pct": -34.4,
-      "sharpe": 1.25
+      "sharpe": 1.26
      }
     }
    ],
@@ -2804,12 +2809,12 @@
       "lo": 0,
       "hi": 25,
       "days": 625,
-      "pool_21": 3.8,
+      "pool_21": 3.9,
       "pool_63": 11.2,
-      "pool_126": 18.1,
+      "pool_126": 18.0,
       "bench_21": 2.1,
       "bench_63": 5.7,
-      "bench_126": 9.8
+      "bench_126": 9.7
      },
      {
       "bucket": "恐懼 25-45",
@@ -2827,19 +2832,19 @@
       "bucket": "中性 45-55",
       "lo": 45,
       "hi": 55,
-      "days": 536,
+      "days": 538,
       "pool_21": 2.2,
-      "pool_63": 6.9,
+      "pool_63": 6.8,
       "pool_126": 14.9,
       "bench_21": 1.1,
-      "bench_63": 3.5,
+      "bench_63": 3.4,
       "bench_126": 7.2
      },
      {
       "bucket": "貪婪 55-75",
       "lo": 55,
       "hi": 75,
-      "days": 1127,
+      "days": 1129,
       "pool_21": 2.4,
       "pool_63": 6.3,
       "pool_126": 14.5,
@@ -4288,7 +4293,7 @@
     {
      "date": "2022-03-18",
      "combo": 4.1729,
-     "lowentry": 5.2564,
+     "lowentry": 5.2565,
      "benchmark": 1.9946
     },
     {
@@ -4529,7 +4534,7 @@
      "date": "2023-01-04",
      "combo": 3.981,
      "lowentry": 3.9193,
-     "benchmark": 1.7442
+     "benchmark": 1.7441
     },
     {
      "date": "2023-01-11",
@@ -5680,7 +5685,7 @@
     {
      "date": "2026-11-02",
      "combo": 36.818,
-     "lowentry": 27.981,
+     "lowentry": 27.9811,
      "benchmark": 3.5954
     },
     {
@@ -5718,6 +5723,12 @@
      "combo": 33.0348,
      "lowentry": 22.9196,
      "benchmark": 3.2922
+    },
+    {
+     "date": "2026-12-22",
+     "combo": 36.2971,
+     "lowentry": 25.3561,
+     "benchmark": 3.4949
     }
    ]
   },
@@ -5725,29 +5736,29 @@
    "market": "tw",
    "benchmark_symbol": "0050.TW",
    "start_date": "2017-07-03",
-   "end_date": "2026-12-18",
+   "end_date": "2026-12-24",
    "universe_size": 55,
-   "trades_per_year": 57.1,
+   "trades_per_year": 57.4,
    "periods": {
     "全期": {
      "strategy": {
-      "total_return_pct": 3767.9,
-      "cagr_pct": 47.2,
+      "total_return_pct": 3549.3,
+      "cagr_pct": 46.2,
       "max_drawdown_pct": -41.0,
-      "sharpe": 1.39
+      "sharpe": 1.36
      },
      "benchmark": {
-      "total_return_pct": 497.9,
-      "cagr_pct": 20.8,
+      "total_return_pct": 492.9,
+      "cagr_pct": 20.7,
       "max_drawdown_pct": -33.8,
       "sharpe": 1.0
      },
      "compare": {
       "同池等權持有": {
-       "total_return_pct": 1633.0,
-       "cagr_pct": 35.2,
+       "total_return_pct": 1595.1,
+       "cagr_pct": 34.8,
        "max_drawdown_pct": -38.3,
-       "sharpe": 1.32
+       "sharpe": 1.31
       }
      }
     },
@@ -5775,23 +5786,23 @@
     },
     "2022-今": {
      "strategy": {
-      "total_return_pct": 571.5,
-      "cagr_pct": 46.9,
+      "total_return_pct": 533.5,
+      "cagr_pct": 45.0,
       "max_drawdown_pct": -41.0,
-      "sharpe": 1.26
+      "sharpe": 1.22
      },
      "benchmark": {
-      "total_return_pct": 184.3,
-      "cagr_pct": 23.5,
+      "total_return_pct": 181.9,
+      "cagr_pct": 23.2,
       "max_drawdown_pct": -33.8,
-      "sharpe": 0.99
+      "sharpe": 0.98
      },
      "compare": {
       "同池等權持有": {
-       "total_return_pct": 357.7,
-       "cagr_pct": 35.9,
+       "total_return_pct": 347.7,
+       "cagr_pct": 35.2,
        "max_drawdown_pct": -38.3,
-       "sharpe": 1.21
+       "sharpe": 1.19
       }
      }
     }
@@ -5900,7 +5911,7 @@
     {
      "date": "2017-11-23",
      "strategy": 1.3408,
-     "benchmark": 1.0681
+     "benchmark": 1.0682
     },
     {
      "date": "2017-11-30",
@@ -7104,7 +7115,7 @@
     },
     {
      "date": "2022-11-03",
-     "strategy": 4.5394,
+     "strategy": 4.5395,
      "benchmark": 1.4748
     },
     {
@@ -7700,7 +7711,7 @@
     {
      "date": "2025-04-28",
      "strategy": 10.3986,
-     "benchmark": 2.7018
+     "benchmark": 2.7019
     },
     {
      "date": "2025-05-06",
@@ -7780,7 +7791,7 @@
     {
      "date": "2025-08-21",
      "strategy": 16.1133,
-     "benchmark": 3.3858
+     "benchmark": 3.3859
     },
     {
      "date": "2025-08-28",
@@ -7995,7 +8006,7 @@
     {
      "date": "2026-07-15",
      "strategy": 45.4839,
-     "benchmark": 7.0191
+     "benchmark": 7.0192
     },
     {
      "date": "2026-07-22",
@@ -8099,8 +8110,13 @@
     },
     {
      "date": "2026-12-15",
-     "strategy": 33.7658,
+     "strategy": 33.7659,
      "benchmark": 5.6468
+    },
+    {
+     "date": "2026-12-22",
+     "strategy": 37.4594,
+     "benchmark": 6.0089
     }
    ],
    "current_holdings": [
@@ -8108,31 +8124,24 @@
     "3711.TW",
     "2454.TW",
     "3008.TW",
-    "2408.TW",
-    "2059.TW",
     "2395.TW",
     "2377.TW",
     "2357.TW",
-    "3034.TW",
-    "3231.TW",
-    "3017.TW",
     "3443.TW",
     "2301.TW",
     "3406.TW",
     "3044.TW",
-    "3037.TW",
-    "2303.TW",
     "3653.TW",
-    "2379.TW"
+    "2379.TW",
+    "3231.TW",
+    "2059.TW",
+    "3037.TW",
+    "3017.TW",
+    "3034.TW",
+    "3529.TWO",
+    "3105.TWO"
    ],
    "recent_rebalances": [
-    {
-     "date": "2026-09-01",
-     "buy": [
-      "3406.TW"
-     ],
-     "sell": []
-    },
     {
      "date": "2026-09-10",
      "buy": [],
@@ -8175,6 +8184,17 @@
       "5274.TWO",
       "6274.TWO"
      ]
+    },
+    {
+     "date": "2026-12-23",
+     "buy": [
+      "3105.TWO",
+      "3529.TWO"
+     ],
+     "sell": [
+      "2303.TW",
+      "2408.TW"
+     ]
     }
    ],
    "rules": {
@@ -8194,16 +8214,16 @@
      "periods": {
       "全期": {
        "strategy": {
-        "total_return_pct": 2096.0,
-        "cagr_pct": 38.6,
+        "total_return_pct": 1830.7,
+        "cagr_pct": 36.7,
         "max_drawdown_pct": -43.3,
-        "sharpe": 1.12
+        "sharpe": 1.08
        },
        "benchmark": {
-        "total_return_pct": 501.3,
-        "cagr_pct": 20.9,
+        "total_return_pct": 496.3,
+        "cagr_pct": 20.7,
         "max_drawdown_pct": -33.8,
-        "sharpe": 1.01
+        "sharpe": 1.0
        }
       },
       "2017-2021": {
@@ -8222,16 +8242,16 @@
       },
       "2022-今": {
        "strategy": {
-        "total_return_pct": 294.9,
-        "cagr_pct": 31.9,
+        "total_return_pct": 247.2,
+        "cagr_pct": 28.4,
         "max_drawdown_pct": -43.3,
-        "sharpe": 0.93
+        "sharpe": 0.86
        },
        "benchmark": {
-        "total_return_pct": 184.3,
-        "cagr_pct": 23.5,
+        "total_return_pct": 181.9,
+        "cagr_pct": 23.2,
         "max_drawdown_pct": -33.8,
-        "sharpe": 0.99
+        "sharpe": 0.98
        }
       }
      },
@@ -8293,16 +8313,16 @@
      "periods": {
       "全期": {
        "strategy": {
-        "total_return_pct": 3262.0,
-        "cagr_pct": 45.0,
+        "total_return_pct": 3006.0,
+        "cagr_pct": 43.7,
         "max_drawdown_pct": -41.2,
-        "sharpe": 1.34
+        "sharpe": 1.31
        },
        "benchmark": {
-        "total_return_pct": 501.3,
-        "cagr_pct": 20.9,
+        "total_return_pct": 496.3,
+        "cagr_pct": 20.7,
         "max_drawdown_pct": -33.8,
-        "sharpe": 1.01
+        "sharpe": 1.0
        }
       },
       "2017-2021": {
@@ -8321,16 +8341,16 @@
       },
       "2022-今": {
        "strategy": {
-        "total_return_pct": 482.4,
-        "cagr_pct": 42.7,
+        "total_return_pct": 438.0,
+        "cagr_pct": 40.3,
         "max_drawdown_pct": -41.2,
-        "sharpe": 1.19
+        "sharpe": 1.14
        },
        "benchmark": {
-        "total_return_pct": 184.3,
-        "cagr_pct": 23.5,
+        "total_return_pct": 181.9,
+        "cagr_pct": 23.2,
         "max_drawdown_pct": -33.8,
-        "sharpe": 0.99
+        "sharpe": 0.98
        }
       }
      }
@@ -8340,10 +8360,10 @@
     {
      "name": "原規則（空槽現金、恐慌照賣）",
      "全期": {
-      "total_return_pct": 2186.9,
-      "cagr_pct": 39.2,
+      "total_return_pct": 2049.8,
+      "cagr_pct": 38.2,
       "max_drawdown_pct": -42.8,
-      "sharpe": 1.23
+      "sharpe": 1.21
      },
      "2017-2021": {
       "total_return_pct": 397.5,
@@ -8352,19 +8372,19 @@
       "sharpe": 1.52
      },
      "2022-今": {
-      "total_return_pct": 355.3,
-      "cagr_pct": 35.8,
+      "total_return_pct": 328.0,
+      "cagr_pct": 34.0,
       "max_drawdown_pct": -42.8,
-      "sharpe": 1.06
+      "sharpe": 1.02
      }
     },
     {
      "name": "＋ 空槽放動能",
      "全期": {
-      "total_return_pct": 2378.0,
-      "cagr_pct": 40.4,
+      "total_return_pct": 2229.4,
+      "cagr_pct": 39.4,
       "max_drawdown_pct": -42.9,
-      "sharpe": 1.24
+      "sharpe": 1.22
      },
      "2017-2021": {
       "total_return_pct": 422.8,
@@ -8373,19 +8393,19 @@
       "sharpe": 1.5
      },
      "2022-今": {
-      "total_return_pct": 369.5,
-      "cagr_pct": 36.6,
+      "total_return_pct": 341.3,
+      "cagr_pct": 34.8,
       "max_drawdown_pct": -42.9,
-      "sharpe": 1.07
+      "sharpe": 1.03
      }
     },
     {
      "name": "＋ 極度恐懼只買不賣",
      "全期": {
-      "total_return_pct": 2472.6,
-      "cagr_pct": 41.0,
+      "total_return_pct": 2253.6,
+      "cagr_pct": 39.6,
       "max_drawdown_pct": -45.3,
-      "sharpe": 1.24
+      "sharpe": 1.21
      },
      "2017-2021": {
       "total_return_pct": 432.3,
@@ -8394,19 +8414,19 @@
       "sharpe": 1.53
      },
      "2022-今": {
-      "total_return_pct": 379.3,
-      "cagr_pct": 37.2,
+      "total_return_pct": 338.5,
+      "cagr_pct": 34.6,
       "max_drawdown_pct": -45.3,
-      "sharpe": 1.06
+      "sharpe": 1.01
      }
     },
     {
      "name": "＋ virattt 技術分數混入排名",
      "全期": {
-      "total_return_pct": 3287.9,
-      "cagr_pct": 45.1,
+      "total_return_pct": 3029.9,
+      "cagr_pct": 43.8,
       "max_drawdown_pct": -41.2,
-      "sharpe": 1.34
+      "sharpe": 1.31
      },
      "2017-2021": {
       "total_return_pct": 472.0,
@@ -8415,19 +8435,19 @@
       "sharpe": 1.59
      },
      "2022-今": {
-      "total_return_pct": 487.4,
-      "cagr_pct": 42.9,
+      "total_return_pct": 442.7,
+      "cagr_pct": 40.5,
       "max_drawdown_pct": -41.2,
-      "sharpe": 1.19
+      "sharpe": 1.14
      }
     },
     {
      "name": "＋ 不追大長紅（目前規則）",
      "全期": {
-      "total_return_pct": 3262.0,
-      "cagr_pct": 45.0,
+      "total_return_pct": 3006.0,
+      "cagr_pct": 43.7,
       "max_drawdown_pct": -41.2,
-      "sharpe": 1.34
+      "sharpe": 1.31
      },
      "2017-2021": {
       "total_return_pct": 472.5,
@@ -8436,10 +8456,10 @@
       "sharpe": 1.59
      },
      "2022-今": {
-      "total_return_pct": 482.4,
-      "cagr_pct": 42.7,
+      "total_return_pct": 438.0,
+      "cagr_pct": 40.3,
       "max_drawdown_pct": -41.2,
-      "sharpe": 1.19
+      "sharpe": 1.14
      }
     }
    ],
@@ -8456,37 +8476,37 @@
       "pool_126": 18.8,
       "bench_21": 1.0,
       "bench_63": 6.1,
-      "bench_126": 12.1
+      "bench_126": 12.0
      },
      {
       "bucket": "恐懼 25-45",
       "lo": 25,
       "hi": 45,
-      "days": 724,
+      "days": 725,
       "pool_21": 1.8,
-      "pool_63": 7.3,
-      "pool_126": 16.4,
+      "pool_63": 7.2,
+      "pool_126": 16.2,
       "bench_21": 0.6,
-      "bench_63": 4.7,
-      "bench_126": 11.1
+      "bench_63": 4.6,
+      "bench_126": 10.9
      },
      {
       "bucket": "中性 45-55",
       "lo": 45,
       "hi": 55,
-      "days": 534,
+      "days": 536,
       "pool_21": 2.3,
-      "pool_63": 7.4,
+      "pool_63": 7.3,
       "pool_126": 16.8,
       "bench_21": 2.0,
-      "bench_63": 5.9,
+      "bench_63": 5.7,
       "bench_126": 12.1
      },
      {
       "bucket": "貪婪 55-75",
       "lo": 55,
       "hi": 75,
-      "days": 1089,
+      "days": 1090,
       "pool_21": 3.4,
       "pool_63": 9.2,
       "pool_126": 20.1,
@@ -9724,7 +9744,7 @@
     },
     {
      "date": "2021-08-24",
-     "combo": 4.6041,
+     "combo": 4.6042,
      "lowentry": 4.1576,
      "benchmark": 1.9466
     },
@@ -9977,7 +9997,7 @@
     {
      "date": "2022-07-06",
      "combo": 4.117,
-     "lowentry": 3.6861,
+     "lowentry": 3.686,
      "benchmark": 1.6069
     },
     {
@@ -10319,7 +10339,7 @@
     {
      "date": "2023-09-06",
      "combo": 9.0076,
-     "lowentry": 7.2434,
+     "lowentry": 7.2433,
      "benchmark": 1.9642
     },
     {
@@ -10452,13 +10472,13 @@
      "date": "2024-02-22",
      "combo": 10.7215,
      "lowentry": 8.7017,
-     "benchmark": 2.2779
+     "benchmark": 2.278
     },
     {
      "date": "2024-03-01",
      "combo": 10.9167,
      "lowentry": 8.9057,
-     "benchmark": 2.2779
+     "benchmark": 2.278
     },
     {
      "date": "2024-03-08",
@@ -10720,7 +10740,7 @@
     },
     {
      "date": "2025-01-21",
-     "combo": 11.5327,
+     "combo": 11.5328,
      "lowentry": 9.554,
      "benchmark": 3.2299
     },
@@ -11044,13 +11064,13 @@
     },
     {
      "date": "2026-03-12",
-     "combo": 26.3822,
+     "combo": 26.3823,
      "lowentry": 17.292,
      "benchmark": 5.0865
     },
     {
      "date": "2026-03-19",
-     "combo": 27.9971,
+     "combo": 27.9972,
      "lowentry": 17.3799,
      "benchmark": 5.0466
     },
@@ -11129,7 +11149,7 @@
     {
      "date": "2026-06-24",
      "combo": 41.3135,
-     "lowentry": 24.6676,
+     "lowentry": 24.6675,
      "benchmark": 7.1151
     },
     {
@@ -11275,6 +11295,12 @@
      "combo": 29.2611,
      "lowentry": 18.9794,
      "benchmark": 5.7788
+    },
+    {
+     "date": "2026-12-23",
+     "combo": 32.064,
+     "lowentry": 20.1994,
+     "benchmark": 5.8156
     }
    ]
   }
