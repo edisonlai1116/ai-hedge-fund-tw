@@ -1819,11 +1819,11 @@
   },
   {
     "date": "2027-01-01",
-    "generated_at": "2027-01-01T00:59:03+08:00",
-    "macro_score": 38,
-    "top_ticker": "AVGO",
+    "generated_at": "2027-01-01T11:17:23+08:00",
+    "macro_score": 42,
+    "top_ticker": "PLTR",
     "top_score": 75,
-    "strong_buy": 5,
+    "strong_buy": 3,
     "pick_count": 50
   }
 ]
