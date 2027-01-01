@@ -1,15 +1,15 @@
 {
- "generated_at": "2027-01-01T11:18:51+08:00",
- "date": "2027-01-01",
- "headline": "今天有操作：美股 調整日｜恐懼貪婪 36（恐懼）、VIX 17.7",
+ "generated_at": "2027-01-02T01:06:17+08:00",
+ "date": "2027-01-02",
+ "headline": "今天不用買賣，留意觀察名單｜恐懼貪婪 36（恐懼）、VIX 17.7",
  "panic_no_sell": false,
- "in_rebalance_window": true,
+ "in_rebalance_window": false,
  "next_rebalance": "2027-02-01",
  "rebalance": {
   "us": {
    "every": "每 4 週",
    "next": "2027-02-01",
-   "in_window": true,
+   "in_window": false,
    "max_swaps": 2
   },
   "tw": {
@@ -24,260 +24,9 @@
  ],
  "markets": {
   "us": {
-   "level": "action",
-   "summary": "今天要操作：調整日",
-   "actions": [
-    {
-     "symbol": "MSI",
-     "name": "",
-     "close": 565.59,
-     "rank": 1,
-     "dd_52w_pct": -1.4,
-     "ret_3y_pct": 88.3,
-     "high_52w": 573.73,
-     "low_entry_price": 401.61,
-     "spike": null,
-     "bounce_20d_pct": 4.3,
-     "virattt": {
-      "score": 69.2,
-      "signal": "bullish",
-      "confidence": 38,
-      "trend": 71.0,
-      "momentum": 77.0,
-      "mean_reversion": 50.0,
-      "volatility": 64.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 1 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "VRSN",
-     "name": "",
-     "close": 349.98,
-     "rank": 2,
-     "dd_52w_pct": -0.4,
-     "ret_3y_pct": 72.7,
-     "high_52w": 351.45,
-     "low_entry_price": 246.02,
-     "spike": null,
-     "bounce_20d_pct": 8.7,
-     "virattt": {
-      "score": 77.1,
-      "signal": "bullish",
-      "confidence": 54,
-      "trend": 100.0,
-      "momentum": 78.0,
-      "mean_reversion": 29.0,
-      "volatility": 53.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 2 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "ACN",
-     "name": "",
-     "close": 234.04,
-     "rank": 3,
-     "dd_52w_pct": -16.6,
-     "ret_3y_pct": -29.8,
-     "high_52w": 280.46,
-     "low_entry_price": null,
-     "spike": null,
-     "bounce_20d_pct": 9.4,
-     "virattt": {
-      "score": 74.1,
-      "signal": "bullish",
-      "confidence": 48,
-      "trend": 69.0,
-      "momentum": 92.0,
-      "mean_reversion": 50.0,
-      "volatility": 83.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 3 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "CTSH",
-     "name": "",
-     "close": 61.56,
-     "rank": 4,
-     "dd_52w_pct": -27.3,
-     "ret_3y_pct": -13.8,
-     "high_52w": 84.72,
-     "low_entry_price": null,
-     "spike": null,
-     "bounce_20d_pct": 6.7,
-     "virattt": {
-      "score": 59.5,
-      "signal": "neutral",
-      "confidence": 50,
-      "trend": 50.0,
-      "momentum": 74.0,
-      "mean_reversion": 50.0,
-      "volatility": 92.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 4 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "P",
-     "name": "",
-     "close": 136.02,
-     "rank": 5,
-     "dd_52w_pct": -13.3,
-     "ret_3y_pct": 282.7,
-     "high_52w": 156.97,
-     "low_entry_price": 109.88,
-     "spike": null,
-     "bounce_20d_pct": 29.3,
-     "virattt": {
-      "score": 89.8,
-      "signal": "bullish",
-      "confidence": 80,
-      "trend": 100.0,
-      "momentum": 100.0,
-      "mean_reversion": 50.0,
-      "volatility": 81.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 5 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "PTC",
-     "name": "",
-     "close": 197.14,
-     "rank": 6,
-     "dd_52w_pct": -0.0,
-     "ret_3y_pct": 12.5,
-     "high_52w": 197.19,
-     "low_entry_price": 138.03,
-     "spike": null,
-     "bounce_20d_pct": 0.6,
-     "virattt": {
-      "score": 73.6,
-      "signal": "bullish",
-      "confidence": 47,
-      "trend": 69.0,
-      "momentum": 90.0,
-      "mean_reversion": 50.0,
-      "volatility": 100.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 6 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "NET",
-     "name": "",
-     "close": 410.41,
-     "rank": 7,
-     "dd_52w_pct": -1.6,
-     "ret_3y_pct": 378.6,
-     "high_52w": 417.01,
-     "low_entry_price": 291.91,
-     "spike": null,
-     "bounce_20d_pct": 32.6,
-     "virattt": {
-      "score": 89.4,
-      "signal": "bullish",
-      "confidence": 79,
-      "trend": 99.0,
-      "momentum": 100.0,
-      "mean_reversion": 50.0,
-      "volatility": 62.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 7 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "OKTA",
-     "name": "",
-     "close": 248.97,
-     "rank": 8,
-     "dd_52w_pct": -2.0,
-     "ret_3y_pct": 171.4,
-     "high_52w": 254.05,
-     "low_entry_price": 177.84,
-     "spike": null,
-     "bounce_20d_pct": 27.4,
-     "virattt": {
-      "score": 83.8,
-      "signal": "bullish",
-      "confidence": 68,
-      "trend": 95.0,
-      "momentum": 100.0,
-      "mean_reversion": 30.0,
-      "volatility": 70.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 8 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "HPQ",
-     "name": "",
-     "close": 31.83,
-     "rank": 9,
-     "dd_52w_pct": -9.4,
-     "ret_3y_pct": 18.5,
-     "high_52w": 35.13,
-     "low_entry_price": 24.59,
-     "spike": null,
-     "bounce_20d_pct": 16.4,
-     "virattt": {
-      "score": 79.3,
-      "signal": "bullish",
-      "confidence": 59,
-      "trend": 97.0,
-      "momentum": 76.0,
-      "mean_reversion": 50.0,
-      "volatility": 82.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 9 名（前 10 名）；沒持有就等權買進。"
-    },
-    {
-     "symbol": "PLTR",
-     "name": "",
-     "close": 210.54,
-     "rank": 10,
-     "dd_52w_pct": -1.1,
-     "ret_3y_pct": 1090.8,
-     "high_52w": 212.92,
-     "low_entry_price": 149.04,
-     "spike": null,
-     "bounce_20d_pct": 19.7,
-     "virattt": {
-      "score": 86.8,
-      "signal": "bullish",
-      "confidence": 74,
-      "trend": 100.0,
-      "momentum": 92.0,
-      "mean_reversion": 50.0,
-      "volatility": 84.0,
-      "stat_arb": null
-     },
-     "type": "rebalance_buy",
-     "action": "調整日：動能買進／續抱",
-     "reason": "排名第 10 名（前 10 名）；沒持有就等權買進。"
-    }
-   ],
+   "level": "watch",
+   "summary": "今天不用買賣；34 檔列入觀察",
+   "actions": [],
    "watch": [
     {
      "symbol": "AMAT",
@@ -360,8 +109,8 @@
      "drawdown_type": "VALUATION_RESET",
      "low_state": "LOW_PRICE_SPECULATIVE",
      "quality_tier": "D",
-     "action": "高風險反轉觀察（不買）",
-     "reason": "價格跌深（距高點 -55%）、排名第 95 名（Tier D）：深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。"
+     "action": "反轉候選：等確認後小量",
+     "reason": "價格跌深（距高點 -55%）、排名第 95 名（Tier D）：排名偏低（Tier D），但有獨立證據（CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。"
     },
     {
      "symbol": "TER",
@@ -501,7 +250,7 @@
      "low_state": "LOW_PRICE_SPECULATIVE",
      "quality_tier": "D",
      "action": "反轉候選：等確認後小量",
-     "reason": "價格跌深（距高點 -53%）、排名第 89 名（Tier D）：排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY）：屬反轉候選，確認後小量分批，不是因為跌深而買。"
+     "reason": "價格跌深（距高點 -53%）、排名第 89 名（Tier D）：排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。"
     },
     {
      "symbol": "CRDO",
