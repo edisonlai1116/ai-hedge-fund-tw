@@ -1526,7 +1526,7 @@
    }
   ]
  },
- "generated_at": "2027-01-02T10:49:30+08:00",
+ "generated_at": "2027-01-02T23:59:47+08:00",
  "strategy": {
   "name": "長線低檔布局 30% ＋ 動能輪動 70%",
   "lookback_days": 126,
@@ -3634,8 +3634,7 @@
       "drawdown_type": "FUNDAMENTAL_DISCOUNT",
       "confirmations": [
        "EARNINGS_ACCELERATION",
-       "FUNDAMENTAL_RECOVERY",
-       "CATALYST"
+       "FUNDAMENTAL_RECOVERY"
       ]
      }
     },
@@ -5429,14 +5428,12 @@
      "name": "",
      "low_view": {
       "state": "LOW_PRICE_SPECULATIVE",
-      "recommendation": "BUY_ON_CONFIRMATION",
-      "label": "反轉候選：等確認後小量",
-      "why": "排名偏低（Tier D），但有獨立證據（CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。",
+      "recommendation": "SPECULATIVE_WATCH",
+      "label": "高風險反轉觀察（不買）",
+      "why": "深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。",
       "tier": "D",
       "drawdown_type": "VALUATION_RESET",
-      "confirmations": [
-       "CATALYST"
-      ]
+      "confirmations": []
      }
     },
     {
@@ -8351,8 +8348,7 @@
    "status": "BUY_NOW",
    "confirmations": [
     "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY",
-    "CATALYST"
+    "FUNDAMENTAL_RECOVERY"
    ]
   },
   "VRT": {
@@ -8465,16 +8461,16 @@
     "FUNDAMENTAL_RECOVERY"
    ]
   },
-  "ACN": {
-   "type": "NONE",
-   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": []
-  },
   "2337.TW": {
    "type": "FUNDAMENTAL_DAMAGE",
    "why": "基本面受損：大跌伴隨基本面確認（預估下修／財報、成長轉弱）或極強的負面證據",
    "status": "WAIT",
+   "confirmations": []
+  },
+  "ACN": {
+   "type": "NONE",
+   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
+   "status": "BUY_ON_PULLBACK",
    "confirmations": []
   },
   "2344.TW": {
@@ -8514,6 +8510,14 @@
     "CATALYST"
    ]
   },
+  "CEG": {
+   "type": "UNKNOWN",
+   "why": "基本面證據不足以判定為折價或受損",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": [
+    "EARNINGS_ACCELERATION"
+   ]
+  },
   "2360.TW": {
    "type": "FUNDAMENTAL_DISCOUNT",
    "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
@@ -8530,6 +8534,12 @@
     "EARNINGS_ACCELERATION"
    ]
   },
+  "VRSN": {
+   "type": "NONE",
+   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
+   "status": "BUY_ON_PULLBACK",
+   "confirmations": []
+  },
   "TER": {
    "type": "FUNDAMENTAL_DISCOUNT",
    "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
@@ -8537,20 +8547,6 @@
    "confirmations": [
     "EARNINGS_ACCELERATION",
     "CATALYST"
-   ]
-  },
-  "VRSN": {
-   "type": "NONE",
-   "why": "距 52 週高點跌幅 < 20%，不做回撤分類",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": []
-  },
-  "CEG": {
-   "type": "UNKNOWN",
-   "why": "基本面證據不足以判定為折價或受損",
-   "status": "WAIT",
-   "confirmations": [
-    "EARNINGS_ACCELERATION"
    ]
   },
   "PTC": {
@@ -8608,10 +8604,8 @@
   "KLAC": {
    "type": "VALUATION_RESET",
    "why": "跌深後估值分數仍僅 34：是昂貴估值的修正，尚未便宜",
-   "status": "BUY_ON_PULLBACK",
-   "confirmations": [
-    "CATALYST"
-   ]
+   "status": "WAIT",
+   "confirmations": []
   },
   "NRG": {
    "type": "UNKNOWN",
