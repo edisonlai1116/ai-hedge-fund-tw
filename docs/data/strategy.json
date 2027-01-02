@@ -1526,7 +1526,7 @@
    }
   ]
  },
- "generated_at": "2027-01-02T01:05:46+08:00",
+ "generated_at": "2027-01-02T10:49:30+08:00",
  "strategy": {
   "name": "長線低檔布局 30% ＋ 動能輪動 70%",
   "lookback_days": 126,
@@ -3434,7 +3434,8 @@
       "drawdown_type": "UNKNOWN",
       "confirmations": [
        "EARNINGS_ACCELERATION",
-       "FUNDAMENTAL_RECOVERY"
+       "FUNDAMENTAL_RECOVERY",
+       "CATALYST"
       ]
      }
     },
@@ -3633,7 +3634,8 @@
       "drawdown_type": "FUNDAMENTAL_DISCOUNT",
       "confirmations": [
        "EARNINGS_ACCELERATION",
-       "FUNDAMENTAL_RECOVERY"
+       "FUNDAMENTAL_RECOVERY",
+       "CATALYST"
       ]
      }
     },
@@ -8317,20 +8319,21 @@
     "POSITIVE_REVERSAL"
    ]
   },
-  "2408.TW": {
-   "type": "FUNDAMENTAL_DISCOUNT",
-   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
-   "status": "WAIT",
-   "confirmations": [
-    "FUNDAMENTAL_RECOVERY"
-   ]
-  },
   "LITE": {
    "type": "UNKNOWN",
    "why": "基本面證據不足以判定為折價或受損",
    "status": "WAIT",
    "confirmations": [
     "EARNINGS_ACCELERATION",
+    "FUNDAMENTAL_RECOVERY",
+    "CATALYST"
+   ]
+  },
+  "2408.TW": {
+   "type": "FUNDAMENTAL_DISCOUNT",
+   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
+   "status": "WAIT",
+   "confirmations": [
     "FUNDAMENTAL_RECOVERY"
    ]
   },
@@ -8348,14 +8351,9 @@
    "status": "BUY_NOW",
    "confirmations": [
     "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY"
+    "FUNDAMENTAL_RECOVERY",
+    "CATALYST"
    ]
-  },
-  "CTSH": {
-   "type": "UNKNOWN",
-   "why": "基本面證據不足以判定為折價或受損",
-   "status": "BUY_NOW",
-   "confirmations": []
   },
   "VRT": {
    "type": "FUNDAMENTAL_DISCOUNT",
@@ -8366,6 +8364,12 @@
     "FUNDAMENTAL_RECOVERY",
     "CATALYST"
    ]
+  },
+  "CTSH": {
+   "type": "UNKNOWN",
+   "why": "基本面證據不足以判定為折價或受損",
+   "status": "BUY_NOW",
+   "confirmations": []
   },
   "5274.TWO": {
    "type": "FUNDAMENTAL_DISCOUNT",
@@ -8467,15 +8471,15 @@
    "status": "BUY_ON_PULLBACK",
    "confirmations": []
   },
-  "2344.TW": {
-   "type": "FUNDAMENTAL_DISCOUNT",
-   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
-   "status": "WAIT",
-   "confirmations": []
-  },
   "2337.TW": {
    "type": "FUNDAMENTAL_DAMAGE",
    "why": "基本面受損：大跌伴隨基本面確認（預估下修／財報、成長轉弱）或極強的負面證據",
+   "status": "WAIT",
+   "confirmations": []
+  },
+  "2344.TW": {
+   "type": "FUNDAMENTAL_DISCOUNT",
+   "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價",
    "status": "WAIT",
    "confirmations": []
   },

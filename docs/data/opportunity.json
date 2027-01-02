@@ -1,17 +1,17 @@
 {
- "generated_at": "2027-01-01T17:06:14+00:00",
+ "generated_at": "2027-01-02T02:50:01+00:00",
  "asof": "latest",
  "mode": "live",
  "regime": {
   "regime": "RISK_OFF",
   "metrics": {
-   "spy_vs_ma200": -0.01482322427891225,
+   "spy_vs_ma200": -0.014823223050581924,
    "spy_20d": -0.01771850375053574,
    "vix": 17.690000534057617,
    "tnx_20d_change_bp": 1.2399959564208984,
    "usd_20d": 0.024799753856686646,
    "qqq_rel_spy_60d": -0.05791014570651054,
-   "smh_rel_spy_60d": -0.24801261006447328,
+   "smh_rel_spy_60d": -0.24801254390397287,
    "xlk_rel_spy_60d": -0.123448583713069,
    "xlu_rel_spy_60d": 0.11241552905994667,
    "xle_rel_spy_60d": 0.059164008478521324,
@@ -86,7 +86,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 62.51058868477462,
+    "price_risk": 62.51058868477463,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -112,7 +112,7 @@
     "positioning": 100.0,
     "catalyst": null,
     "low_entry": 64.6,
-    "price_risk": 62.51058868477462,
+    "price_risk": 62.51058868477463,
     "fundamental_uncertainty": 0,
     "earnings": 79.6,
     "ai": 70.0,
@@ -129,12 +129,12 @@
     "60d": -0.2421929215822346,
     "120d": 0.7168440511211147,
     "252d": 0.9344721702773124,
-    "756d": 8.121190363109609
+    "756d": 8.121191293125783
    },
    "low_entry": {
     "in_zone": false,
     "dd_52w": -0.2421929215822346,
-    "ret_3y": 8.121190363109609,
+    "ret_3y": 8.121191293125783,
     "score": 64.6,
     "long_term_broken": false
    },
@@ -165,8 +165,8 @@
     "up_volume_ratio": 0.541623767860071,
     "breakout": false
    },
-   "vol_63": 0.9822418632863004,
-   "beta": 1.1203050870241338,
+   "vol_63": 0.9822418632863001,
+   "beta": 1.1203050870241351,
    "downside_risk": 0.2421929215822346,
    "coverage": 0.94,
    "entry": {
@@ -236,13 +236,13 @@
    "batch_rank": 1,
    "rotation_view": {
     "better_than": [
-     "2408.TW",
      "LITE",
+     "2408.TW",
      "CRDO"
     ],
     "worse_than": []
    },
-   "target_weight": 0.0887
+   "target_weight": 0.0886
   },
   {
    "ticker": "2059.TW",
@@ -310,7 +310,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 81.81245612070876,
+    "price_risk": 81.81245612070877,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -336,7 +336,7 @@
     "positioning": 100.0,
     "catalyst": null,
     "low_entry": 100.0,
-    "price_risk": 81.81245612070876,
+    "price_risk": 81.81245612070877,
     "fundamental_uncertainty": 0,
     "earnings": 75.0,
     "ai": 65.0,
@@ -353,12 +353,12 @@
     "60d": -0.5357543991014602,
     "120d": -0.2313935912380225,
     "252d": 0.7331110528141898,
-    "756d": 6.4940163797339725
+    "756d": 6.494016932597168
    },
    "low_entry": {
     "in_zone": true,
     "dd_52w": -0.571201327892662,
-    "ret_3y": 6.4940163797339725,
+    "ret_3y": 6.494016932597168,
     "score": 100.0,
     "long_term_broken": false
    },
@@ -378,7 +378,7 @@
     "vs_theme_20d": -0.11256335791663998,
     "vs_theme_60d": -0.3108696248364221,
     "vs_theme_120d": -0.15479187313841258,
-    "vs_theme_252d": 0.20158595157149206
+    "vs_theme_252d": 0.20158592980628887
    },
    "technical_detail": {
     "dist_ma20": 0.012244897959183598,
@@ -389,8 +389,8 @@
     "up_volume_ratio": 0.32892544906958054,
     "breakout": false
    },
-   "vol_63": 0.8918194846124212,
-   "beta": 1.1577143260674638,
+   "vol_63": 0.8918194846124211,
+   "beta": 1.1577143260674665,
    "downside_risk": 0.571201327892662,
    "coverage": 0.94,
    "entry": {
@@ -460,8 +460,8 @@
    "batch_rank": 2,
    "rotation_view": {
     "better_than": [
-     "2408.TW",
      "LITE",
+     "2408.TW",
      "CRDO"
     ],
     "worse_than": []
@@ -530,7 +530,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 65.28016793989384,
+    "price_risk": 65.28016793989387,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -555,7 +555,7 @@
     "positioning": null,
     "catalyst": 67.7,
     "low_entry": 55.7,
-    "price_risk": 65.28016793989384,
+    "price_risk": 65.28016793989387,
     "fundamental_uncertainty": 0,
     "earnings": 100.0,
     "ai": 80.0,
@@ -597,7 +597,7 @@
     "vs_theme_20d": 0.10635729578936876,
     "vs_theme_60d": 0.04404647806612866,
     "vs_theme_120d": 0.6892557294906572,
-    "vs_theme_252d": 1.9929155748718497
+    "vs_theme_252d": 1.9929155531066465
    },
    "technical_detail": {
     "dist_ma20": 0.04833743842364524,
@@ -609,7 +609,7 @@
     "breakout": false
    },
    "vol_63": 0.9835553691423878,
-   "beta": 1.519655132769912,
+   "beta": 1.5196551327699133,
    "downside_risk": 0.2090592334494773,
    "coverage": 1.0,
    "entry": {
@@ -710,8 +710,8 @@
    "batch_rank": 3,
    "rotation_view": {
     "better_than": [
-     "2408.TW",
      "LITE",
+     "2408.TW",
      "CRDO"
     ],
     "worse_than": []
@@ -777,7 +777,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 52.31148064510716,
+    "price_risk": 52.31146096324257,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -793,7 +793,7 @@
     "technical": 73.46491228070175,
     "industry_momentum": 31.914893617021278,
     "risk": 31.4,
-    "overextension": 28.893579559040823,
+    "overextension": 28.893579574334723,
     "ai_exposure": 80.0,
     "quality": 98.3,
     "growth": 98.6,
@@ -802,7 +802,7 @@
     "positioning": 97.3,
     "catalyst": 46.0,
     "low_entry": 51.3,
-    "price_risk": 52.31148064510716,
+    "price_risk": 52.31146096324257,
     "fundamental_uncertainty": 0,
     "earnings": 54.7,
     "ai": 80.0,
@@ -817,46 +817,46 @@
     "5d": -0.032027994466288234,
     "20d": 0.1386873122650043,
     "60d": 0.03127530890542363,
-    "120d": 0.01098644045438446,
+    "120d": 0.010986359824119996,
     "252d": 0.11390477974716817,
-    "756d": 2.5208145231539234
+    "756d": 2.520814034204774
    },
    "low_entry": {
     "in_zone": false,
     "dd_52w": -0.1924666881307271,
-    "ret_3y": 2.5208145231539234,
+    "ret_3y": 2.520814034204774,
     "score": 51.3,
     "long_term_broken": false
    },
    "relative": {
     "vs_SPY_20d": 0.15640581601554004,
     "vs_SPY_60d": 0.09971609352367405,
-    "vs_SPY_120d": 0.039817397776645724,
+    "vs_SPY_120d": 0.03981731714638126,
     "vs_SPY_252d": 0.0492372970870294,
     "vs_QQQ_20d": 0.14256535671894377,
     "vs_QQQ_60d": 0.1576262392301846,
-    "vs_QQQ_120d": 0.07754477759151979,
-    "vs_QQQ_252d": 0.038825097558787824,
-    "vs_ind_20d": 0.18935869974760555,
-    "vs_ind_60d": 0.34772870358814734,
-    "vs_ind_120d": 0.2727205984133628,
+    "vs_QQQ_120d": 0.07754461669085033,
+    "vs_QQQ_252d": 0.038825204037384875,
+    "vs_ind_20d": 0.18935876355420422,
+    "vs_ind_60d": 0.3477286374276469,
+    "vs_ind_120d": 0.27272051778309836,
     "vs_ind_252d": -0.0761072144670305,
     "vs_theme_20d": 0.16275799724464057,
     "vs_theme_60d": 0.3935636108138531,
-    "vs_theme_120d": 0.22624407900943075,
-    "vs_theme_252d": -0.4400068945711013
+    "vs_theme_120d": 0.22624399837916634,
+    "vs_theme_252d": -0.4400069162780609
    },
    "technical_detail": {
     "dist_ma20": 0.06364718754334242,
     "dist_ma50": 0.12978292618893783,
     "dist_52w_high": -0.1924666881307271,
-    "rsi14": 59.1981168200667,
+    "rsi14": 59.198116836353755,
     "volume_spike": 0.44087030950595163,
     "up_volume_ratio": 0.7389235652362236,
     "breakout": false
    },
-   "vol_63": 0.6286119190293643,
-   "beta": 1.9545370308538201,
+   "vol_63": 0.6286119190293649,
+   "beta": 1.9545355350321085,
    "downside_risk": 0.1924666881307271,
    "coverage": 1.0,
    "entry": {
@@ -929,27 +929,13 @@
      },
      {
       "categories": [
-       "earnings"
-      ],
-      "category": "earnings",
-      "direction": 1,
-      "magnitude": 70,
-      "duration": "medium",
-      "title": "Broadcom: Strong Earnings, But The $50 Billion Risk Remains (NASDAQ:AVGO) - Seeking Alpha",
-      "published": "2026-12-11",
-      "age_days": 21,
-      "priced_in": 68,
-      "effective": 8.5
-     },
-     {
-      "categories": [
        "guidance"
       ],
       "category": "guidance",
       "direction": 1,
       "magnitude": 80,
       "duration": "long",
-      "title": "Is Broadcom Stock a Buy After It Raised Its 2027 AI Forecast to $125 Billion? - The Motley Fool",
+      "title": "Is Broadcom Stock a Buy After It Raised Its 2027 AI Forecast to $125 Billion? - Nasdaq",
       "published": "2026-12-10",
       "age_days": 22,
       "priced_in": 89,
@@ -1010,6 +996,20 @@
       "age_days": 29,
       "priced_in": null,
       "effective": 0.0
+     },
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "medium",
+      "title": "Prediction: This Will Be Broadcom’s Stock Price in 2027 After Its Phenomenal Q4 Results - The Motley Fool",
+      "published": "2026-12-14",
+      "age_days": 18,
+      "priced_in": null,
+      "effective": 0.0
      }
     ],
     "news_count": 40,
@@ -1042,13 +1042,363 @@
    "batch_rank": 4,
    "rotation_view": {
     "better_than": [
-     "2408.TW",
      "LITE",
+     "2408.TW",
      "CRDO"
     ],
     "worse_than": []
    },
    "target_weight": 0.05
+  },
+  {
+   "ticker": "LITE",
+   "company": "Lumentum Holdings Inc.",
+   "price": 605.44,
+   "held": false,
+   "theme": "Optical",
+   "sub_theme": "lasers / transceivers",
+   "valuation_class": "A",
+   "opportunity": 70.3,
+   "opportunity_detail": {
+    "score": 70.3,
+    "raw": 70.3,
+    "penalty": 0.0,
+    "coverage": 1.0,
+    "components_used": [
+     "ai_exposure",
+     "catalyst",
+     "earnings_acceleration",
+     "growth",
+     "momentum_rank",
+     "quality",
+     "valuation"
+    ],
+    "validated_share": 0.24
+   },
+   "status": "WAIT",
+   "flags": [
+    "LOW_ENTRY_ZONE"
+   ],
+   "status_why": "價格跌深、排名中等（Tier B），但回撤分類為 UNKNOWN：基本面證據不足，只列觀察。",
+   "state": null,
+   "pullback_reason": null,
+   "new_money_action": {
+    "status": "WAIT",
+    "why": "價格跌深、排名中等（Tier B），但回撤分類為 UNKNOWN：基本面證據不足，只列觀察。",
+    "state": null
+   },
+   "entry_score": 82.7,
+   "entry_condition": {
+    "ok": true,
+    "reason": "現價 605.44 低於已驗證低檔線 793.38（52 週高點 -30%）",
+    "atr_above_buy1": 0.75,
+    "basis": "BELOW_LOW_ENTRY_LINE"
+   },
+   "overextension_tier": "Normal",
+   "drawdown": {
+    "type": "UNKNOWN",
+    "why": "基本面證據不足以判定為折價或受損"
+   },
+   "drawdown_type": "UNKNOWN",
+   "price_location": "DEEPLY_DISCOUNTED",
+   "quality_tier": "B",
+   "confirmations": [
+    "EARNINGS_ACCELERATION",
+    "FUNDAMENTAL_RECOVERY",
+    "CATALYST"
+   ],
+   "universe_rank": [
+    48,
+    104
+   ],
+   "low_price": {
+    "state": "LOW_PRICE",
+    "recommendation": "WATCH",
+    "label": "低檔觀察（不直接買）",
+    "why": "價格跌深、排名中等（Tier B），但回撤分類為 UNKNOWN：基本面證據不足，只列觀察。",
+    "tier": "B",
+    "drawdown_type": "UNKNOWN",
+    "confirmations": [
+     "EARNINGS_ACCELERATION",
+     "FUNDAMENTAL_RECOVERY",
+     "CATALYST"
+    ]
+   },
+   "risk_detail": {
+    "price_risk": 97.43647502647603,
+    "fundamental_uncertainty": {
+     "score": 0,
+     "evidence": [],
+     "speculative": false
+    }
+   },
+   "theme_exposure": {
+    "AI Networking / Optical": 1.0
+   },
+   "scores": {
+    "momentum_rank": 64.91228070175438,
+    "relative_strength": 53.95576707726763,
+    "technical": 32.45614035087719,
+    "industry_momentum": 8.51063829787234,
+    "risk": 58.5,
+    "overextension": 0.0,
+    "ai_exposure": 75.0,
+    "quality": 46.6,
+    "growth": 100.0,
+    "earnings_acceleration": 72.6,
+    "valuation": 70.3,
+    "positioning": 83.8,
+    "catalyst": 74.0,
+    "low_entry": 96.6,
+    "price_risk": 97.43647502647603,
+    "fundamental_uncertainty": 0,
+    "earnings": 72.6,
+    "ai": 75.0,
+    "industry": 8.51063829787234
+   },
+   "ai": {
+    "exposure": 75,
+    "demand_sensitivity": 90,
+    "cycle_position": "Mature"
+   },
+   "returns": {
+    "5d": -0.0598611599210398,
+    "20d": 0.030851997022442124,
+    "60d": -0.4658196670196805,
+    "120d": -0.2118206298265367,
+    "252d": 0.6311224052699596,
+    "756d": 10.314521050877484
+   },
+   "low_entry": {
+    "in_zone": true,
+    "dd_52w": -0.4658196670196805,
+    "ret_3y": 10.314521050877484,
+    "score": 96.6,
+    "long_term_broken": false
+   },
+   "relative": {
+    "vs_SPY_20d": 0.048570500772977865,
+    "vs_SPY_60d": -0.39737888240143004,
+    "vs_SPY_120d": -0.18298967250427545,
+    "vs_SPY_252d": 0.5664549226098208,
+    "vs_QQQ_20d": 0.03473004147638159,
+    "vs_QQQ_60d": -0.3394687366949195,
+    "vs_QQQ_120d": -0.14526237295980637,
+    "vs_QQQ_252d": 0.5560428295601763,
+    "vs_ind_20d": 0.03592095387413563,
+    "vs_ind_60d": -0.27393029868836105,
+    "vs_ind_120d": -0.11334778967382497,
+    "vs_ind_252d": 0.5044656785941841,
+    "vs_theme_20d": 0.17831156836934067,
+    "vs_theme_60d": -0.011077684214152783,
+    "vs_theme_120d": 0.21135937394555604,
+    "vs_theme_252d": 0.6626723182033285
+   },
+   "technical_detail": {
+    "dist_ma20": -0.013595153785629588,
+    "dist_ma50": -0.03831460525618835,
+    "dist_52w_high": -0.4658196670196805,
+    "rsi14": 47.215642689300005,
+    "volume_spike": 0.7665191998346599,
+    "up_volume_ratio": 0.5268928095684734,
+    "breakout": false
+   },
+   "vol_63": 1.098086785444473,
+   "beta": 3.010901320701625,
+   "downside_risk": 0.4658196670196805,
+   "coverage": 1.0,
+   "entry": {
+    "zone_1": {
+     "low": 561.2,
+     "high": 578.9,
+     "basis": "1 ATR",
+     "pct_from_price": -5.8
+    },
+    "zone_2": {
+     "low": 525.82,
+     "high": 543.51,
+     "basis": "2 ATR",
+     "pct_from_price": -11.7
+    },
+    "zone_3": {
+     "low": 490.43,
+     "high": 508.12,
+     "basis": "3 ATR",
+     "pct_from_price": -17.5
+    },
+    "avoid_above": 702.26,
+    "atr": 35.39,
+    "price": 605.44,
+    "range_52w": [
+     317.44,
+     1143.0
+    ],
+    "notes": [],
+    "low_entry_line": 793.38,
+    "condition": {
+     "ok": true,
+     "reason": "現價 605.44 低於已驗證低檔線 793.38（52 週高點 -30%）",
+     "atr_above_buy1": 0.75,
+     "basis": "BELOW_LOW_ENTRY_LINE"
+    }
+   },
+   "catalyst": {
+    "score": 74.0,
+    "events": [
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 1,
+      "magnitude": 70,
+      "duration": "medium",
+      "title": "LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN? - TradingView",
+      "published": "2026-12-29",
+      "age_days": 3,
+      "priced_in": 0,
+      "effective": 60.9
+     },
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 1,
+      "magnitude": 70,
+      "duration": "medium",
+      "title": "Marvell 's 22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal - 24/7 Wall St.",
+      "published": "2026-12-03",
+      "age_days": 29,
+      "priced_in": 19,
+      "effective": 14.8
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": 1,
+      "magnitude": 35,
+      "duration": "short",
+      "title": "Lumentum: Serious Mispricing And Optical Tailwinds Trigger Deep-Value, Buy Opportunity (Upgrade) - Seeking Alpha",
+      "published": "2026-12-12",
+      "age_days": 20,
+      "priced_in": 10,
+      "effective": 2.0
+     },
+     {
+      "categories": [
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Lumentum Holdings Stock Price Forecast. Should You Buy LITE? - StockInvest.us",
+      "published": "2026-12-30",
+      "age_days": 2,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "m_and_a"
+      ],
+      "category": "m_and_a",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "long",
+      "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700? - 24/7 Wall St.",
+      "published": "2026-12-23",
+      "age_days": 9,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "m_and_a"
+      ],
+      "category": "m_and_a",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "long",
+      "title": "Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE) - Seeking Alpha",
+      "published": "2026-12-09",
+      "age_days": 23,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "m_and_a"
+      ],
+      "category": "m_and_a",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "long",
+      "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700? - The Globe and Mail",
+      "published": "2026-12-23",
+      "age_days": 9,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "medium",
+      "title": "Lumentum: The Market Is Mispricing 2027 Earnings (NASDAQ:LITE) - Seeking Alpha",
+      "published": "2026-12-26",
+      "age_days": 6,
+      "priced_in": null,
+      "effective": 0.0
+     }
+    ],
+    "news_count": 38,
+    "key_catalyst": "earnings（+，已反映 0%）：LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN? - TradingView",
+    "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
+   },
+   "positioning": {
+    "score": 83.8,
+    "metrics": {
+     "short_pct_float": 0.0787,
+     "institutional_pct": 0.9521,
+     "recommendation_mean": 1.52
+    },
+    "note": "以放空比例與分析師共識為代理；內部人交易需 financialdatasets API（LLM 流程中提供）"
+   },
+   "sec_valuation": null,
+   "shock": null,
+   "holding": null,
+   "expected_excess_60d": 0.030449999999999998,
+   "narrative": {
+    "why_now": "長線贏家（3 年 +1031%）已自 52 週高點回落 47%，落入低檔布局區。成長 100、低檔分數 97、AI 曝險 75。",
+    "why_not_chase": "未過熱、可在進場區分批。",
+    "key_risk": "產業動能 9、技術 32",
+    "attractive_price": "561.2–578.9（1 ATR）起開始有吸引力",
+    "thesis_invalidation": "收盤跌破 Zone 3 下緣 490.43；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
+    "bull_thesis": "成長 100、低檔分數 97、AI 曝險 75",
+    "bear_thesis": "產業動能 9、技術 32",
+    "key_catalyst": "earnings（+，已反映 0%）：LITE Rides on Strong AI-Led Optical Demand: Can It Beat AAOI and FN? - TradingView"
+   },
+   "batch_rank": 5,
+   "rotation_view": {
+    "better_than": [
+     "STX",
+     "RMBS",
+     "P"
+    ],
+    "worse_than": [
+     "2059.TW",
+     "3443.TW",
+     "AVGO"
+    ]
+   },
+   "target_weight": 0.0
   },
   {
    "ticker": "2408.TW",
@@ -1121,7 +1471,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 86.24090266370757,
+    "price_risk": 86.2409026637076,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -1146,7 +1496,7 @@
     "positioning": 88.0,
     "catalyst": 50.0,
     "low_entry": 99.8,
-    "price_risk": 86.24090266370757,
+    "price_risk": 86.2409026637076,
     "fundamental_uncertainty": 0,
     "earnings": 60.6,
     "ai": 40.0,
@@ -1200,7 +1550,7 @@
     "breakout": false
    },
    "vol_63": 0.8786117678999837,
-   "beta": 1.5693026311280587,
+   "beta": 1.5693026311280602,
    "downside_risk": 0.498158379373849,
    "coverage": 1.0,
    "entry": {
@@ -1270,7 +1620,7 @@
       "effective": 0.0
      }
     ],
-    "news_count": 7,
+    "news_count": 6,
     "key_catalyst": "m_and_a（0，已反映 ?%）：Nanya Technology Announces Machinery Equipment Acquisition Worth NT$3,069,095,152 on Dec. 31, 2026 - TipRanks",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
@@ -1296,354 +1646,6 @@
     "bull_thesis": "品質 100、成長 100、低檔分數 100",
     "bear_thesis": "技術 17、相對強度 32、動能排名 33",
     "key_catalyst": "m_and_a（0，已反映 ?%）：Nanya Technology Announces Machinery Equipment Acquisition Worth NT$3,069,095,152 on Dec. 31, 2026 - TipRanks"
-   },
-   "batch_rank": 5,
-   "rotation_view": {
-    "better_than": [
-     "RMBS",
-     "P",
-     "WDC"
-    ],
-    "worse_than": [
-     "2059.TW",
-     "3443.TW",
-     "AVGO"
-    ]
-   },
-   "target_weight": 0.0
-  },
-  {
-   "ticker": "LITE",
-   "company": "Lumentum Holdings Inc.",
-   "price": 605.44,
-   "held": false,
-   "theme": "Optical",
-   "sub_theme": "lasers / transceivers",
-   "valuation_class": "A",
-   "opportunity": 69.2,
-   "opportunity_detail": {
-    "score": 69.2,
-    "raw": 69.2,
-    "penalty": 0.0,
-    "coverage": 1.0,
-    "components_used": [
-     "ai_exposure",
-     "catalyst",
-     "earnings_acceleration",
-     "growth",
-     "momentum_rank",
-     "quality",
-     "valuation"
-    ],
-    "validated_share": 0.24
-   },
-   "status": "WAIT",
-   "flags": [
-    "LOW_ENTRY_ZONE"
-   ],
-   "status_why": "價格跌深、排名中等（Tier B），但回撤分類為 UNKNOWN：基本面證據不足，只列觀察。",
-   "state": null,
-   "pullback_reason": null,
-   "new_money_action": {
-    "status": "WAIT",
-    "why": "價格跌深、排名中等（Tier B），但回撤分類為 UNKNOWN：基本面證據不足，只列觀察。",
-    "state": null
-   },
-   "entry_score": 82.7,
-   "entry_condition": {
-    "ok": true,
-    "reason": "現價 605.44 低於已驗證低檔線 793.38（52 週高點 -30%）",
-    "atr_above_buy1": 0.75,
-    "basis": "BELOW_LOW_ENTRY_LINE"
-   },
-   "overextension_tier": "Normal",
-   "drawdown": {
-    "type": "UNKNOWN",
-    "why": "基本面證據不足以判定為折價或受損"
-   },
-   "drawdown_type": "UNKNOWN",
-   "price_location": "DEEPLY_DISCOUNTED",
-   "quality_tier": "B",
-   "confirmations": [
-    "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY"
-   ],
-   "universe_rank": [
-    48,
-    104
-   ],
-   "low_price": {
-    "state": "LOW_PRICE",
-    "recommendation": "WATCH",
-    "label": "低檔觀察（不直接買）",
-    "why": "價格跌深、排名中等（Tier B），但回撤分類為 UNKNOWN：基本面證據不足，只列觀察。",
-    "tier": "B",
-    "drawdown_type": "UNKNOWN",
-    "confirmations": [
-     "EARNINGS_ACCELERATION",
-     "FUNDAMENTAL_RECOVERY"
-    ]
-   },
-   "risk_detail": {
-    "price_risk": 97.43647502647603,
-    "fundamental_uncertainty": {
-     "score": 0,
-     "evidence": [],
-     "speculative": false
-    }
-   },
-   "theme_exposure": {
-    "AI Networking / Optical": 1.0
-   },
-   "scores": {
-    "momentum_rank": 64.91228070175438,
-    "relative_strength": 53.95576707726763,
-    "technical": 32.45614035087719,
-    "industry_momentum": 8.51063829787234,
-    "risk": 58.5,
-    "overextension": 0.0,
-    "ai_exposure": 75.0,
-    "quality": 46.6,
-    "growth": 100.0,
-    "earnings_acceleration": 72.6,
-    "valuation": 70.3,
-    "positioning": 83.8,
-    "catalyst": 57.0,
-    "low_entry": 96.6,
-    "price_risk": 97.43647502647603,
-    "fundamental_uncertainty": 0,
-    "earnings": 72.6,
-    "ai": 75.0,
-    "industry": 8.51063829787234
-   },
-   "ai": {
-    "exposure": 75,
-    "demand_sensitivity": 90,
-    "cycle_position": "Mature"
-   },
-   "returns": {
-    "5d": -0.0598611599210398,
-    "20d": 0.030851997022442124,
-    "60d": -0.4658196670196805,
-    "120d": -0.2118206298265367,
-    "252d": 0.6311224052699596,
-    "756d": 10.314521050877484
-   },
-   "low_entry": {
-    "in_zone": true,
-    "dd_52w": -0.4658196670196805,
-    "ret_3y": 10.314521050877484,
-    "score": 96.6,
-    "long_term_broken": false
-   },
-   "relative": {
-    "vs_SPY_20d": 0.048570500772977865,
-    "vs_SPY_60d": -0.39737888240143004,
-    "vs_SPY_120d": -0.18298967250427545,
-    "vs_SPY_252d": 0.5664549226098208,
-    "vs_QQQ_20d": 0.03473004147638159,
-    "vs_QQQ_60d": -0.3394687366949195,
-    "vs_QQQ_120d": -0.14526229268940138,
-    "vs_QQQ_252d": 0.5560427230815792,
-    "vs_ind_20d": 0.03592095387413563,
-    "vs_ind_60d": -0.27393029868836105,
-    "vs_ind_120d": -0.11334778967382497,
-    "vs_ind_252d": 0.5044656785941841,
-    "vs_theme_20d": 0.17831156836934067,
-    "vs_theme_60d": -0.011077684214152783,
-    "vs_theme_120d": 0.21135937394555604,
-    "vs_theme_252d": 0.6626723182033285
-   },
-   "technical_detail": {
-    "dist_ma20": -0.013595153785629588,
-    "dist_ma50": -0.03831460525618835,
-    "dist_52w_high": -0.4658196670196805,
-    "rsi14": 47.215642689300005,
-    "volume_spike": 0.7665191998346599,
-    "up_volume_ratio": 0.5268928095684734,
-    "breakout": false
-   },
-   "vol_63": 1.098086785444473,
-   "beta": 3.010907322170411,
-   "downside_risk": 0.4658196670196805,
-   "coverage": 1.0,
-   "entry": {
-    "zone_1": {
-     "low": 561.2,
-     "high": 578.9,
-     "basis": "1 ATR",
-     "pct_from_price": -5.8
-    },
-    "zone_2": {
-     "low": 525.82,
-     "high": 543.51,
-     "basis": "2 ATR",
-     "pct_from_price": -11.7
-    },
-    "zone_3": {
-     "low": 490.43,
-     "high": 508.12,
-     "basis": "3 ATR",
-     "pct_from_price": -17.5
-    },
-    "avoid_above": 702.26,
-    "atr": 35.39,
-    "price": 605.44,
-    "range_52w": [
-     317.44,
-     1143.0
-    ],
-    "notes": [],
-    "low_entry_line": 793.38,
-    "condition": {
-     "ok": true,
-     "reason": "現價 605.44 低於已驗證低檔線 793.38（52 週高點 -30%）",
-     "atr_above_buy1": 0.75,
-     "basis": "BELOW_LOW_ENTRY_LINE"
-    }
-   },
-   "catalyst": {
-    "score": 57.0,
-    "events": [
-     {
-      "categories": [
-       "earnings"
-      ],
-      "category": "earnings",
-      "direction": 1,
-      "magnitude": 70,
-      "duration": "medium",
-      "title": "Marvell 's 22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal - 24/7 Wall St.",
-      "published": "2026-12-03",
-      "age_days": 29,
-      "priced_in": 19,
-      "effective": 14.8
-     },
-     {
-      "categories": [
-       "analyst_revision"
-      ],
-      "category": "analyst_revision",
-      "direction": 1,
-      "magnitude": 35,
-      "duration": "short",
-      "title": "Lumentum: Serious Mispricing And Optical Tailwinds Trigger Deep-Value, Buy Opportunity (Upgrade) - Seeking Alpha",
-      "published": "2026-12-12",
-      "age_days": 20,
-      "priced_in": 10,
-      "effective": 2.0
-     },
-     {
-      "categories": [
-       "m_and_a"
-      ],
-      "category": "m_and_a",
-      "direction": 0,
-      "magnitude": 42,
-      "duration": "long",
-      "title": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700? - 24/7 Wall St.",
-      "published": "2026-12-23",
-      "age_days": 9,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
-       "m_and_a"
-      ],
-      "category": "m_and_a",
-      "direction": 0,
-      "magnitude": 42,
-      "duration": "long",
-      "title": "Your Guide To Navigating The Lumentum - Marvell Merger Arbitrage (NASDAQ:LITE) - Seeking Alpha",
-      "published": "2026-12-09",
-      "age_days": 23,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
-       "m_and_a"
-      ],
-      "category": "m_and_a",
-      "direction": 0,
-      "magnitude": 42,
-      "duration": "long",
-      "title": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer - Yahoo Finance",
-      "published": "2026-12-30",
-      "age_days": 1,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
-       "earnings"
-      ],
-      "category": "earnings",
-      "direction": 0,
-      "magnitude": 42,
-      "duration": "medium",
-      "title": "Lumentum: The Market Is Mispricing 2027 Earnings (NASDAQ:LITE) - Seeking Alpha",
-      "published": "2026-12-26",
-      "age_days": 6,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
-       "regulatory"
-      ],
-      "category": "regulatory",
-      "direction": 0,
-      "magnitude": 39,
-      "duration": "long",
-      "title": "Marvell, Lumentum expect to get FTC second request soon (LITE) - Seeking Alpha",
-      "published": "2026-12-18",
-      "age_days": 14,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
-       "m_and_a"
-      ],
-      "category": "m_and_a",
-      "direction": 0,
-      "magnitude": 42,
-      "duration": "long",
-      "title": "Lumentum Is Gaining Share in New Optical Applications, Helping Justify Marvell Acquisition - Morningstar",
-      "published": "2026-12-03",
-      "age_days": 29,
-      "priced_in": null,
-      "effective": 0.0
-     }
-    ],
-    "news_count": 38,
-    "key_catalyst": "earnings（+，已反映 19%）：Marvell 's 22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal - 24/7 Wall St.",
-    "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
-   },
-   "positioning": {
-    "score": 83.8,
-    "metrics": {
-     "short_pct_float": 0.0787,
-     "institutional_pct": 0.9521,
-     "recommendation_mean": 1.52
-    },
-    "note": "以放空比例與分析師共識為代理；內部人交易需 financialdatasets API（LLM 流程中提供）"
-   },
-   "sec_valuation": null,
-   "shock": null,
-   "holding": null,
-   "expected_excess_60d": 0.028800000000000006,
-   "narrative": {
-    "why_now": "長線贏家（3 年 +1031%）已自 52 週高點回落 47%，落入低檔布局區。成長 100、低檔分數 97、AI 曝險 75。",
-    "why_not_chase": "未過熱、可在進場區分批。",
-    "key_risk": "產業動能 9、技術 32",
-    "attractive_price": "561.2–578.9（1 ATR）起開始有吸引力",
-    "thesis_invalidation": "收盤跌破 Zone 3 下緣 490.43；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
-    "bull_thesis": "成長 100、低檔分數 97、AI 曝險 75",
-    "bear_thesis": "產業動能 9、技術 32",
-    "key_catalyst": "earnings（+，已反映 19%）：Marvell 's 22% Month Long Down Turn: This Wall Street Investment Bank Remains Resolute That 125% Gains Will Come Even After Earnings and All-Stock Lumentum Deal - 24/7 Wall St."
    },
    "batch_rank": 6,
    "rotation_view": {
@@ -1790,10 +1792,10 @@
     "vs_SPY_252d": -0.4596440116899011,
     "vs_QQQ_20d": -0.2203300345634226,
     "vs_QQQ_60d": -0.4766015689816734,
-    "vs_QQQ_120d": -0.5632964479953111,
-    "vs_QQQ_252d": -0.47005621121814267,
-    "vs_ind_20d": -0.1735366915347608,
-    "vs_ind_60d": -0.28649910462371064,
+    "vs_QQQ_120d": -0.5632965282657161,
+    "vs_QQQ_252d": -0.4700561047395456,
+    "vs_ind_20d": -0.17353662772816214,
+    "vs_ind_60d": -0.28649917078421105,
     "vs_ind_120d": -0.36812062717346805,
     "vs_ind_252d": -0.584988523243961,
     "vs_theme_20d": -0.3577708496097357,
@@ -1811,7 +1813,7 @@
     "breakout": false
    },
    "vol_63": 1.1557628105730449,
-   "beta": 3.5274897861209644,
+   "beta": 3.5274820499244983,
    "downside_risk": 0.7101679112476325,
    "coverage": 1.0,
    "entry": {
@@ -1882,20 +1884,6 @@
      },
      {
       "categories": [
-       "analyst_revision"
-      ],
-      "category": "analyst_revision",
-      "direction": 0,
-      "magnitude": 21,
-      "duration": "short",
-      "title": "Credo Technology’s AI Boom Is Increasingly Profitable, Buy The Drop (Rating Upgrade) - Seeking Alpha",
-      "published": "2026-12-03",
-      "age_days": 29,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
        "earnings"
       ],
       "category": "earnings",
@@ -1903,6 +1891,20 @@
       "magnitude": 42,
       "duration": "medium",
       "title": "Credo Looks Cheap At 13.6x Earnings, But I'm Still Not Buying - Seeking Alpha",
+      "published": "2026-12-03",
+      "age_days": 29,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": 0,
+      "magnitude": 21,
+      "duration": "short",
+      "title": "Credo Technology’s AI Boom Is Increasingly Profitable, Buy The Drop (Rating Upgrade) - Seeking Alpha",
       "published": "2026-12-03",
       "age_days": 29,
       "priced_in": null,
@@ -1973,10 +1975,10 @@
    "theme": "Power",
    "sub_theme": "fuel cells / onsite power",
    "valuation_class": "A",
-   "opportunity": 66.6,
+   "opportunity": 67.7,
    "opportunity_detail": {
-    "score": 66.6,
-    "raw": 66.6,
+    "score": 67.7,
+    "raw": 67.7,
     "penalty": 0.0,
     "coverage": 1.0,
     "components_used": [
@@ -2020,7 +2022,8 @@
    "quality_tier": "B",
    "confirmations": [
     "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY"
+    "FUNDAMENTAL_RECOVERY",
+    "CATALYST"
    ],
    "universe_rank": [
     53,
@@ -2035,7 +2038,8 @@
     "drawdown_type": "FUNDAMENTAL_DISCOUNT",
     "confirmations": [
      "EARNINGS_ACCELERATION",
-     "FUNDAMENTAL_RECOVERY"
+     "FUNDAMENTAL_RECOVERY",
+     "CATALYST"
     ]
    },
    "risk_detail": {
@@ -2062,7 +2066,7 @@
     "earnings_acceleration": 85.2,
     "valuation": 54.1,
     "positioning": 65.4,
-    "catalyst": 57.2,
+    "catalyst": 74.8,
     "low_entry": 90.6,
     "price_risk": 92.92721056987352,
     "fundamental_uncertainty": 0,
@@ -2097,16 +2101,16 @@
     "vs_SPY_252d": 1.290821724929421,
     "vs_QQQ_20d": -0.08580706384197223,
     "vs_QQQ_60d": -0.17874071165776118,
-    "vs_QQQ_120d": -0.0531470530271968,
-    "vs_QQQ_252d": 1.2804095254011794,
+    "vs_QQQ_120d": -0.05314713329760179,
+    "vs_QQQ_252d": 1.2804096318797764,
     "vs_ind_20d": -0.0607457253651682,
     "vs_ind_60d": -0.27219064361041423,
-    "vs_ind_120d": -0.042147169266100626,
-    "vs_ind_252d": 1.2861961712538168,
+    "vs_ind_120d": -0.04214709076265555,
+    "vs_ind_252d": 1.2861960657655047,
     "vs_theme_20d": -0.08006171026737802,
     "vs_theme_60d": -0.16190621588375403,
     "vs_theme_120d": 0.03220436630603718,
-    "vs_theme_252d": 1.4233943018082562
+    "vs_theme_252d": 1.423394306234218
    },
    "technical_detail": {
     "dist_ma20": 0.018871452138451872,
@@ -2118,7 +2122,7 @@
     "breakout": false
    },
    "vol_63": 1.1498272712996545,
-   "beta": 3.919179469147179,
+   "beta": 3.9191747031064272,
    "downside_risk": 0.40569614093164685,
    "coverage": 1.0,
    "entry": {
@@ -2157,7 +2161,7 @@
     }
    },
    "catalyst": {
-    "score": 57.2,
+    "score": 74.8,
     "events": [
      {
       "categories": [
@@ -2175,17 +2179,32 @@
      },
      {
       "categories": [
+       "m_and_a",
+       "analyst_revision"
+      ],
+      "category": "m_and_a",
+      "direction": 1,
+      "magnitude": 70,
+      "duration": "long",
+      "title": "All You Need to Know About Bloom Energy (BE) Rating Upgrade to Buy - Nasdaq",
+      "published": "2026-12-16",
+      "age_days": 16,
+      "priced_in": 40,
+      "effective": 32.9
+     },
+     {
+      "categories": [
        "analyst_revision"
       ],
       "category": "analyst_revision",
       "direction": -1,
       "magnitude": 35,
       "duration": "short",
-      "title": "Bloom Energy: The Demand Is Real, The Timing Isn't Clear (Rating Downgrade) - Seeking Alpha",
-      "published": "2026-12-28",
-      "age_days": 4,
-      "priced_in": 4,
-      "effective": -19.3
+      "title": "Bloom Energy Corporation Stock 12‑Month Price Target Cut to $288.12, Implies 36% Upside - TradingView",
+      "published": "2026-12-18",
+      "age_days": 14,
+      "priced_in": 16,
+      "effective": -4.2
      },
      {
       "categories": [
@@ -2200,20 +2219,6 @@
       "age_days": 18,
       "priced_in": 0,
       "effective": -2.9
-     },
-     {
-      "categories": [
-       "analyst_revision"
-      ],
-      "category": "analyst_revision",
-      "direction": 1,
-      "magnitude": 35,
-      "duration": "short",
-      "title": "Bloom Energy: One Of My Top Picks For 2027 (Rating Upgrade) (NYSE:BE) - Seeking Alpha",
-      "published": "2026-12-16",
-      "age_days": 16,
-      "priced_in": 40,
-      "effective": 2.3
      },
      {
       "categories": [
@@ -2259,15 +2264,15 @@
      },
      {
       "categories": [
-       "earnings"
+       "guidance"
       ],
-      "category": "earnings",
+      "category": "guidance",
       "direction": 0,
-      "magnitude": 42,
-      "duration": "medium",
-      "title": "Bloom Energy: Earnings Are Taking Off, But Cash Must Catch Up (NYSE:BE) - Seeking Alpha",
-      "published": "2026-12-03",
-      "age_days": 29,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Bloom Energy Stock Price Forecast. Should You Buy BE? - StockInvest.us",
+      "published": "2026-12-30",
+      "age_days": 2,
       "priced_in": null,
       "effective": 0.0
      }
@@ -2288,7 +2293,7 @@
    "sec_valuation": null,
    "shock": null,
    "holding": null,
-   "expected_excess_60d": 0.02489999999999999,
+   "expected_excess_60d": 0.026550000000000004,
    "narrative": {
     "why_now": "長線贏家（3 年 +1262%）已自 52 週高點回落 41%，落入低檔布局區。成長 100、低檔分數 91、財報加速 85。",
     "why_not_chase": "未過熱、可在進場區分批。",
@@ -2302,6 +2307,344 @@
    "batch_rank": 8,
    "rotation_view": {
     "better_than": [
+     "3324.TWO",
+     "MRVL",
+     "2379.TW"
+    ],
+    "worse_than": [
+     "2059.TW",
+     "3443.TW",
+     "AVGO"
+    ]
+   },
+   "target_weight": 0.0416
+  },
+  {
+   "ticker": "VRT",
+   "company": "Vertiv Holdings, LLC",
+   "price": 176.13,
+   "held": false,
+   "theme": "Cooling",
+   "sub_theme": "liquid cooling / thermal / power",
+   "valuation_class": "A",
+   "opportunity": 66.4,
+   "opportunity_detail": {
+    "score": 66.4,
+    "raw": 66.4,
+    "penalty": 0.0,
+    "coverage": 1.0,
+    "components_used": [
+     "ai_exposure",
+     "catalyst",
+     "earnings_acceleration",
+     "growth",
+     "momentum_rank",
+     "quality",
+     "valuation"
+    ],
+    "validated_share": 0.24
+   },
+   "status": "BUY_ON_PULLBACK",
+   "flags": [
+    "LOW_ENTRY_ZONE",
+    "REVERSAL_CANDIDATE"
+   ],
+   "status_why": "排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。（Buy2 158.0–162.06）",
+   "state": null,
+   "pullback_reason": "CONFIRMATION_REQUIRED",
+   "new_money_action": {
+    "status": "BUY_ON_PULLBACK",
+    "why": "排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。（Buy2 158.0–162.06）",
+    "state": null
+   },
+   "entry_score": 98.9,
+   "entry_condition": {
+    "ok": true,
+    "reason": "現價 176.13 在 Buy1（≤ 180.2）內",
+    "atr_above_buy1": 0.0,
+    "basis": "IN_BUY1"
+   },
+   "overextension_tier": "Normal",
+   "drawdown": {
+    "type": "FUNDAMENTAL_DISCOUNT",
+    "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價"
+   },
+   "drawdown_type": "FUNDAMENTAL_DISCOUNT",
+   "price_location": "DEEPLY_DISCOUNTED",
+   "quality_tier": "D",
+   "confirmations": [
+    "EARNINGS_ACCELERATION",
+    "FUNDAMENTAL_RECOVERY",
+    "CATALYST"
+   ],
+   "universe_rank": [
+    89,
+    104
+   ],
+   "low_price": {
+    "state": "LOW_PRICE_SPECULATIVE",
+    "recommendation": "BUY_ON_CONFIRMATION",
+    "label": "反轉候選：等確認後小量",
+    "why": "排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。",
+    "tier": "D",
+    "drawdown_type": "FUNDAMENTAL_DISCOUNT",
+    "confirmations": [
+     "EARNINGS_ACCELERATION",
+     "FUNDAMENTAL_RECOVERY",
+     "CATALYST"
+    ]
+   },
+   "risk_detail": {
+    "price_risk": 98.4746929374028,
+    "fundamental_uncertainty": {
+     "score": 0,
+     "evidence": [],
+     "speculative": false
+    }
+   },
+   "theme_exposure": {
+    "Cooling / Power Infrastructure": 1.0,
+    "AI Data Center Power": 0.5
+   },
+   "scores": {
+    "momentum_rank": 19.298245614035086,
+    "relative_strength": 32.719298245614034,
+    "technical": 9.649122807017543,
+    "industry_momentum": null,
+    "risk": 59.1,
+    "overextension": 0.0,
+    "ai_exposure": 80.0,
+    "quality": 72.4,
+    "growth": 82.6,
+    "earnings_acceleration": 74.9,
+    "valuation": 92.7,
+    "positioning": 91.8,
+    "catalyst": 77.9,
+    "low_entry": 100.0,
+    "price_risk": 98.4746929374028,
+    "fundamental_uncertainty": 0,
+    "earnings": 74.9,
+    "ai": 80.0,
+    "industry": null
+   },
+   "ai": {
+    "exposure": 80,
+    "demand_sensitivity": 80,
+    "cycle_position": null
+   },
+   "returns": {
+    "5d": -0.05797719563094439,
+    "20d": -0.13223627223958911,
+    "60d": -0.30384543499226613,
+    "120d": -0.4237166689599132,
+    "252d": 0.07305840520689433,
+    "756d": 2.6090883061250443
+   },
+   "low_entry": {
+    "in_zone": true,
+    "dd_52w": -0.5313918214084874,
+    "ret_3y": 2.6090883061250443,
+    "score": 100.0,
+    "long_term_broken": false
+   },
+   "relative": {
+    "vs_SPY_20d": -0.11451776848905337,
+    "vs_SPY_60d": -0.2354046503740157,
+    "vs_SPY_120d": -0.39488571163765196,
+    "vs_SPY_252d": 0.008390922546755553,
+    "vs_QQQ_20d": -0.12835822778564965,
+    "vs_QQQ_60d": -0.17749450466750516,
+    "vs_QQQ_120d": -0.3571584120931829,
+    "vs_QQQ_252d": -0.0020211705028889693,
+    "vs_ind_20d": -0.10329688930884562,
+    "vs_ind_60d": -0.2709444366201582,
+    "vs_ind_120d": -0.34615836955823664,
+    "vs_ind_252d": 0.0037652633828393345,
+    "vs_theme_20d": null,
+    "vs_theme_60d": null,
+    "vs_theme_120d": null,
+    "vs_theme_252d": null
+   },
+   "technical_detail": {
+    "dist_ma20": -0.03690942774430894,
+    "dist_ma50": -0.08791597441156673,
+    "dist_52w_high": -0.5313918214084874,
+    "rsi14": 43.82049890143845,
+    "volume_spike": 0.6896315153203516,
+    "up_volume_ratio": 0.5212276644062285,
+    "breakout": false
+   },
+   "vol_63": 0.8762730012484878,
+   "beta": 2.7015762905446827,
+   "downside_risk": 0.5313918214084874,
+   "coverage": 1.0,
+   "entry": {
+    "zone_1": {
+     "low": 165.96,
+     "high": 180.2,
+     "basis": "已驗證低檔區（52 週高點 −30% 線 263.1 以下）",
+     "pct_from_price": 2.3
+    },
+    "zone_2": {
+     "low": 158.0,
+     "high": 162.06,
+     "basis": "60 日低點",
+     "pct_from_price": -9.1
+    },
+    "zone_3": {
+     "low": 145.79,
+     "high": 149.86,
+     "basis": "60 日低點−1.5 ATR",
+     "pct_from_price": -16.1
+    },
+    "avoid_above": 203.22,
+    "atr": 8.14,
+    "price": 176.13,
+    "range_52w": [
+     158.58,
+     379.56
+    ],
+    "notes": [],
+    "low_entry_line": 263.1,
+    "condition": {
+     "ok": true,
+     "reason": "現價 176.13 在 Buy1（≤ 180.2）內",
+     "atr_above_buy1": 0.0,
+     "basis": "IN_BUY1"
+    }
+   },
+   "catalyst": {
+    "score": 77.9,
+    "events": [
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 1,
+      "magnitude": 70,
+      "duration": "medium",
+      "title": "VRT Gains From Strong Operating Margin Growth: Can It Beat APH & TER? - Yahoo Finance",
+      "published": "2026-12-31",
+      "age_days": 1,
+      "priced_in": 0,
+      "effective": 66.8
+     },
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 1,
+      "magnitude": 70,
+      "duration": "medium",
+      "title": "VRT Rides on Strong AI Infrastructure Demand: Can It Beat APH & SMCI? - Yahoo Finance",
+      "published": "2026-12-28",
+      "age_days": 4,
+      "priced_in": 0,
+      "effective": 58.2
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": 1,
+      "magnitude": 35,
+      "duration": "short",
+      "title": "Vertiv: AI Infrastructure Hasn't Collapsed (Rating Upgrade) (VRT) - Seeking Alpha",
+      "published": "2026-12-22",
+      "age_days": 10,
+      "priced_in": 0,
+      "effective": 8.8
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": -1,
+      "magnitude": 35,
+      "duration": "short",
+      "title": "Vertiv Holdings, LLC Stock 12‑Month Price Target Cut to $300.69, Implies 66% Upside - TradingView",
+      "published": "2026-12-17",
+      "age_days": 15,
+      "priced_in": 28,
+      "effective": -3.1
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": 0,
+      "magnitude": 21,
+      "duration": "short",
+      "title": "Vertiv Has What It Takes To Reach $296 Price Target (NYSE:VRT) - Seeking Alpha",
+      "published": "2026-12-07",
+      "age_days": 25,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": 0,
+      "magnitude": 21,
+      "duration": "short",
+      "title": "BMO Capital Reaffirms Their Buy Rating on Vertiv Holdings (VRT) - The Globe and Mail",
+      "published": "2026-12-05",
+      "age_days": 27,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Vertiv Holdings Co (NYSE:VRT) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "published": "2026-12-23",
+      "age_days": 9,
+      "priced_in": null,
+      "effective": 0.0
+     }
+    ],
+    "news_count": 40,
+    "key_catalyst": "earnings（+，已反映 0%）：VRT Gains From Strong Operating Margin Growth: Can It Beat APH & TER? - Yahoo Finance",
+    "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
+   },
+   "positioning": {
+    "score": 91.8,
+    "metrics": {
+     "short_pct_float": 0.040900003,
+     "institutional_pct": 0.83818,
+     "recommendation_mean": 1.4375
+    },
+    "note": "以放空比例與分析師共識為代理；內部人交易需 financialdatasets API（LLM 流程中提供）"
+   },
+   "sec_valuation": null,
+   "shock": null,
+   "holding": null,
+   "expected_excess_60d": 0.02460000000000001,
+   "narrative": {
+    "why_now": "長線贏家（3 年 +261%）已自 52 週高點回落 53%，落入低檔布局區。低檔分數 100、估值 93、成長 83。",
+    "why_not_chase": "未過熱、可在進場區分批。",
+    "key_risk": "技術 10、動能排名 19、相對強度 33",
+    "attractive_price": "165.96–180.2（已驗證低檔區（52 週高點 −30% 線 263.1 以下））起開始有吸引力",
+    "thesis_invalidation": "收盤跌破 Zone 3 下緣 145.79；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
+    "bull_thesis": "低檔分數 100、估值 93、成長 83",
+    "bear_thesis": "技術 10、動能排名 19、相對強度 33",
+    "key_catalyst": "earnings（+，已反映 0%）：VRT Gains From Strong Operating Margin Growth: Can It Beat APH & TER? - Yahoo Finance"
+   },
+   "batch_rank": 9,
+   "rotation_view": {
+    "better_than": [
      "3529.TWO",
      "2368.TW",
      "ACN"
@@ -2312,7 +2655,7 @@
      "AVGO"
     ]
    },
-   "target_weight": 0.039
+   "target_weight": 0.0426
   },
   {
    "ticker": "CTSH",
@@ -2370,7 +2713,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 25.695296982415407,
+    "price_risk": 25.695296982415382,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -2396,7 +2739,7 @@
     "positioning": 67.5,
     "catalyst": 50.7,
     "low_entry": 21.9,
-    "price_risk": 25.695296982415407,
+    "price_risk": 25.695296982415382,
     "fundamental_uncertainty": 0,
     "earnings": 44.5,
     "ai": null,
@@ -2412,7 +2755,7 @@
     "20d": -0.03631809104621653,
     "60d": 0.08144571928343436,
     "120d": 0.40949184145438,
-    "252d": -0.2512357155550524,
+    "252d": -0.25123578503854715,
     "756d": -0.13804308207570626
    },
    "low_entry": {
@@ -2426,15 +2769,15 @@
     "vs_SPY_20d": -0.018599587295680786,
     "vs_SPY_60d": 0.1498865039016848,
     "vs_SPY_120d": 0.43832279877664126,
-    "vs_SPY_252d": -0.3159031982151912,
+    "vs_SPY_252d": -0.31590326769868593,
     "vs_QQQ_20d": -0.03244004659227706,
     "vs_QQQ_60d": 0.20779664960819533,
-    "vs_QQQ_120d": 0.4760501785915153,
-    "vs_QQQ_252d": -0.32631539774343277,
+    "vs_QQQ_120d": 0.47605009832111034,
+    "vs_QQQ_252d": -0.32631536074833045,
     "vs_ind_20d": -0.018599587295680786,
     "vs_ind_60d": 0.1498865039016848,
     "vs_ind_120d": 0.43832279877664126,
-    "vs_ind_252d": -0.3159031982151912,
+    "vs_ind_252d": -0.31590326769868593,
     "vs_theme_20d": null,
     "vs_theme_60d": null,
     "vs_theme_120d": null,
@@ -2444,13 +2787,13 @@
     "dist_ma20": 0.002899898914748178,
     "dist_ma50": -0.020303926171604925,
     "dist_52w_high": -0.2733445965265717,
-    "rsi14": 51.16765005026644,
+    "rsi14": 51.1676500502668,
     "volume_spike": 0.47424482805292184,
     "up_volume_ratio": 0.512719495030823,
     "breakout": false
    },
-   "vol_63": 0.3974692571121282,
-   "beta": -0.01182669249886278,
+   "vol_63": 0.3974692571121278,
+   "beta": -0.011825138087759712,
    "downside_risk": 0.2733445965265717,
    "coverage": 0.92,
    "entry": {
@@ -2521,20 +2864,6 @@
      },
      {
       "categories": [
-       "analyst_revision"
-      ],
-      "category": "analyst_revision",
-      "direction": 0,
-      "magnitude": 21,
-      "duration": "short",
-      "title": "TD Cowen Adjusts Price Target on Cognizant Technology Solutions to $62 From $60 - marketscreener.com",
-      "published": "2026-12-10",
-      "age_days": 22,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
        "earnings"
       ],
       "category": "earnings",
@@ -2543,12 +2872,12 @@
       "duration": "medium",
       "title": "Cognizant (CTSH) Earnings Dates, Call Summary & Reports - TipRanks",
       "published": "2026-12-24",
-      "age_days": 7,
+      "age_days": 8,
       "priced_in": null,
       "effective": 0.0
      }
     ],
-    "news_count": 35,
+    "news_count": 32,
     "key_catalyst": "analyst_revision（+，已反映 0%）：CTSH Maintained by TD Cowen -- Price Target Raised to $62 - GuruFocus",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
@@ -2575,7 +2904,7 @@
     "bear_thesis": "低檔分數 22、成長 30、財報加速 44",
     "key_catalyst": "analyst_revision（+，已反映 0%）：CTSH Maintained by TD Cowen -- Price Target Raised to $62 - GuruFocus"
    },
-   "batch_rank": 9,
+   "batch_rank": 10,
    "rotation_view": {
     "better_than": [
      "3529.TWO",
@@ -2588,345 +2917,7 @@
      "AVGO"
     ]
    },
-   "target_weight": 0.0818
-  },
-  {
-   "ticker": "VRT",
-   "company": "Vertiv Holdings, LLC",
-   "price": 176.13,
-   "held": false,
-   "theme": "Cooling",
-   "sub_theme": "liquid cooling / thermal / power",
-   "valuation_class": "A",
-   "opportunity": 66.2,
-   "opportunity_detail": {
-    "score": 66.2,
-    "raw": 66.2,
-    "penalty": 0.0,
-    "coverage": 1.0,
-    "components_used": [
-     "ai_exposure",
-     "catalyst",
-     "earnings_acceleration",
-     "growth",
-     "momentum_rank",
-     "quality",
-     "valuation"
-    ],
-    "validated_share": 0.24
-   },
-   "status": "BUY_ON_PULLBACK",
-   "flags": [
-    "LOW_ENTRY_ZONE",
-    "REVERSAL_CANDIDATE"
-   ],
-   "status_why": "排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。（Buy2 158.0–162.06）",
-   "state": null,
-   "pullback_reason": "CONFIRMATION_REQUIRED",
-   "new_money_action": {
-    "status": "BUY_ON_PULLBACK",
-    "why": "排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。（Buy2 158.0–162.06）",
-    "state": null
-   },
-   "entry_score": 98.9,
-   "entry_condition": {
-    "ok": true,
-    "reason": "現價 176.13 在 Buy1（≤ 180.2）內",
-    "atr_above_buy1": 0.0,
-    "basis": "IN_BUY1"
-   },
-   "overextension_tier": "Normal",
-   "drawdown": {
-    "type": "FUNDAMENTAL_DISCOUNT",
-    "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價"
-   },
-   "drawdown_type": "FUNDAMENTAL_DISCOUNT",
-   "price_location": "DEEPLY_DISCOUNTED",
-   "quality_tier": "D",
-   "confirmations": [
-    "EARNINGS_ACCELERATION",
-    "FUNDAMENTAL_RECOVERY",
-    "CATALYST"
-   ],
-   "universe_rank": [
-    89,
-    104
-   ],
-   "low_price": {
-    "state": "LOW_PRICE_SPECULATIVE",
-    "recommendation": "BUY_ON_CONFIRMATION",
-    "label": "反轉候選：等確認後小量",
-    "why": "排名偏低（Tier D），但有獨立證據（EARNINGS_ACCELERATION、FUNDAMENTAL_RECOVERY、CATALYST）：屬反轉候選，確認後小量分批，不是因為跌深而買。",
-    "tier": "D",
-    "drawdown_type": "FUNDAMENTAL_DISCOUNT",
-    "confirmations": [
-     "EARNINGS_ACCELERATION",
-     "FUNDAMENTAL_RECOVERY",
-     "CATALYST"
-    ]
-   },
-   "risk_detail": {
-    "price_risk": 98.4746929374027,
-    "fundamental_uncertainty": {
-     "score": 0,
-     "evidence": [],
-     "speculative": false
-    }
-   },
-   "theme_exposure": {
-    "Cooling / Power Infrastructure": 1.0,
-    "AI Data Center Power": 0.5
-   },
-   "scores": {
-    "momentum_rank": 19.298245614035086,
-    "relative_strength": 32.719298245614034,
-    "technical": 9.649122807017543,
-    "industry_momentum": null,
-    "risk": 59.1,
-    "overextension": 0.0,
-    "ai_exposure": 80.0,
-    "quality": 72.4,
-    "growth": 82.6,
-    "earnings_acceleration": 74.9,
-    "valuation": 92.7,
-    "positioning": 91.8,
-    "catalyst": 75.3,
-    "low_entry": 100.0,
-    "price_risk": 98.4746929374027,
-    "fundamental_uncertainty": 0,
-    "earnings": 74.9,
-    "ai": 80.0,
-    "industry": null
-   },
-   "ai": {
-    "exposure": 80,
-    "demand_sensitivity": 80,
-    "cycle_position": null
-   },
-   "returns": {
-    "5d": -0.05797719563094439,
-    "20d": -0.13223627223958911,
-    "60d": -0.30384543499226613,
-    "120d": -0.4237166689599132,
-    "252d": 0.07305830545218583,
-    "756d": 2.609088870349377
-   },
-   "low_entry": {
-    "in_zone": true,
-    "dd_52w": -0.5313918214084874,
-    "ret_3y": 2.609088870349377,
-    "score": 100.0,
-    "long_term_broken": false
-   },
-   "relative": {
-    "vs_SPY_20d": -0.11451776848905337,
-    "vs_SPY_60d": -0.2354046503740157,
-    "vs_SPY_120d": -0.39488571163765196,
-    "vs_SPY_252d": 0.008390822792047059,
-    "vs_QQQ_20d": -0.12835822778564965,
-    "vs_QQQ_60d": -0.17749450466750516,
-    "vs_QQQ_120d": -0.3571583318227779,
-    "vs_QQQ_252d": -0.0020213767361945134,
-    "vs_ind_20d": -0.10329688930884562,
-    "vs_ind_60d": -0.2709444366201582,
-    "vs_ind_120d": -0.3461584480616817,
-    "vs_ind_252d": 0.0037652691164429264,
-    "vs_theme_20d": null,
-    "vs_theme_60d": null,
-    "vs_theme_120d": null,
-    "vs_theme_252d": null
-   },
-   "technical_detail": {
-    "dist_ma20": -0.03690942774430894,
-    "dist_ma50": -0.08791597441156673,
-    "dist_52w_high": -0.5313918214084874,
-    "rsi14": 43.82049890138196,
-    "volume_spike": 0.6896315153203516,
-    "up_volume_ratio": 0.5212276644062285,
-    "breakout": false
-   },
-   "vol_63": 0.8762730012484864,
-   "beta": 2.7015792615229937,
-   "downside_risk": 0.5313918214084874,
-   "coverage": 1.0,
-   "entry": {
-    "zone_1": {
-     "low": 165.96,
-     "high": 180.2,
-     "basis": "已驗證低檔區（52 週高點 −30% 線 263.1 以下）",
-     "pct_from_price": 2.3
-    },
-    "zone_2": {
-     "low": 158.0,
-     "high": 162.06,
-     "basis": "60 日低點",
-     "pct_from_price": -9.1
-    },
-    "zone_3": {
-     "low": 145.79,
-     "high": 149.86,
-     "basis": "60 日低點−1.5 ATR",
-     "pct_from_price": -16.1
-    },
-    "avoid_above": 203.22,
-    "atr": 8.14,
-    "price": 176.13,
-    "range_52w": [
-     158.58,
-     379.56
-    ],
-    "notes": [],
-    "low_entry_line": 263.1,
-    "condition": {
-     "ok": true,
-     "reason": "現價 176.13 在 Buy1（≤ 180.2）內",
-     "atr_above_buy1": 0.0,
-     "basis": "IN_BUY1"
-    }
-   },
-   "catalyst": {
-    "score": 75.3,
-    "events": [
-     {
-      "categories": [
-       "earnings"
-      ],
-      "category": "earnings",
-      "direction": 1,
-      "magnitude": 70,
-      "duration": "medium",
-      "title": "VRT Rides on Strong AI Infrastructure Demand: Can It Beat APH & SMCI? - Yahoo Finance",
-      "published": "2026-12-28",
-      "age_days": 4,
-      "priced_in": 0,
-      "effective": 58.2
-     },
-     {
-      "categories": [
-       "analyst_revision"
-      ],
-      "category": "analyst_revision",
-      "direction": 1,
-      "magnitude": 35,
-      "duration": "short",
-      "title": "Vertiv: AI Infrastructure Hasn't Collapsed (Rating Upgrade) (VRT) - Seeking Alpha",
-      "published": "2026-12-22",
-      "age_days": 10,
-      "priced_in": 0,
-      "effective": 8.8
-     },
-     {
-      "categories": [
-       "analyst_revision"
-      ],
-      "category": "analyst_revision",
-      "direction": -1,
-      "magnitude": 35,
-      "duration": "short",
-      "title": "Vertiv Holdings, LLC Stock 12‑Month Price Target Cut to $300.69, Implies 66% Upside - TradingView",
-      "published": "2026-12-17",
-      "age_days": 15,
-      "priced_in": 28,
-      "effective": -3.1
-     },
-     {
-      "categories": [
-       "guidance"
-      ],
-      "category": "guidance",
-      "direction": 0,
-      "magnitude": 48,
-      "duration": "long",
-      "title": "Vertiv Holdings Co (VRT) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
-      "published": "2026-12-30",
-      "age_days": 1,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
-       "analyst_revision"
-      ],
-      "category": "analyst_revision",
-      "direction": 0,
-      "magnitude": 21,
-      "duration": "short",
-      "title": "Vertiv Has What It Takes To Reach $296 Price Target (NYSE:VRT) - Seeking Alpha",
-      "published": "2026-12-07",
-      "age_days": 25,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
-       "analyst_revision"
-      ],
-      "category": "analyst_revision",
-      "direction": 0,
-      "magnitude": 21,
-      "duration": "short",
-      "title": "BMO Capital Reaffirms Their Buy Rating on Vertiv Holdings (VRT) - The Globe and Mail",
-      "published": "2026-12-05",
-      "age_days": 27,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
-       "guidance"
-      ],
-      "category": "guidance",
-      "direction": 0,
-      "magnitude": 48,
-      "duration": "long",
-      "title": "Vertiv Holdings Co (NYSE:VRT) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "published": "2026-12-23",
-      "age_days": 9,
-      "priced_in": null,
-      "effective": 0.0
-     }
-    ],
-    "news_count": 40,
-    "key_catalyst": "earnings（+，已反映 0%）：VRT Rides on Strong AI Infrastructure Demand: Can It Beat APH & SMCI? - Yahoo Finance",
-    "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
-   },
-   "positioning": {
-    "score": 91.8,
-    "metrics": {
-     "short_pct_float": 0.040900003,
-     "institutional_pct": 0.83818,
-     "recommendation_mean": 1.4375
-    },
-    "note": "以放空比例與分析師共識為代理；內部人交易需 financialdatasets API（LLM 流程中提供）"
-   },
-   "sec_valuation": null,
-   "shock": null,
-   "holding": null,
-   "expected_excess_60d": 0.024300000000000006,
-   "narrative": {
-    "why_now": "長線贏家（3 年 +261%）已自 52 週高點回落 53%，落入低檔布局區。低檔分數 100、估值 93、成長 83。",
-    "why_not_chase": "未過熱、可在進場區分批。",
-    "key_risk": "技術 10、動能排名 19、相對強度 33",
-    "attractive_price": "165.96–180.2（已驗證低檔區（52 週高點 −30% 線 263.1 以下））起開始有吸引力",
-    "thesis_invalidation": "收盤跌破 Zone 3 下緣 145.79；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
-    "bull_thesis": "低檔分數 100、估值 93、成長 83",
-    "bear_thesis": "技術 10、動能排名 19、相對強度 33",
-    "key_catalyst": "earnings（+，已反映 0%）：VRT Rides on Strong AI Infrastructure Demand: Can It Beat APH & SMCI? - Yahoo Finance"
-   },
-   "batch_rank": 10,
-   "rotation_view": {
-    "better_than": [
-     "2368.TW",
-     "ACN",
-     "2344.TW"
-    ],
-    "worse_than": [
-     "2059.TW",
-     "3443.TW",
-     "AVGO"
-    ]
-   },
-   "target_weight": 0.0421
+   "target_weight": 0.0817
   },
   {
    "ticker": "5274.TWO",
@@ -2996,7 +2987,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 84.89228675585522,
+    "price_risk": 84.89228675585525,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -3021,7 +3012,7 @@
     "positioning": 100.0,
     "catalyst": 50.0,
     "low_entry": 100.0,
-    "price_risk": 84.89228675585522,
+    "price_risk": 84.89228675585525,
     "fundamental_uncertainty": 0,
     "earnings": 48.0,
     "ai": 75.0,
@@ -3063,7 +3054,7 @@
     "vs_theme_20d": -0.08794409247753675,
     "vs_theme_60d": -0.2635334042251408,
     "vs_theme_120d": -0.21884416480109742,
-    "vs_theme_252d": 0.10899196163459934
+    "vs_theme_252d": 0.10899193986939626
    },
    "technical_detail": {
     "dist_ma20": -0.10534626663658919,
@@ -3074,8 +3065,8 @@
     "up_volume_ratio": 0.49410781359884165,
     "breakout": false
    },
-   "vol_63": 0.9034091648432272,
-   "beta": 1.3518137934449976,
+   "vol_63": 0.9034091648432268,
+   "beta": 1.3518137934449992,
    "downside_risk": 0.5257115522602248,
    "coverage": 1.0,
    "entry": {
@@ -3197,7 +3188,7 @@
     "better_than": [
      "2368.TW",
      "ACN",
-     "2344.TW"
+     "2337.TW"
     ],
     "worse_than": [
      "2059.TW",
@@ -3215,10 +3206,10 @@
    "theme": "Storage",
    "sub_theme": "HDD",
    "valuation_class": "D",
-   "opportunity": 65.3,
+   "opportunity": 65.2,
    "opportunity_detail": {
-    "score": 65.3,
-    "raw": 65.3,
+    "score": 65.2,
+    "raw": 65.2,
     "penalty": 0.0,
     "coverage": 1.0,
     "components_used": [
@@ -3303,7 +3294,7 @@
     "earnings_acceleration": 83.8,
     "valuation": 38.1,
     "positioning": 94.1,
-    "catalyst": 64.2,
+    "catalyst": 62.4,
     "low_entry": 95.0,
     "price_risk": 96.25731305614724,
     "fundamental_uncertainty": 0,
@@ -3320,46 +3311,46 @@
     "5d": -0.010196157174669596,
     "20d": 0.040398251955763964,
     "60d": -0.25436595086679525,
-    "120d": -0.30148177421763034,
-    "252d": 1.1517596185820205,
-    "756d": 6.363962277615131
+    "120d": -0.3014817245772613,
+    "252d": 1.1517598541070377,
+    "756d": 6.36396089836662
    },
    "low_entry": {
     "in_zone": true,
     "dd_52w": -0.4500975074152965,
-    "ret_3y": 6.363962277615131,
+    "ret_3y": 6.36396089836662,
     "score": 95.0,
     "long_term_broken": false
    },
    "relative": {
     "vs_SPY_20d": 0.058116755706299705,
     "vs_SPY_60d": -0.18592516624854483,
-    "vs_SPY_120d": -0.2726508168953691,
-    "vs_SPY_252d": 1.0870921359218817,
+    "vs_SPY_120d": -0.27265076725500004,
+    "vs_SPY_252d": 1.087092371446899,
     "vs_QQQ_20d": 0.04427629640970343,
     "vs_QQQ_60d": -0.12801502054203429,
-    "vs_QQQ_120d": -0.234923437080495,
-    "vs_QQQ_252d": 1.0766799363936401,
+    "vs_QQQ_120d": -0.23492346771053096,
+    "vs_QQQ_252d": 1.0766802783972544,
     "vs_ind_20d": 0.04546720880745747,
     "vs_ind_60d": -0.06247658253547583,
-    "vs_ind_120d": -0.2030089340649186,
-    "vs_ind_252d": 1.025102891906245,
+    "vs_ind_120d": -0.20300888442454956,
+    "vs_ind_252d": 1.0251031274312623,
     "vs_theme_20d": -0.099085180573241,
     "vs_theme_60d": -0.11940874204169755,
-    "vs_theme_120d": -0.23177167623567413,
-    "vs_theme_252d": 0.21990503180188226
+    "vs_theme_120d": -0.2317715923199119,
+    "vs_theme_252d": 0.21990513192296524
    },
    "technical_detail": {
     "dist_ma20": 0.05601767987445516,
     "dist_ma50": 0.06372510132432363,
     "dist_52w_high": -0.4500975074152965,
-    "rsi14": 54.46535904173769,
+    "rsi14": 54.465359028404215,
     "volume_spike": 0.6843300743499668,
     "up_volume_ratio": 0.4912893980348023,
     "breakout": false
    },
-   "vol_63": 0.9462857689362312,
-   "beta": 2.702760665307672,
+   "vol_63": 0.9462857689362308,
+   "beta": 2.702761913065331,
    "downside_risk": 0.4500975074152965,
    "coverage": 1.0,
    "entry": {
@@ -3398,7 +3389,7 @@
     }
    },
    "catalyst": {
-    "score": 64.2,
+    "score": 62.4,
     "events": [
      {
       "categories": [
@@ -3410,9 +3401,9 @@
       "duration": "short",
       "title": "Seagate: Now That The Mania Is Over, Dive In (Upgrade) (NASDAQ:STX) - Seeking Alpha",
       "published": "2026-12-31",
-      "age_days": 0,
+      "age_days": 1,
       "priced_in": 0,
-      "effective": 35.0
+      "effective": 30.5
      },
      {
       "categories": [
@@ -3445,7 +3436,7 @@
    "sec_valuation": null,
    "shock": null,
    "holding": null,
-   "expected_excess_60d": 0.022949999999999995,
+   "expected_excess_60d": 0.022800000000000004,
    "narrative": {
     "why_now": "長線贏家（3 年 +636%）已自 52 週高點回落 45%，落入低檔布局區。產業動能 98、低檔分數 95、成長 94。",
     "why_not_chase": "未過熱、可在進場區分批。",
@@ -3459,14 +3450,14 @@
    "batch_rank": 12,
    "rotation_view": {
     "better_than": [
-     "2344.TW",
      "2337.TW",
+     "2344.TW",
      "6274.TWO"
     ],
     "worse_than": [
-     "2059.TW",
      "3443.TW",
-     "AVGO"
+     "AVGO",
+     "LITE"
     ]
    },
    "target_weight": 0.0
@@ -3602,10 +3593,10 @@
     "vs_SPY_252d": -0.0826208519050986,
     "vs_QQQ_20d": 0.19133814869148313,
     "vs_QQQ_60d": -0.05859077492020215,
-    "vs_QQQ_120d": -0.031589298268523414,
-    "vs_QQQ_252d": -0.09303305143334017,
-    "vs_ind_20d": 0.23813149172014492,
-    "vs_ind_60d": 0.1315116894377606,
+    "vs_QQQ_120d": -0.0315893785389284,
+    "vs_QQQ_252d": -0.09303294495474312,
+    "vs_ind_20d": 0.2381315555267436,
+    "vs_ind_60d": 0.13151162327726018,
     "vs_ind_120d": 0.16358652255331962,
     "vs_ind_252d": -0.2079653634591585,
     "vs_theme_20d": 0.2497749832636511,
@@ -3623,7 +3614,7 @@
     "breakout": false
    },
    "vol_63": 0.843120477136047,
-   "beta": 3.219727250295799,
+   "beta": 3.2197244036778963,
    "downside_risk": 0.45511545840652323,
    "coverage": 1.0,
    "entry": {
@@ -3743,6 +3734,20 @@
       "direction": 0,
       "magnitude": 48,
       "duration": "long",
+      "title": "Rambus Stock Price Forecast. Should You Buy RMBS? - StockInvest.us",
+      "published": "2026-12-30",
+      "age_days": 2,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
       "title": "Rambus (NasdaqGS:RMBS) Stock Forecast & Analyst Predictions - Simply Wall St",
       "published": "2026-12-07",
       "age_days": 25,
@@ -3786,8 +3791,8 @@
     ],
     "worse_than": [
      "AVGO",
-     "2408.TW",
-     "LITE"
+     "LITE",
+     "2408.TW"
     ]
    },
    "target_weight": 0.038
@@ -3800,10 +3805,10 @@
    "theme": null,
    "sub_theme": null,
    "valuation_class": "D",
-   "opportunity": 63.5,
+   "opportunity": 62.9,
    "opportunity_detail": {
-    "score": 63.5,
-    "raw": 63.5,
+    "score": 62.9,
+    "raw": 62.9,
     "penalty": 0.0,
     "coverage": 0.92,
     "components_used": [
@@ -3879,7 +3884,7 @@
     "earnings_acceleration": 71.0,
     "valuation": 18.0,
     "positioning": 90.1,
-    "catalyst": 50.0,
+    "catalyst": 42.1,
     "low_entry": 35.6,
     "price_risk": 69.45239634552644,
     "fundamental_uncertainty": 0,
@@ -3914,8 +3919,8 @@
     "vs_SPY_252d": 0.9418231861031579,
     "vs_QQQ_20d": 0.22247687016151252,
     "vs_QQQ_60d": 0.050399891550539366,
-    "vs_QQQ_120d": 0.8714946849451929,
-    "vs_QQQ_252d": 0.9314109865749163,
+    "vs_QQQ_120d": 0.8714946046747879,
+    "vs_QQQ_252d": 0.9314110930535133,
     "vs_ind_20d": 0.2363173294581088,
     "vs_ind_60d": -0.007510254155971174,
     "vs_ind_120d": 0.8337673051303188,
@@ -3935,7 +3940,7 @@
     "breakout": false
    },
    "vol_63": 0.8524392526272879,
-   "beta": 2.575320684156901,
+   "beta": 2.575319676746719,
    "downside_risk": 0.13346497283124847,
    "coverage": 0.92,
    "entry": {
@@ -3976,8 +3981,22 @@
     }
    },
    "catalyst": {
-    "score": 50.0,
+    "score": 42.1,
     "events": [
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": -1,
+      "magnitude": 70,
+      "duration": "medium",
+      "title": "Micron Looks Cheap. Here's What the Low P/E Misses. - The Motley Fool",
+      "published": "2026-12-04",
+      "age_days": 28,
+      "priced_in": 0,
+      "effective": -19.2
+     },
      {
       "categories": [
        "m_and_a"
@@ -3991,10 +4010,24 @@
       "age_days": 27,
       "priced_in": null,
       "effective": 0.0
+     },
+     {
+      "categories": [
+       "m_and_a"
+      ],
+      "category": "m_and_a",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "long",
+      "title": "Analysts' Top S&P 500 Stocks to Buy Now - Kiplinger",
+      "published": "2026-12-16",
+      "age_days": 16,
+      "priced_in": null,
+      "effective": 0.0
      }
     ],
-    "news_count": 31,
-    "key_catalyst": "m_and_a（0，已反映 ?%）：Netflix Stock’s P/E Is 17. Its 13-Year Median Is 55. Time to Buy the Dip? - 24/7 Wall St.",
+    "news_count": 32,
+    "key_catalyst": "earnings（-，已反映 0%）：Micron Looks Cheap. Here's What the Low P/E Misses. - The Motley Fool",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
    "positioning": {
@@ -4009,31 +4042,31 @@
    "sec_valuation": null,
    "shock": null,
    "holding": null,
-   "expected_excess_60d": 0.02025,
+   "expected_excess_60d": 0.01935,
    "narrative": {
     "why_now": "動能排名 93、成長 85、技術 84。",
     "why_not_chase": "估值分數僅 18",
-    "key_risk": "估值 18、低檔分數 36",
+    "key_risk": "估值 18、低檔分數 36、催化 42",
     "attractive_price": "124.97–128.12（1 ATR）起開始有吸引力",
     "thesis_invalidation": "收盤跌破 Zone 3 下緣 112.33；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
     "bull_thesis": "動能排名 93、成長 85、技術 84",
-    "bear_thesis": "估值 18、低檔分數 36",
-    "key_catalyst": "m_and_a（0，已反映 ?%）：Netflix Stock’s P/E Is 17. Its 13-Year Median Is 55. Time to Buy the Dip? - 24/7 Wall St."
+    "bear_thesis": "估值 18、低檔分數 36、催化 42",
+    "key_catalyst": "earnings（-，已反映 0%）：Micron Looks Cheap. Here's What the Low P/E Misses. - The Motley Fool"
    },
    "batch_rank": 14,
    "rotation_view": {
     "better_than": [
-     "VST",
      "MSI",
-     "2360.TW"
+     "2360.TW",
+     "2327.TW"
     ],
     "worse_than": [
      "AVGO",
-     "2408.TW",
-     "LITE"
+     "LITE",
+     "2408.TW"
     ]
    },
-   "target_weight": 0.0461
+   "target_weight": 0.044
   },
   {
    "ticker": "WDC",
@@ -4043,21 +4076,22 @@
    "theme": "Storage",
    "sub_theme": "HDD",
    "valuation_class": "D",
-   "opportunity": 63.2,
+   "opportunity": 62.8,
    "opportunity_detail": {
-    "score": 63.2,
-    "raw": 63.2,
+    "score": 62.8,
+    "raw": 62.8,
     "penalty": 0.0,
-    "coverage": 0.94,
+    "coverage": 1.0,
     "components_used": [
      "ai_exposure",
+     "catalyst",
      "earnings_acceleration",
      "growth",
      "momentum_rank",
      "quality",
      "valuation"
     ],
-    "validated_share": 0.25
+    "validated_share": 0.24
    },
    "status": "WAIT",
    "flags": [
@@ -4132,7 +4166,7 @@
     "earnings_acceleration": 82.8,
     "valuation": 47.2,
     "positioning": 93.6,
-    "catalyst": null,
+    "catalyst": 57.2,
     "low_entry": 100.0,
     "price_risk": 100.0,
     "fundamental_uncertainty": 0,
@@ -4149,13 +4183,13 @@
     "5d": -0.045695238948044836,
     "20d": 0.07126765635666632,
     "60d": -0.15766421340604075,
-    "120d": -0.3765729630196931,
+    "120d": -0.3765730315704795,
     "252d": 0.9686525764141194,
     "756d": 7.724642038371913
    },
    "low_entry": {
     "in_zone": true,
-    "dd_52w": -0.5358738036621686,
+    "dd_52w": -0.5358738416560227,
     "ret_3y": 7.724642038371913,
     "score": 100.0,
     "long_term_broken": false
@@ -4163,34 +4197,34 @@
    "relative": {
     "vs_SPY_20d": 0.08898616010720206,
     "vs_SPY_60d": -0.08922342878779033,
-    "vs_SPY_120d": -0.34774200569743186,
+    "vs_SPY_120d": -0.34774207424821824,
     "vs_SPY_252d": 0.9039850937539806,
     "vs_QQQ_20d": 0.07514570081060579,
     "vs_QQQ_60d": -0.031313283081279786,
-    "vs_QQQ_120d": -0.3100146258825578,
-    "vs_QQQ_252d": 0.893572894225739,
+    "vs_QQQ_120d": -0.31001477470374916,
+    "vs_QQQ_252d": 0.8935730007043361,
     "vs_ind_20d": 0.07633661320835983,
     "vs_ind_60d": 0.03422515492527867,
-    "vs_ind_120d": -0.2781001228669814,
+    "vs_ind_120d": -0.27810019141776776,
     "vs_ind_252d": 0.841995849738344,
     "vs_theme_20d": -0.05278107397188747,
     "vs_theme_60d": 0.025643864149434203,
-    "vs_theme_120d": -0.3444084594387683,
-    "vs_theme_252d": -0.05475553144996925
+    "vs_theme_120d": -0.3444085528097392,
+    "vs_theme_252d": -0.05475578461641217
    },
    "technical_detail": {
     "dist_ma20": 0.028633305010923094,
     "dist_ma50": 0.06391266039933652,
-    "dist_52w_high": -0.5358738036621686,
-    "rsi14": 52.74560202570028,
+    "dist_52w_high": -0.5358738416560227,
+    "rsi14": 52.7456020242506,
     "volume_spike": 0.8055423165134595,
     "up_volume_ratio": 0.4716339676658808,
     "breakout": false
    },
    "vol_63": 0.9362388982011521,
-   "beta": 3.0048187556578543,
-   "downside_risk": 0.5358738036621686,
-   "coverage": 0.94,
+   "beta": 3.0048199555781565,
+   "downside_risk": 0.5358738416560227,
+   "coverage": 1.0,
    "entry": {
     "zone_1": {
      "low": 331.78,
@@ -4227,10 +4261,54 @@
     }
    },
    "catalyst": {
-    "score": null,
-    "events": [],
-    "news_count": 0,
-    "note": "近 30 天無可分類事件（不當中性）"
+    "score": 57.2,
+    "events": [
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": 1,
+      "magnitude": 35,
+      "duration": "short",
+      "title": "Western Digital: Not A Sell To Carry Into 2027 (Rating Upgrade) (WDC) - Seeking Alpha",
+      "published": "2026-12-27",
+      "age_days": 5,
+      "priced_in": 0,
+      "effective": 17.5
+     },
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "medium",
+      "title": "WDC Slides Overnight Post-Earnings Despite Goldman’s Upside Call — CEO Sees Top Customers’ Storage Demand Into 2031 - Stocktwits",
+      "published": "2027-01-01",
+      "age_days": 0,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Western Digital (NasdaqGS:WDC) Stock Forecast & Analyst Predictions - Simply Wall St",
+      "published": "2026-12-18",
+      "age_days": 14,
+      "priced_in": null,
+      "effective": 0.0
+     }
+    ],
+    "news_count": 39,
+    "key_catalyst": "analyst_revision（+，已反映 0%）：Western Digital: Not A Sell To Carry Into 2027 (Rating Upgrade) (WDC) - Seeking Alpha",
+    "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
    "positioning": {
     "score": 93.6,
@@ -4244,7 +4322,7 @@
    "sec_valuation": null,
    "shock": null,
    "holding": null,
-   "expected_excess_60d": 0.019800000000000005,
+   "expected_excess_60d": 0.019199999999999995,
    "narrative": {
     "why_now": "長線贏家（3 年 +772%）已自 52 週高點回落 54%，落入低檔布局區。低檔分數 100、產業動能 91、品質 87。",
     "why_not_chase": "未過熱、可在進場區分批。",
@@ -4253,19 +4331,19 @@
     "thesis_invalidation": "收盤跌破 Zone 3 下緣 304.29；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
     "bull_thesis": "低檔分數 100、產業動能 91、品質 87",
     "bear_thesis": "技術 32、動能排名 39",
-    "key_catalyst": "近 30 天無明確事件"
+    "key_catalyst": "analyst_revision（+，已反映 0%）：Western Digital: Not A Sell To Carry Into 2027 (Rating Upgrade) (WDC) - Seeking Alpha"
    },
    "batch_rank": 15,
    "rotation_view": {
     "better_than": [
-     "VST",
      "MSI",
-     "2360.TW"
+     "2360.TW",
+     "2327.TW"
     ],
     "worse_than": [
      "AVGO",
-     "2408.TW",
-     "LITE"
+     "LITE",
+     "2408.TW"
     ]
    },
    "target_weight": 0.0
@@ -4332,7 +4410,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 30.437406186973888,
+    "price_risk": 30.437406186973917,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -4358,7 +4436,7 @@
     "positioning": 92.5,
     "catalyst": null,
     "low_entry": 16.3,
-    "price_risk": 30.437406186973888,
+    "price_risk": 30.437406186973917,
     "fundamental_uncertainty": 0,
     "earnings": 68.3,
     "ai": null,
@@ -4375,12 +4453,12 @@
     "60d": 0.08243243243243237,
     "120d": 0.49858398508311264,
     "252d": 1.986229437023069,
-    "756d": 1.4735886936600595
+    "756d": 1.4735884605438447
    },
    "low_entry": {
     "in_zone": false,
     "dd_52w": -0.060961313012895646,
-    "ret_3y": 1.4735886936600595,
+    "ret_3y": 1.4735884605438447,
     "score": 16.3,
     "long_term_broken": false
    },
@@ -4412,7 +4490,7 @@
     "breakout": false
    },
    "vol_63": 0.6173465452427128,
-   "beta": 0.87420689202419,
+   "beta": 0.8742068920241921,
    "downside_risk": 0.060961313012895646,
    "coverage": 0.85,
    "entry": {
@@ -4455,7 +4533,7 @@
    "catalyst": {
     "score": null,
     "events": [],
-    "news_count": 0,
+    "news_count": 2,
     "note": "近 30 天無可分類事件（不當中性）"
    },
    "positioning": {
@@ -4490,11 +4568,11 @@
     ],
     "worse_than": [
      "AVGO",
-     "2408.TW",
-     "LITE"
+     "LITE",
+     "2408.TW"
     ]
    },
-   "target_weight": 0.0555
+   "target_weight": 0.0554
   },
   {
    "ticker": "3324.TWO",
@@ -4563,7 +4641,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 84.96723056205262,
+    "price_risk": 84.9672305620526,
     "fundamental_uncertainty": {
      "score": 25,
      "evidence": [
@@ -4591,7 +4669,7 @@
     "positioning": 87.1,
     "catalyst": null,
     "low_entry": 100.0,
-    "price_risk": 84.96723056205262,
+    "price_risk": 84.9672305620526,
     "fundamental_uncertainty": 25,
     "earnings": 36.7,
     "ai": 75.0,
@@ -4644,8 +4722,8 @@
     "up_volume_ratio": 0.6138282299076051,
     "breakout": false
    },
-   "vol_63": 0.9635649581689192,
-   "beta": 1.3575095227159992,
+   "vol_63": 0.9635649581689193,
+   "beta": 1.3575095227159986,
    "downside_risk": 0.5467836257309941,
    "coverage": 0.94,
    "entry": {
@@ -4743,8 +4821,8 @@
     ],
     "worse_than": [
      "2408.TW",
-     "LITE",
-     "CRDO"
+     "CRDO",
+     "BE"
     ]
    },
    "target_weight": 0.0
@@ -4863,13 +4941,13 @@
     "20d": 0.01052491642709974,
     "60d": -0.4579493208858316,
     "120d": -0.2848159943511973,
-    "252d": 0.7957844960442766,
-    "756d": 1.5649481973122628
+    "252d": 0.7957846542260614,
+    "756d": 1.5649477132554113
    },
    "low_entry": {
     "in_zone": true,
     "dd_52w": -0.5082249963237976,
-    "ret_3y": 1.5649481973122628,
+    "ret_3y": 1.5649477132554113,
     "score": 100.0,
     "long_term_broken": false
    },
@@ -4877,31 +4955,31 @@
     "vs_SPY_20d": 0.02824342017763548,
     "vs_SPY_60d": -0.3895085362675812,
     "vs_SPY_120d": -0.25598503702893605,
-    "vs_SPY_252d": 0.7311170133841378,
+    "vs_SPY_252d": 0.7311171715659226,
     "vs_QQQ_20d": 0.014402960881039206,
     "vs_QQQ_60d": -0.33159839056107066,
-    "vs_QQQ_120d": -0.21825765721406198,
-    "vs_QQQ_252d": 0.7207048138558962,
-    "vs_ind_20d": 0.06119630390970099,
-    "vs_ind_60d": -0.1414959262031079,
+    "vs_QQQ_120d": -0.21825773748446697,
+    "vs_QQQ_252d": 0.7207050785162781,
+    "vs_ind_20d": 0.06119636771629966,
+    "vs_ind_60d": -0.14149599236360832,
     "vs_ind_120d": -0.023081836392218946,
-    "vs_ind_252d": 0.6057725018300779,
+    "vs_ind_252d": 0.6057726600118627,
     "vs_theme_20d": 0.021779361822945563,
     "vs_theme_60d": -0.1445834819565277,
-    "vs_theme_120d": -0.0991385992767092,
-    "vs_theme_252d": 0.3100607933557179
+    "vs_theme_120d": -0.09913859121368274,
+    "vs_theme_252d": 0.31006094564872166
    },
    "technical_detail": {
     "dist_ma20": -0.015298555000935354,
     "dist_ma50": -0.06043450562637964,
     "dist_52w_high": -0.5082249963237976,
-    "rsi14": 46.44369059473208,
+    "rsi14": 46.443690594167954,
     "volume_spike": 0.5465657223700172,
     "up_volume_ratio": 0.4638183662315842,
     "breakout": false
    },
-   "vol_63": 0.9868653928714519,
-   "beta": 3.302162265768592,
+   "vol_63": 0.9868653928714529,
+   "beta": 3.3021594476688114,
    "downside_risk": 0.5082249963237976,
    "coverage": 1.0,
    "entry": {
@@ -5000,6 +5078,20 @@
      },
      {
       "categories": [
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Marvell Technology (MRVL) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
+      "published": "2026-12-30",
+      "age_days": 2,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
        "earnings"
       ],
       "category": "earnings",
@@ -5063,8 +5155,8 @@
     ],
     "worse_than": [
      "2408.TW",
-     "LITE",
-     "CRDO"
+     "CRDO",
+     "BE"
     ]
    },
    "target_weight": 0.0
@@ -5129,7 +5221,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 22.236433208708316,
+    "price_risk": 22.236433208708323,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -5155,7 +5247,7 @@
     "positioning": 73.3,
     "catalyst": null,
     "low_entry": 0.0,
-    "price_risk": 22.236433208708316,
+    "price_risk": 22.236433208708323,
     "fundamental_uncertainty": 0,
     "earnings": 34.0,
     "ai": null,
@@ -5208,8 +5300,8 @@
     "up_volume_ratio": 0.7756504244914166,
     "breakout": true
    },
-   "vol_63": 0.5459000721354627,
-   "beta": 0.44307478820217483,
+   "vol_63": 0.5459000721354628,
+   "beta": 0.44307478820217594,
    "downside_risk": 0.0,
    "coverage": 0.85,
    "entry": {
@@ -5287,11 +5379,11 @@
     ],
     "worse_than": [
      "2408.TW",
-     "LITE",
-     "CRDO"
+     "CRDO",
+     "BE"
     ]
    },
-   "target_weight": 0.0342
+   "target_weight": 0.0341
   },
   {
    "ticker": "3529.TWO",
@@ -5353,7 +5445,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 54.636848793369154,
+    "price_risk": 54.636848793369175,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -5379,7 +5471,7 @@
     "positioning": 100.0,
     "catalyst": null,
     "low_entry": 36.5,
-    "price_risk": 54.636848793369154,
+    "price_risk": 54.636848793369175,
     "fundamental_uncertainty": 0,
     "earnings": 47.1,
     "ai": null,
@@ -5432,8 +5524,8 @@
     "up_volume_ratio": 0.7061782345748616,
     "breakout": false
    },
-   "vol_63": 0.9466368980198562,
-   "beta": 1.122528787051448,
+   "vol_63": 0.9466368980198566,
+   "beta": 1.1225287870514495,
    "downside_risk": 0.13681960021835216,
    "coverage": 0.85,
    "entry": {
@@ -5510,8 +5602,8 @@
      "VRSN"
     ],
     "worse_than": [
-     "CRDO",
      "BE",
+     "VRT",
      "CTSH"
     ]
    },
@@ -5588,7 +5680,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 85.99451511652452,
+    "price_risk": 85.99451511652454,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -5613,7 +5705,7 @@
     "positioning": 100.0,
     "catalyst": null,
     "low_entry": 100.0,
-    "price_risk": 85.99451511652452,
+    "price_risk": 85.99451511652454,
     "fundamental_uncertainty": 0,
     "earnings": 59.8,
     "ai": 65.0,
@@ -5630,12 +5722,12 @@
     "60d": -0.49053497942386837,
     "120d": -0.46173913043478265,
     "252d": 0.049462390515605525,
-    "756d": 1.929453852208638
+    "756d": 1.9294540637536421
    },
    "low_entry": {
     "in_zone": true,
     "dd_52w": -0.5830229758678106,
-    "ret_3y": 1.929453852208638,
+    "ret_3y": 1.9294540637536421,
     "score": 100.0,
     "long_term_broken": false
    },
@@ -5666,8 +5758,8 @@
     "up_volume_ratio": 0.30032394574319493,
     "breakout": false
    },
-   "vol_63": 1.0466679247437194,
-   "beta": 1.4355831488558632,
+   "vol_63": 1.0466679247437192,
+   "beta": 1.4355831488558646,
    "downside_risk": 0.5830229758678106,
    "coverage": 0.94,
    "entry": {
@@ -5708,7 +5800,7 @@
    "catalyst": {
     "score": null,
     "events": [],
-    "news_count": 1,
+    "news_count": 0,
     "note": "近 30 天無可分類事件（不當中性）"
    },
    "positioning": {
@@ -5742,12 +5834,12 @@
      "CEG"
     ],
     "worse_than": [
-     "CTSH",
      "VRT",
+     "CTSH",
      "5274.TWO"
     ]
    },
-   "target_weight": 0.0226
+   "target_weight": 0.0225
   },
   {
    "ticker": "ACN",
@@ -5805,7 +5897,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 22.32194588829723,
+    "price_risk": 22.32194588829721,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -5822,7 +5914,7 @@
     "technical": 85.74561403508773,
     "industry_momentum": null,
     "risk": 13.4,
-    "overextension": 3.188575841061114,
+    "overextension": 3.1885758857646778,
     "ai_exposure": null,
     "quality": 54.9,
     "growth": 15.5,
@@ -5831,7 +5923,7 @@
     "positioning": 76.3,
     "catalyst": 34.1,
     "low_entry": 13.2,
-    "price_risk": 22.32194588829723,
+    "price_risk": 22.32194588829721,
     "fundamental_uncertainty": 0,
     "earnings": 35.4,
     "ai": null,
@@ -5848,12 +5940,12 @@
     "60d": 0.21984233397193664,
     "120d": 0.7031294606665193,
     "252d": -0.10822613337451292,
-    "756d": -0.2979021535362365
+    "756d": -0.2979020892592793
    },
    "low_entry": {
     "in_zone": false,
     "dd_52w": -0.16552669104393725,
-    "ret_3y": -0.2979021535362365,
+    "ret_3y": -0.2979020892592793,
     "score": 13.2,
     "long_term_broken": true
    },
@@ -5864,8 +5956,8 @@
     "vs_SPY_252d": -0.1728936160346517,
     "vs_QQQ_20d": -0.002026043525040544,
     "vs_QQQ_60d": 0.3461932642966976,
-    "vs_QQQ_120d": 0.7696877978036546,
-    "vs_QQQ_252d": -0.18330581556289327,
+    "vs_QQQ_120d": 0.7696877175332496,
+    "vs_QQQ_252d": -0.18330570908429622,
     "vs_ind_20d": 0.01181441577155573,
     "vs_ind_60d": 0.28828311859018707,
     "vs_ind_120d": 0.7319604179887805,
@@ -5879,13 +5971,13 @@
     "dist_ma20": 0.0037763620836495093,
     "dist_ma50": -0.02546842668780469,
     "dist_52w_high": -0.16552669104393725,
-    "rsi14": 52.00696917120356,
+    "rsi14": 52.00696917112349,
     "volume_spike": 0.4933454041271929,
     "up_volume_ratio": 0.5039418913502156,
     "breakout": false
    },
-   "vol_63": 0.47078246315558564,
-   "beta": -0.02577326521488572,
+   "vol_63": 0.47078246315558536,
+   "beta": -0.025770866636697476,
    "downside_risk": 0.16552669104393725,
    "coverage": 0.92,
    "entry": {
@@ -5998,15 +6090,16 @@
      },
      {
       "categories": [
+       "earnings",
        "guidance"
       ],
       "category": "guidance",
       "direction": 0,
       "magnitude": 48,
       "duration": "long",
-      "title": "Accenture plc (ACN) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
-      "published": "2026-12-30",
-      "age_days": 1,
+      "title": "Accenture Stock Forecast Before Dec 17 Earnings: Can ACN Hold $231.56? - NewsBreak: Local News & Alerts",
+      "published": "2026-12-12",
+      "age_days": 20,
       "priced_in": null,
       "effective": 0.0
      },
@@ -6074,239 +6167,12 @@
      "CIEN"
     ],
     "worse_than": [
-     "CTSH",
      "VRT",
+     "CTSH",
      "5274.TWO"
     ]
    },
-   "target_weight": 0.0545
-  },
-  {
-   "ticker": "2344.TW",
-   "company": "WINBOND ELECTRONIC CORP",
-   "price": 98.0,
-   "held": false,
-   "theme": "Memory",
-   "sub_theme": "DRAM / NOR",
-   "valuation_class": "D",
-   "opportunity": 60.2,
-   "opportunity_detail": {
-    "score": 60.2,
-    "raw": 60.2,
-    "penalty": 0.0,
-    "coverage": 0.94,
-    "components_used": [
-     "ai_exposure",
-     "earnings_acceleration",
-     "growth",
-     "momentum_rank",
-     "quality",
-     "valuation"
-    ],
-    "validated_share": 0.25
-   },
-   "status": "WAIT",
-   "flags": [
-    "LOW_ENTRY_ZONE"
-   ],
-   "status_why": "深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。",
-   "state": null,
-   "pullback_reason": null,
-   "new_money_action": {
-    "status": "WAIT",
-    "why": "深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。",
-    "state": null
-   },
-   "entry_score": 97.5,
-   "entry_condition": {
-    "ok": true,
-    "reason": "現價 98.0 在 Buy1（≤ 101.69）內",
-    "atr_above_buy1": 0.0,
-    "basis": "IN_BUY1"
-   },
-   "overextension_tier": "Normal",
-   "drawdown": {
-    "type": "FUNDAMENTAL_DISCOUNT",
-    "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價"
-   },
-   "drawdown_type": "FUNDAMENTAL_DISCOUNT",
-   "price_location": "DEEPLY_DISCOUNTED",
-   "quality_tier": "D",
-   "confirmations": [],
-   "universe_rank": [
-    47,
-    55
-   ],
-   "low_price": {
-    "state": "LOW_PRICE_SPECULATIVE",
-    "recommendation": "SPECULATIVE_WATCH",
-    "label": "高風險反轉觀察（不買）",
-    "why": "深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。",
-    "tier": "D",
-    "drawdown_type": "FUNDAMENTAL_DISCOUNT",
-    "confirmations": []
-   },
-   "risk_detail": {
-    "price_risk": 84.66561233945038,
-    "fundamental_uncertainty": {
-     "score": 0,
-     "evidence": [],
-     "speculative": false
-    }
-   },
-   "theme_exposure": {
-    "Memory / Storage": 1.0
-   },
-   "scores": {
-    "momentum_rank": 17.94871794871795,
-    "relative_strength": 31.656327543424318,
-    "technical": 8.974358974358974,
-    "industry_momentum": 45.16129032258064,
-    "risk": 50.8,
-    "overextension": 1.4420741580310836,
-    "ai_exposure": 30.0,
-    "quality": 90.4,
-    "growth": 100.0,
-    "earnings_acceleration": 45.9,
-    "valuation": 83.4,
-    "positioning": 95.0,
-    "catalyst": null,
-    "low_entry": 100.0,
-    "price_risk": 84.66561233945038,
-    "fundamental_uncertainty": 0,
-    "earnings": 45.9,
-    "ai": 30.0,
-    "industry": 45.16129032258064
-   },
-   "ai": {
-    "exposure": 30,
-    "demand_sensitivity": 60,
-    "cycle_position": "Mature"
-   },
-   "returns": {
-    "5d": -0.020000000000000018,
-    "20d": -0.14035087719298245,
-    "60d": -0.44858314604416694,
-    "120d": -0.40767684354418066,
-    "252d": 0.42109059626024137,
-    "756d": 2.6285351050413253
-   },
-   "low_entry": {
-    "in_zone": true,
-    "dd_52w": -0.550421394542304,
-    "ret_3y": 2.6285351050413253,
-    "score": 100.0,
-    "long_term_broken": false
-   },
-   "relative": {
-    "vs_SPY_20d": -0.07457491290576157,
-    "vs_SPY_60d": -0.23254178268350112,
-    "vs_SPY_120d": -0.270035588175087,
-    "vs_SPY_252d": -0.0687719579858177,
-    "vs_QQQ_20d": -0.07457491290576157,
-    "vs_QQQ_60d": -0.23254178268350112,
-    "vs_QQQ_120d": -0.270035588175087,
-    "vs_QQQ_252d": -0.0687719579858177,
-    "vs_ind_20d": -0.07457491290576157,
-    "vs_ind_60d": -0.23254178268350112,
-    "vs_ind_120d": -0.270035588175087,
-    "vs_ind_252d": -0.0687719579858177,
-    "vs_theme_20d": -0.06462657267621769,
-    "vs_theme_60d": -0.16346223722306874,
-    "vs_theme_120d": -0.20098902987371575,
-    "vs_theme_252d": -0.3707291481608025
-   },
-   "technical_detail": {
-    "dist_ma20": -0.06376880821590636,
-    "dist_ma50": -0.17062195836130245,
-    "dist_52w_high": -0.550421394542304,
-    "rsi14": 42.27920061972608,
-    "volume_spike": 0.6070930008006967,
-    "up_volume_ratio": 0.35393714913845314,
-    "breakout": false
-   },
-   "vol_63": 0.8716180284414239,
-   "beta": 1.4732527416987007,
-   "downside_risk": 0.550421394542304,
-   "coverage": 0.94,
-   "entry": {
-    "zone_1": {
-     "low": 88.76,
-     "high": 101.69,
-     "basis": "已驗證低檔區（52 週高點 −30% 線 152.59 以下）",
-     "pct_from_price": 3.8
-    },
-    "zone_2": {
-     "low": 81.37,
-     "high": 85.06,
-     "basis": "2 ATR",
-     "pct_from_price": -15.1
-    },
-    "zone_3": {
-     "low": 73.97,
-     "high": 77.67,
-     "basis": "3 ATR",
-     "pct_from_price": -22.6
-    },
-    "avoid_above": 123.16,
-    "atr": 7.39,
-    "price": 98.0,
-    "range_52w": [
-     68.57,
-     229.27
-    ],
-    "notes": [],
-    "low_entry_line": 152.59,
-    "condition": {
-     "ok": true,
-     "reason": "現價 98.0 在 Buy1（≤ 101.69）內",
-     "atr_above_buy1": 0.0,
-     "basis": "IN_BUY1"
-    }
-   },
-   "catalyst": {
-    "score": null,
-    "events": [],
-    "news_count": 0,
-    "note": "近 30 天無可分類事件（不當中性）"
-   },
-   "positioning": {
-    "score": 95.0,
-    "metrics": {
-     "short_pct_float": null,
-     "institutional_pct": 0.23656,
-     "recommendation_mean": 1.625
-    },
-    "note": "以放空比例與分析師共識為代理；內部人交易需 financialdatasets API（LLM 流程中提供）"
-   },
-   "sec_valuation": null,
-   "shock": null,
-   "holding": null,
-   "expected_excess_60d": 0.015300000000000005,
-   "narrative": {
-    "why_now": "長線贏家（3 年 +263%）已自 52 週高點回落 55%，落入低檔布局區。成長 100、低檔分數 100、品質 90。",
-    "why_not_chase": "未過熱、可在進場區分批。",
-    "key_risk": "技術 9、動能排名 18、AI 曝險 30",
-    "attractive_price": "88.76–101.69（已驗證低檔區（52 週高點 −30% 線 152.59 以下））起開始有吸引力",
-    "thesis_invalidation": "收盤跌破 Zone 3 下緣 73.97；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
-    "bull_thesis": "成長 100、低檔分數 100、品質 90",
-    "bear_thesis": "技術 9、動能排名 18、AI 曝險 30",
-    "key_catalyst": "近 30 天無明確事件"
-   },
-   "batch_rank": 23,
-   "rotation_view": {
-    "better_than": [
-     "CEG",
-     "PTC",
-     "CIEN"
-    ],
-    "worse_than": [
-     "VRT",
-     "5274.TWO",
-     "STX"
-    ]
-   },
-   "target_weight": 0.0
+   "target_weight": 0.0544
   },
   {
    "ticker": "2337.TW",
@@ -6374,7 +6240,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 74.37245441566789,
+    "price_risk": 74.3724544156679,
     "fundamental_uncertainty": {
      "score": 10,
      "evidence": [
@@ -6402,7 +6268,7 @@
     "positioning": 75.0,
     "catalyst": null,
     "low_entry": 100.0,
-    "price_risk": 74.37245441566789,
+    "price_risk": 74.3724544156679,
     "fundamental_uncertainty": 10,
     "earnings": 21.7,
     "ai": null,
@@ -6456,7 +6322,7 @@
     "breakout": false
    },
    "vol_63": 0.7376342238958625,
-   "beta": 1.3455793274138315,
+   "beta": 1.3455793274138323,
    "downside_risk": 0.6738544474393531,
    "coverage": 0.85,
    "entry": {
@@ -6523,7 +6389,7 @@
     "bear_thesis": "技術 3、動能排名 5、財報加速 22",
     "key_catalyst": "近 30 天無明確事件"
    },
-   "batch_rank": 24,
+   "batch_rank": 23,
    "rotation_view": {
     "better_than": [
      "CEG",
@@ -6531,7 +6397,251 @@
      "CIEN"
     ],
     "worse_than": [
-     "VRT",
+     "CTSH",
+     "5274.TWO",
+     "STX"
+    ]
+   },
+   "target_weight": 0.0
+  },
+  {
+   "ticker": "2344.TW",
+   "company": "WINBOND ELECTRONIC CORP",
+   "price": 98.0,
+   "held": false,
+   "theme": "Memory",
+   "sub_theme": "DRAM / NOR",
+   "valuation_class": "D",
+   "opportunity": 59.6,
+   "opportunity_detail": {
+    "score": 59.6,
+    "raw": 59.6,
+    "penalty": 0.0,
+    "coverage": 1.0,
+    "components_used": [
+     "ai_exposure",
+     "catalyst",
+     "earnings_acceleration",
+     "growth",
+     "momentum_rank",
+     "quality",
+     "valuation"
+    ],
+    "validated_share": 0.24
+   },
+   "status": "WAIT",
+   "flags": [
+    "LOW_ENTRY_ZONE"
+   ],
+   "status_why": "深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。",
+   "state": null,
+   "pullback_reason": null,
+   "new_money_action": {
+    "status": "WAIT",
+    "why": "深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。",
+    "state": null
+   },
+   "entry_score": 97.5,
+   "entry_condition": {
+    "ok": true,
+    "reason": "現價 98.0 在 Buy1（≤ 101.69）內",
+    "atr_above_buy1": 0.0,
+    "basis": "IN_BUY1"
+   },
+   "overextension_tier": "Normal",
+   "drawdown": {
+    "type": "FUNDAMENTAL_DISCOUNT",
+    "why": "品質與財報動能仍在、估值不貴：價格下跌造成的折價"
+   },
+   "drawdown_type": "FUNDAMENTAL_DISCOUNT",
+   "price_location": "DEEPLY_DISCOUNTED",
+   "quality_tier": "D",
+   "confirmations": [],
+   "universe_rank": [
+    47,
+    55
+   ],
+   "low_price": {
+    "state": "LOW_PRICE_SPECULATIVE",
+    "recommendation": "SPECULATIVE_WATCH",
+    "label": "高風險反轉觀察（不買）",
+    "why": "深度回撤，但目前排名偏低，屬高風險反轉候選；跌深本身不足以構成買進理由。",
+    "tier": "D",
+    "drawdown_type": "FUNDAMENTAL_DISCOUNT",
+    "confirmations": []
+   },
+   "risk_detail": {
+    "price_risk": 84.66561233945042,
+    "fundamental_uncertainty": {
+     "score": 0,
+     "evidence": [],
+     "speculative": false
+    }
+   },
+   "theme_exposure": {
+    "Memory / Storage": 1.0
+   },
+   "scores": {
+    "momentum_rank": 17.94871794871795,
+    "relative_strength": 31.656327543424318,
+    "technical": 8.974358974358974,
+    "industry_momentum": 45.16129032258064,
+    "risk": 50.8,
+    "overextension": 1.4420741580310836,
+    "ai_exposure": 30.0,
+    "quality": 90.4,
+    "growth": 100.0,
+    "earnings_acceleration": 45.9,
+    "valuation": 83.4,
+    "positioning": 95.0,
+    "catalyst": 50.0,
+    "low_entry": 100.0,
+    "price_risk": 84.66561233945042,
+    "fundamental_uncertainty": 0,
+    "earnings": 45.9,
+    "ai": 30.0,
+    "industry": 45.16129032258064
+   },
+   "ai": {
+    "exposure": 30,
+    "demand_sensitivity": 60,
+    "cycle_position": "Mature"
+   },
+   "returns": {
+    "5d": -0.020000000000000018,
+    "20d": -0.14035087719298245,
+    "60d": -0.44858314604416694,
+    "120d": -0.40767684354418066,
+    "252d": 0.42109059626024137,
+    "756d": 2.6285351050413253
+   },
+   "low_entry": {
+    "in_zone": true,
+    "dd_52w": -0.550421394542304,
+    "ret_3y": 2.6285351050413253,
+    "score": 100.0,
+    "long_term_broken": false
+   },
+   "relative": {
+    "vs_SPY_20d": -0.07457491290576157,
+    "vs_SPY_60d": -0.23254178268350112,
+    "vs_SPY_120d": -0.270035588175087,
+    "vs_SPY_252d": -0.0687719579858177,
+    "vs_QQQ_20d": -0.07457491290576157,
+    "vs_QQQ_60d": -0.23254178268350112,
+    "vs_QQQ_120d": -0.270035588175087,
+    "vs_QQQ_252d": -0.0687719579858177,
+    "vs_ind_20d": -0.07457491290576157,
+    "vs_ind_60d": -0.23254178268350112,
+    "vs_ind_120d": -0.270035588175087,
+    "vs_ind_252d": -0.0687719579858177,
+    "vs_theme_20d": -0.06462657267621769,
+    "vs_theme_60d": -0.16346223722306874,
+    "vs_theme_120d": -0.20098902987371575,
+    "vs_theme_252d": -0.3707291481608025
+   },
+   "technical_detail": {
+    "dist_ma20": -0.06376880821590636,
+    "dist_ma50": -0.17062195836130245,
+    "dist_52w_high": -0.550421394542304,
+    "rsi14": 42.27920061972608,
+    "volume_spike": 0.6070930008006967,
+    "up_volume_ratio": 0.35393714913845314,
+    "breakout": false
+   },
+   "vol_63": 0.8716180284414239,
+   "beta": 1.4732527416987033,
+   "downside_risk": 0.550421394542304,
+   "coverage": 1.0,
+   "entry": {
+    "zone_1": {
+     "low": 88.76,
+     "high": 101.69,
+     "basis": "已驗證低檔區（52 週高點 −30% 線 152.59 以下）",
+     "pct_from_price": 3.8
+    },
+    "zone_2": {
+     "low": 81.37,
+     "high": 85.06,
+     "basis": "2 ATR",
+     "pct_from_price": -15.1
+    },
+    "zone_3": {
+     "low": 73.97,
+     "high": 77.67,
+     "basis": "3 ATR",
+     "pct_from_price": -22.6
+    },
+    "avoid_above": 123.16,
+    "atr": 7.39,
+    "price": 98.0,
+    "range_52w": [
+     68.57,
+     229.27
+    ],
+    "notes": [],
+    "low_entry_line": 152.59,
+    "condition": {
+     "ok": true,
+     "reason": "現價 98.0 在 Buy1（≤ 101.69）內",
+     "atr_above_buy1": 0.0,
+     "basis": "IN_BUY1"
+    }
+   },
+   "catalyst": {
+    "score": 50.0,
+    "events": [
+     {
+      "categories": [
+       "m_and_a"
+      ],
+      "category": "m_and_a",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "long",
+      "title": "Winbond Announces Proposed HannStar Display Share Acquisition - TipRanks",
+      "published": "2026-12-09",
+      "age_days": 23,
+      "priced_in": null,
+      "effective": 0.0
+     }
+    ],
+    "news_count": 4,
+    "key_catalyst": "m_and_a（0，已反映 ?%）：Winbond Announces Proposed HannStar Display Share Acquisition - TipRanks",
+    "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
+   },
+   "positioning": {
+    "score": 95.0,
+    "metrics": {
+     "short_pct_float": null,
+     "institutional_pct": 0.23656,
+     "recommendation_mean": 1.625
+    },
+    "note": "以放空比例與分析師共識為代理；內部人交易需 financialdatasets API（LLM 流程中提供）"
+   },
+   "sec_valuation": null,
+   "shock": null,
+   "holding": null,
+   "expected_excess_60d": 0.014400000000000003,
+   "narrative": {
+    "why_now": "長線贏家（3 年 +263%）已自 52 週高點回落 55%，落入低檔布局區。成長 100、低檔分數 100、品質 90。",
+    "why_not_chase": "未過熱、可在進場區分批。",
+    "key_risk": "技術 9、動能排名 18、AI 曝險 30",
+    "attractive_price": "88.76–101.69（已驗證低檔區（52 週高點 −30% 線 152.59 以下））起開始有吸引力",
+    "thesis_invalidation": "收盤跌破 Zone 3 下緣 73.97；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
+    "bull_thesis": "成長 100、低檔分數 100、品質 90",
+    "bear_thesis": "技術 9、動能排名 18、AI 曝險 30",
+    "key_catalyst": "m_and_a（0，已反映 ?%）：Winbond Announces Proposed HannStar Display Share Acquisition - TipRanks"
+   },
+   "batch_rank": 24,
+   "rotation_view": {
+    "better_than": [
+     "PTC",
+     "CIEN",
+     "FLEX"
+    ],
+    "worse_than": [
+     "CTSH",
      "5274.TWO",
      "STX"
     ]
@@ -6655,12 +6765,12 @@
     "60d": -0.6898876404494382,
     "120d": -0.6644376899696048,
     "252d": 0.37386460944752486,
-    "756d": 3.9617266365056736
+    "756d": 3.9617262962411797
    },
    "low_entry": {
     "in_zone": true,
     "dd_52w": -0.7094736842105263,
-    "ret_3y": 3.9617266365056736,
+    "ret_3y": 3.9617262962411797,
     "score": 100.0,
     "long_term_broken": false
    },
@@ -6692,7 +6802,7 @@
     "breakout": false
    },
    "vol_63": 1.0017500093597762,
-   "beta": 1.6645347225016036,
+   "beta": 1.664534722501604,
    "downside_risk": 0.7094736842105263,
    "coverage": 0.94,
    "entry": {
@@ -6767,7 +6877,7 @@
      "FLEX"
     ],
     "worse_than": [
-     "VRT",
+     "CTSH",
      "5274.TWO",
      "STX"
     ]
@@ -6845,7 +6955,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 84.1064845295616,
+    "price_risk": 84.1064663838921,
     "fundamental_uncertainty": {
      "score": 25,
      "evidence": [
@@ -6872,7 +6982,7 @@
     "positioning": 94.4,
     "catalyst": 85.1,
     "low_entry": 100.0,
-    "price_risk": 84.1064845295616,
+    "price_risk": 84.1064663838921,
     "fundamental_uncertainty": 25,
     "earnings": 45.4,
     "ai": 60.0,
@@ -6905,28 +7015,28 @@
     "vs_SPY_252d": -0.4940793778931666,
     "vs_QQQ_20d": 0.03979555902089382,
     "vs_QQQ_60d": -0.10380254139745637,
-    "vs_QQQ_120d": -0.08616562241083148,
-    "vs_QQQ_252d": -0.5044915774214082,
+    "vs_QQQ_120d": -0.08616570268123647,
+    "vs_QQQ_252d": -0.5044914709428111,
     "vs_ind_20d": 0.04098647141864786,
     "vs_ind_60d": -0.03826410339089792,
     "vs_ind_120d": -0.054251119395255065,
     "vs_ind_252d": -0.5560686219088032,
     "vs_theme_20d": 0.05727135057681476,
     "vs_theme_60d": 0.005292234440860494,
-    "vs_theme_120d": -0.013468938321266943,
-    "vs_theme_252d": -0.3913968302880567
+    "vs_theme_120d": -0.01346891144511203,
+    "vs_theme_252d": -0.3913968140520921
    },
    "technical_detail": {
     "dist_ma20": 0.01656123972062784,
     "dist_ma50": -0.03888266119328454,
     "dist_52w_high": -0.5493112258895927,
-    "rsi14": 47.355215993598044,
+    "rsi14": 47.35521599339758,
     "volume_spike": 0.536498805648878,
     "up_volume_ratio": 0.6538090065827766,
     "breakout": false
    },
-   "vol_63": 0.7207531406541235,
-   "beta": 2.1678417656222493,
+   "vol_63": 0.7207531406541239,
+   "beta": 2.1678403865513656,
    "downside_risk": 0.5493112258895927,
    "coverage": 1.0,
    "entry": {
@@ -6998,21 +7108,6 @@
      },
      {
       "categories": [
-       "earnings",
-       "guidance"
-      ],
-      "category": "guidance",
-      "direction": 1,
-      "magnitude": 80,
-      "duration": "long",
-      "title": "Oracle announces Strong Q2 Results, beating revenue guidance by nearly $1 billion - Oracle - Investor Relations",
-      "published": "2026-12-14",
-      "age_days": 18,
-      "priced_in": 45,
-      "effective": 33.1
-     },
-     {
-      "categories": [
        "earnings"
       ],
       "category": "earnings",
@@ -7047,20 +7142,6 @@
       "direction": 1,
       "magnitude": 70,
       "duration": "medium",
-      "title": "Oracle earnings beat the Street. What analysts are saying - CNBC",
-      "published": "2026-12-15",
-      "age_days": 17,
-      "priced_in": 34,
-      "effective": 21.0
-     },
-     {
-      "categories": [
-       "earnings"
-      ],
-      "category": "earnings",
-      "direction": 1,
-      "magnitude": 70,
-      "duration": "medium",
       "title": "ORCL Stock Could More Than Double, Citi Says Citing Oracle's 'Execution Differentiation In A Difficult Backdrop' After Q2 Beat - Stocktwits",
       "published": "2026-12-15",
       "age_days": 17,
@@ -7076,10 +7157,38 @@
       "magnitude": 70,
       "duration": "medium",
       "title": "Oracle (NYSE:ORCL) Posts Strong Cloud Growth and EPS Beat as AI Infrastructure Spending Weighs on Shares - ChartMill",
-      "published": "2026-12-14",
-      "age_days": 18,
-      "priced_in": 45,
-      "effective": 16.6
+      "published": "2026-12-15",
+      "age_days": 17,
+      "priced_in": 34,
+      "effective": 21.0
+     },
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 1,
+      "magnitude": 70,
+      "duration": "medium",
+      "title": "Oracle earnings beat the Street. What analysts are saying - CNBC",
+      "published": "2026-12-15",
+      "age_days": 17,
+      "priced_in": 34,
+      "effective": 21.0
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": 1,
+      "magnitude": 35,
+      "duration": "short",
+      "title": "Oracle: Why I'm Turning Bullish (Rating Upgrade) - Seeking Alpha",
+      "published": "2026-12-21",
+      "age_days": 11,
+      "priced_in": 0,
+      "effective": 7.6
      }
     ],
     "news_count": 40,
@@ -7117,7 +7226,7 @@
      "FLEX"
     ],
     "worse_than": [
-     "VRT",
+     "CTSH",
      "5274.TWO",
      "STX"
     ]
@@ -7181,7 +7290,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 51.36630234012269,
+    "price_risk": 51.36629028652762,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -7207,7 +7316,7 @@
     "positioning": 93.8,
     "catalyst": 50.0,
     "low_entry": 60.2,
-    "price_risk": 51.36630234012269,
+    "price_risk": 51.36629028652762,
     "fundamental_uncertainty": 0,
     "earnings": 57.6,
     "ai": 60.0,
@@ -7223,13 +7332,13 @@
     "20d": 0.03545154403470474,
     "60d": -0.1346076682907693,
     "120d": -0.12014327039518335,
-    "252d": -0.14212385918968673,
-    "756d": 2.7090886533751832
+    "252d": -0.14212394016551466,
+    "756d": 2.709089788652821
    },
    "low_entry": {
     "in_zone": false,
-    "dd_52w": -0.22573087817152326,
-    "ret_3y": 2.7090886533751832,
+    "dd_52w": -0.22573081221007607,
+    "ret_3y": 2.709089788652821,
     "score": 60.2,
     "long_term_broken": false
    },
@@ -7237,32 +7346,32 @@
     "vs_SPY_20d": 0.05317004778524048,
     "vs_SPY_60d": -0.06616688367251888,
     "vs_SPY_120d": -0.09131231307292209,
-    "vs_SPY_252d": -0.2067913418498255,
+    "vs_SPY_252d": -0.20679142282565344,
     "vs_QQQ_20d": 0.03932958848864421,
     "vs_QQQ_60d": -0.008256737966008343,
-    "vs_QQQ_120d": -0.05358493325804803,
-    "vs_QQQ_252d": -0.21720354137806708,
+    "vs_QQQ_120d": -0.05358501352845302,
+    "vs_QQQ_252d": -0.21720351587529796,
     "vs_ind_20d": 0.06983361461468773,
     "vs_ind_60d": -0.17858241273246556,
     "vs_ind_120d": -0.06690515521498974,
-    "vs_ind_252d": -0.1632345896939862,
+    "vs_ind_252d": -0.16323467066981412,
     "vs_theme_20d": 0.060717023604565476,
     "vs_theme_60d": 0.029888254519467916,
     "vs_theme_120d": 0.03171175104632956,
-    "vs_theme_252d": -0.26142039831839603
+    "vs_theme_252d": -0.2614204849902405
    },
    "technical_detail": {
     "dist_ma20": 0.009739070416442397,
     "dist_ma50": 0.03656491918791671,
-    "dist_52w_high": -0.22573087817152326,
-    "rsi14": 51.16794077424527,
+    "dist_52w_high": -0.22573081221007607,
+    "rsi14": 51.16794079556331,
     "volume_spike": 0.7364863071477946,
     "up_volume_ratio": 0.5736366334701156,
     "breakout": false
    },
-   "vol_63": 0.6795151413006,
-   "beta": 1.4443989962029957,
-   "downside_risk": 0.22573087817152326,
+   "vol_63": 0.6795151413006001,
+   "beta": 1.444398456110019,
+   "downside_risk": 0.22573081221007607,
    "coverage": 1.0,
    "entry": {
     "zone_1": {
@@ -7310,15 +7419,29 @@
       "direction": 0,
       "magnitude": 48,
       "duration": "long",
-      "title": "Vistra (NYSE:VST) Stock Forecast & Analyst Predictions - Simply Wall St",
-      "published": "2026-12-21",
-      "age_days": 11,
+      "title": "Vistra Corp. (VST) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
+      "published": "2026-12-30",
+      "age_days": 2,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Victory Square Technologies Stock Price Forecast. Should You Buy VST.CN? - StockInvest.us",
+      "published": "2026-12-30",
+      "age_days": 2,
       "priced_in": null,
       "effective": 0.0
      }
     ],
     "news_count": 39,
-    "key_catalyst": "guidance（0，已反映 ?%）：Vistra (NYSE:VST) Stock Forecast & Analyst Predictions - Simply Wall St",
+    "key_catalyst": "guidance（0，已反映 ?%）：Vistra Corp. (VST) Stock Forecast & Price Prediction 2026–2030 - CoinCodex",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
    "positioning": {
@@ -7342,7 +7465,7 @@
     "thesis_invalidation": "收盤跌破 Zone 3 下緣 126.8；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
     "bull_thesis": "產業動能 79、估值 70、低檔分數 60",
     "bear_thesis": "技術 42、成長 44",
-    "key_catalyst": "guidance（0，已反映 ?%）：Vistra (NYSE:VST) Stock Forecast & Analyst Predictions - Simply Wall St"
+    "key_catalyst": "guidance（0，已反映 ?%）：Vistra Corp. (VST) Stock Forecast & Price Prediction 2026–2030 - CoinCodex"
    },
    "batch_rank": 27,
    "rotation_view": {
@@ -7352,9 +7475,9 @@
      "3037.TW"
     ],
     "worse_than": [
-     "RMBS",
-     "P",
-     "WDC"
+     "5274.TWO",
+     "STX",
+     "RMBS"
     ]
    },
    "target_weight": 0.0323
@@ -7434,7 +7557,7 @@
     "technical": 100.0,
     "industry_momentum": null,
     "risk": 0.0,
-    "overextension": 20.380833493209025,
+    "overextension": 20.380833526217106,
     "ai_exposure": null,
     "quality": 65.0,
     "growth": 16.8,
@@ -7460,12 +7583,12 @@
     "60d": 0.24257012516980936,
     "120d": 0.35967569541656985,
     "252d": 0.4888681856775463,
-    "756d": 0.8828937993569619
+    "756d": 0.8828939906503754
    },
    "low_entry": {
     "in_zone": false,
     "dd_52w": -0.014187778032151543,
-    "ret_3y": 0.8828937993569619,
+    "ret_3y": 0.8828939906503754,
     "score": 3.8,
     "long_term_broken": false
    },
@@ -7476,8 +7599,8 @@
     "vs_SPY_252d": 0.42420070301740753,
     "vs_QQQ_20d": 0.016089517890975458,
     "vs_QQQ_60d": 0.3689210554945703,
-    "vs_QQQ_120d": 0.4262340325537052,
-    "vs_QQQ_252d": 0.41378850348916596,
+    "vs_QQQ_120d": 0.4262339522833002,
+    "vs_QQQ_252d": 0.413788609967763,
     "vs_ind_20d": 0.029929977187571732,
     "vs_ind_60d": 0.3110109097880598,
     "vs_ind_120d": 0.3885066527388311,
@@ -7491,13 +7614,13 @@
     "dist_ma20": 0.012962899814455975,
     "dist_ma50": 0.06402406936547722,
     "dist_52w_high": -0.014187778032151543,
-    "rsi14": 61.80450631325936,
+    "rsi14": 61.8045063141083,
     "volume_spike": 0.8941122608772559,
     "up_volume_ratio": 0.5854022606558328,
     "breakout": false
    },
-   "vol_63": 0.18394502573817975,
-   "beta": 0.13850276500453293,
+   "vol_63": 0.18394502573817945,
+   "beta": 0.13850245567013625,
    "downside_risk": 0.014187778032151543,
    "coverage": 0.92,
    "entry": {
@@ -7574,9 +7697,24 @@
       "direction": 0,
       "magnitude": 42,
       "duration": "medium",
-      "title": "Why Is Motorola (MSI) Up 9.4% Since Last Earnings Report? - Eastern Progress",
+      "title": "Why Is Motorola (MSI) Up 9.4% Since Last Earnings Report? - Nasdaq",
       "published": "2026-12-04",
       "age_days": 28,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "guidance",
+       "analyst_revision"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Motorola Solutions (MSI) Stock Forecast and Price Target 2027 $MSI - MarketBeat",
+      "published": "2026-12-30",
+      "age_days": 2,
       "priced_in": null,
       "effective": 0.0
      },
@@ -7649,7 +7787,7 @@
      "MRVL"
     ]
    },
-   "target_weight": 0.083
+   "target_weight": 0.0829
   },
   {
    "ticker": "2360.TW",
@@ -7721,7 +7859,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 86.56089278825785,
+    "price_risk": 86.56089278825783,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -7747,7 +7885,7 @@
     "positioning": 100.0,
     "catalyst": null,
     "low_entry": 100.0,
-    "price_risk": 86.56089278825785,
+    "price_risk": 86.56089278825783,
     "fundamental_uncertainty": 0,
     "earnings": 56.3,
     "ai": null,
@@ -7800,8 +7938,8 @@
     "up_volume_ratio": 0.2776088334788886,
     "breakout": false
    },
-   "vol_63": 0.9186867470336744,
-   "beta": 1.478627851907596,
+   "vol_63": 0.9186867470336749,
+   "beta": 1.4786278519075955,
    "downside_risk": 0.6319608412145692,
    "coverage": 0.85,
    "entry": {
@@ -7954,7 +8092,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 82.84039029951225,
+    "price_risk": 82.84039029951228,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -7980,7 +8118,7 @@
     "positioning": null,
     "catalyst": 50.0,
     "low_entry": 100.0,
-    "price_risk": 82.84039029951225,
+    "price_risk": 82.84039029951228,
     "fundamental_uncertainty": 0,
     "earnings": 71.6,
     "ai": null,
@@ -8033,8 +8171,8 @@
     "up_volume_ratio": 0.480496167043683,
     "breakout": false
    },
-   "vol_63": 0.8426883945359455,
-   "beta": 1.475877792315883,
+   "vol_63": 0.8426883945359451,
+   "beta": 1.475877792315886,
    "downside_risk": 0.7070175438596491,
    "coverage": 0.92,
    "entry": {
@@ -8243,12 +8381,12 @@
     "60d": -0.49947309685778385,
     "120d": -0.36832846040253775,
     "252d": 0.0964609801209364,
-    "756d": 0.9707274835380078
+    "756d": 0.9707276211955749
    },
    "low_entry": {
     "in_zone": true,
     "dd_52w": -0.5546679193247769,
-    "ret_3y": 0.9707274835380078,
+    "ret_3y": 0.9707276211955749,
     "score": 100.0,
     "long_term_broken": false
    },
@@ -8259,10 +8397,10 @@
     "vs_SPY_252d": 0.031793497460797626,
     "vs_QQQ_20d": -0.10296842857510613,
     "vs_QQQ_60d": -0.3731221665330229,
-    "vs_QQQ_120d": -0.3017701232654024,
-    "vs_QQQ_252d": 0.021381297932556054,
-    "vs_ind_20d": -0.05617508554644435,
-    "vs_ind_60d": -0.18301970217506014,
+    "vs_QQQ_120d": -0.3017702035358074,
+    "vs_QQQ_252d": 0.021381404411153104,
+    "vs_ind_20d": -0.056175021739845676,
+    "vs_ind_60d": -0.18301976833556055,
     "vs_ind_120d": -0.10659430244355939,
     "vs_ind_252d": -0.09355101409326227,
     "vs_theme_20d": -0.02574283719971146,
@@ -8274,13 +8412,13 @@
     "dist_ma20": -0.0583433396059716,
     "dist_ma50": -0.12299429691496377,
     "dist_52w_high": -0.5546679193247769,
-    "rsi14": 42.47337452995893,
+    "rsi14": 42.473374530002786,
     "volume_spike": 0.6818408950533851,
     "up_volume_ratio": 0.3650025820012242,
     "breakout": false
    },
-   "vol_63": 0.9064631649307093,
-   "beta": 3.2403105501445113,
+   "vol_63": 0.9064631649307086,
+   "beta": 3.240306673671685,
    "downside_risk": 0.5546679193247769,
    "coverage": 1.0,
    "entry": {
@@ -8388,7 +8526,7 @@
       "duration": "long",
       "title": "Corgi TER 2x Daily ETF TERC Stock Forecast & Price Target - Yahoo Finance",
       "published": "2026-12-21",
-      "age_days": 10,
+      "age_days": 11,
       "priced_in": null,
       "effective": 0.0
      }
@@ -8491,7 +8629,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 0.12827082693748157,
+    "price_risk": 0.1282708269374887,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -8508,7 +8646,7 @@
     "technical": 99.12280701754386,
     "industry_momentum": null,
     "risk": 0.1,
-    "overextension": 28.993339380326592,
+    "overextension": 28.993339422397618,
     "ai_exposure": null,
     "quality": 94.9,
     "growth": 19.0,
@@ -8517,7 +8655,7 @@
     "positioning": 83.5,
     "catalyst": 48.4,
     "low_entry": 1.1,
-    "price_risk": 0.12827082693748157,
+    "price_risk": 0.1282708269374887,
     "fundamental_uncertainty": 0,
     "earnings": 42.5,
     "ai": null,
@@ -8534,12 +8672,12 @@
     "60d": 0.19720760181721042,
     "120d": 0.30195551973116563,
     "252d": 0.44022642966693293,
-    "756d": 0.7273632309899625
+    "756d": 0.7273629708098479
    },
    "low_entry": {
     "in_zone": false,
     "dd_52w": -0.0041826751163610565,
-    "ret_3y": 0.7273632309899625,
+    "ret_3y": 0.7273629708098479,
     "score": 1.1,
     "long_term_broken": false
    },
@@ -8550,8 +8688,8 @@
     "vs_SPY_252d": 0.37555894700679415,
     "vs_QQQ_20d": 0.0515028036759444,
     "vs_QQQ_60d": 0.3235585321419714,
-    "vs_QQQ_120d": 0.36851385686830096,
-    "vs_QQQ_252d": 0.3651467474785526,
+    "vs_QQQ_120d": 0.36851377659789597,
+    "vs_QQQ_252d": 0.36514685395714963,
     "vs_ind_20d": 0.06534326297254067,
     "vs_ind_60d": 0.26564838643546085,
     "vs_ind_120d": 0.3307864770534269,
@@ -8565,13 +8703,13 @@
     "dist_ma20": 0.04857111453699736,
     "dist_ma50": 0.09278110345490886,
     "dist_52w_high": -0.0041826751163610565,
-    "rsi14": 69.35750943183183,
+    "rsi14": 69.35750939653482,
     "volume_spike": 0.5047925782402833,
     "up_volume_ratio": 0.6738227284473334,
     "breakout": false
    },
-   "vol_63": 0.20199532397458306,
-   "beta": 0.10309026237163035,
+   "vol_63": 0.20199532397458317,
+   "beta": 0.10309038233508194,
    "downside_risk": 0.0041826751163610565,
    "coverage": 0.92,
    "entry": {
@@ -8630,7 +8768,7 @@
       "effective": -3.8
      }
     ],
-    "news_count": 20,
+    "news_count": 18,
     "key_catalyst": "analyst_revision（-，已反映 0%）：Verisign: Rich Multiples Erode The Illusion Of Safety (Rating Downgrade) (NASDAQ:VRSN) - Seeking Alpha",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
@@ -8670,7 +8808,7 @@
      "2368.TW"
     ]
    },
-   "target_weight": 0.0613
+   "target_weight": 0.0612
   },
   {
    "ticker": "CEG",
@@ -8731,7 +8869,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 47.01743585667032,
+    "price_risk": 47.01741770674053,
     "fundamental_uncertainty": {
      "score": 25,
      "evidence": [
@@ -8759,7 +8897,7 @@
     "positioning": 86.1,
     "catalyst": 31.1,
     "low_entry": 71.0,
-    "price_risk": 47.01743585667032,
+    "price_risk": 47.01741770674053,
     "fundamental_uncertainty": 25,
     "earnings": 67.1,
     "ai": 65.0,
@@ -8776,12 +8914,12 @@
     "60d": -0.10916165691916957,
     "120d": 0.04056840669354411,
     "252d": -0.24732487983181828,
-    "756d": 1.3150293503060357
+    "756d": 1.315029044253106
    },
    "low_entry": {
     "in_zone": false,
-    "dd_52w": -0.26608779794822335,
-    "ret_3y": 1.3150293503060357,
+    "dd_52w": -0.26608785946616154,
+    "ret_3y": 1.315029044253106,
     "score": 71.0,
     "long_term_broken": false
    },
@@ -8792,8 +8930,8 @@
     "vs_SPY_252d": -0.31199236249195705,
     "vs_QQQ_20d": 0.027083976975434076,
     "vs_QQQ_60d": 0.0171892734055914,
-    "vs_QQQ_120d": 0.10712674383067944,
-    "vs_QQQ_252d": -0.3224045620201986,
+    "vs_QQQ_120d": 0.10712666356027445,
+    "vs_QQQ_252d": -0.3224044555416016,
     "vs_ind_20d": 0.0575880031014776,
     "vs_ind_60d": -0.15313640136086581,
     "vs_ind_120d": 0.09380652187373772,
@@ -8801,20 +8939,20 @@
     "vs_theme_20d": 0.04694071065220408,
     "vs_theme_60d": 0.058515017312517625,
     "vs_theme_120d": 0.21251238777114795,
-    "vs_theme_252d": -0.379771546540794
+    "vs_theme_252d": -0.3797715421148321
    },
    "technical_detail": {
     "dist_ma20": 0.031080042716713274,
     "dist_ma50": 0.034771565680344674,
-    "dist_52w_high": -0.26608779794822335,
-    "rsi14": 52.65198291078464,
+    "dist_52w_high": -0.26608785946616154,
+    "rsi14": 52.65198291078492,
     "volume_spike": 0.4443878951844585,
     "up_volume_ratio": 0.5913266530006979,
     "breakout": false
    },
-   "vol_63": 0.5998046342620832,
-   "beta": 1.2732934636930362,
-   "downside_risk": 0.26608779794822335,
+   "vol_63": 0.5998046342620826,
+   "beta": 1.2732917336461265,
+   "downside_risk": 0.26608785946616154,
    "coverage": 1.0,
    "entry": {
     "zone_1": {
@@ -8946,8 +9084,8 @@
      "NRG"
     ],
     "worse_than": [
+     "2368.TW",
      "ACN",
-     "2344.TW",
      "2337.TW"
     ]
    },
@@ -9068,8 +9206,8 @@
     "vs_SPY_252d": 0.0592136830309431,
     "vs_QQQ_20d": 0.005198617901662983,
     "vs_QQQ_60d": 0.14780170436439022,
-    "vs_QQQ_120d": 0.638396977447859,
-    "vs_QQQ_252d": 0.048801483502701526,
+    "vs_QQQ_120d": 0.638396897177454,
+    "vs_QQQ_252d": 0.048801589981298577,
     "vs_ind_20d": 0.019039077198259258,
     "vs_ind_60d": 0.08989155865787968,
     "vs_ind_120d": 0.6006695976329849,
@@ -9089,7 +9227,7 @@
     "breakout": false
    },
    "vol_63": 0.6714842682444067,
-   "beta": 0.29221906184712604,
+   "beta": 0.292219971420955,
    "downside_risk": 0.00025357802697256737,
    "coverage": 0.92,
    "entry": {
@@ -9202,15 +9340,15 @@
      },
      {
       "categories": [
-       "government_contract"
+       "m_and_a"
       ],
-      "category": "government_contract",
+      "category": "m_and_a",
       "direction": 0,
-      "magnitude": 36,
+      "magnitude": 42,
       "duration": "long",
-      "title": "PTC Therapeutics Director Jacobson Granted Stock Awards - StockTitan",
-      "published": "2026-12-29",
-      "age_days": 3,
+      "title": "PTC Rallies Premarket After Schneider Electric Agrees To $22.6B Buyout - Stocktwits",
+      "published": "2027-01-01",
+      "age_days": 1,
       "priced_in": null,
       "effective": 0.0
      },
@@ -9230,20 +9368,20 @@
      },
      {
       "categories": [
-       "m_and_a"
+       "major_customer"
       ],
-      "category": "m_and_a",
+      "category": "major_customer",
       "direction": 0,
-      "magnitude": 42,
-      "duration": "long",
-      "title": "Raymond vs Azad Engineering vs PTC Industries: Which is a better defence stock to buy? Experts' views, target, stoploss - Livemint",
-      "published": "2026-12-06",
-      "age_days": 26,
+      "magnitude": 33,
+      "duration": "medium",
+      "title": "PTC Industries’ prototype development pipeline should not be treated as order book - Livemint",
+      "published": "2026-12-14",
+      "age_days": 18,
       "priced_in": null,
       "effective": 0.0
      }
     ],
-    "news_count": 40,
+    "news_count": 39,
     "key_catalyst": "guidance（0，已反映 ?%）：Ptc Stock Price Forecast. Should You Buy PTC? - StockInvest.us",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
@@ -9278,7 +9416,7 @@
      "AMAT"
     ],
     "worse_than": [
-     "2337.TW",
+     "2344.TW",
      "6274.TWO",
      "ORCL"
     ]
@@ -9414,8 +9552,8 @@
     "vs_SPY_252d": 0.0026256589955935272,
     "vs_QQQ_20d": -0.12291540274087664,
     "vs_QQQ_60d": -0.30022407836138176,
-    "vs_QQQ_120d": -0.3623209900401573,
-    "vs_QQQ_252d": -0.007786540532648045,
+    "vs_QQQ_120d": -0.36232107031056227,
+    "vs_QQQ_252d": -0.007786434054050995,
     "vs_ind_20d": -0.1217244903431226,
     "vs_ind_60d": -0.2346856403548233,
     "vs_ind_120d": -0.33040648702458086,
@@ -9435,7 +9573,7 @@
     "breakout": false
    },
    "vol_63": 1.0320509929463977,
-   "beta": 2.778399792909283,
+   "beta": 2.778393856818075,
    "downside_risk": 0.5942583829402164,
    "coverage": 1.0,
    "entry": {
@@ -9526,6 +9664,20 @@
       "direction": -1,
       "magnitude": 70,
       "duration": "medium",
+      "title": "Ciena (NYSE:CIEN) Falls as Q4 Earnings Miss Overshadows Inline Revenue - ChartMill",
+      "published": "2026-12-10",
+      "age_days": 22,
+      "priced_in": 15,
+      "effective": -21.4
+     },
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": -1,
+      "magnitude": 70,
+      "duration": "medium",
       "title": "Ciena Stock Has Been Cut in Half. Is It a Buy Before Thursday’s Earnings? - 24/7 Wall St.",
       "published": "2026-12-07",
       "age_days": 25,
@@ -9573,20 +9725,6 @@
       "age_days": 22,
       "priced_in": null,
       "effective": 0.0
-     },
-     {
-      "categories": [
-       "earnings"
-      ],
-      "category": "earnings",
-      "direction": 0,
-      "magnitude": 42,
-      "duration": "medium",
-      "title": "Will Earnings Put Ciena Back in the Game? for NYSE:CIEN by ColmexPro - TradingView",
-      "published": "2026-12-06",
-      "age_days": 26,
-      "priced_in": null,
-      "effective": 0.0
      }
     ],
     "news_count": 39,
@@ -9624,7 +9762,7 @@
      "AMAT"
     ],
     "worse_than": [
-     "2337.TW",
+     "2344.TW",
      "6274.TWO",
      "ORCL"
     ]
@@ -9762,8 +9900,8 @@
     "vs_SPY_252d": 0.32936533351066455,
     "vs_QQQ_20d": 0.09141754985300254,
     "vs_QQQ_60d": -0.16537749967994253,
-    "vs_QQQ_120d": -0.2695806495755818,
-    "vs_QQQ_252d": 0.318953133982423,
+    "vs_QQQ_120d": -0.2695807298459868,
+    "vs_QQQ_252d": 0.31895324046102,
     "vs_ind_20d": 0.10525800914959882,
     "vs_ind_60d": -0.22328764538645307,
     "vs_ind_120d": -0.3073080293904559,
@@ -9783,7 +9921,7 @@
     "breakout": false
    },
    "vol_63": 0.92153155190504,
-   "beta": 2.901206163188697,
+   "beta": 2.901201961777499,
    "downside_risk": 0.4695502108004391,
    "coverage": 0.92,
    "entry": {
@@ -9837,6 +9975,20 @@
       "age_days": 8,
       "priced_in": 9,
       "effective": 10.5
+     },
+     {
+      "categories": [
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Flextronics International Stock Price Forecast. Should You Buy FLEX? - StockInvest.us",
+      "published": "2026-12-30",
+      "age_days": 2,
+      "priced_in": null,
+      "effective": 0.0
      },
      {
       "categories": [
@@ -10083,7 +10235,7 @@
     "breakout": false
    },
    "vol_63": 0.6640133504109571,
-   "beta": 1.2149059216797415,
+   "beta": 1.2149059216797424,
    "downside_risk": 0.5270561105972096,
    "coverage": 0.85,
    "entry": {
@@ -10238,7 +10390,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 89.42326026962617,
+    "price_risk": 89.42326026962618,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -10263,7 +10415,7 @@
     "positioning": 100.0,
     "catalyst": 50.0,
     "low_entry": 100.0,
-    "price_risk": 89.42326026962617,
+    "price_risk": 89.42326026962618,
     "fundamental_uncertainty": 0,
     "earnings": 75.5,
     "ai": 55.0,
@@ -10316,8 +10468,8 @@
     "up_volume_ratio": 0.4703376871602551,
     "breakout": false
    },
-   "vol_63": 1.0003940212296558,
-   "beta": 1.6961677804915887,
+   "vol_63": 1.0003940212296556,
+   "beta": 1.6961677804915893,
    "downside_risk": 0.5267924528301886,
    "coverage": 1.0,
    "entry": {
@@ -10375,7 +10527,7 @@
       "effective": 0.0
      }
     ],
-    "news_count": 7,
+    "news_count": 6,
     "key_catalyst": "major_customer（0，已反映 ?%）：Japanese Maker's Order Visibility Stretches to 2035; Taiwan's Big Three ABF Substrate Stocks Hit Limit-Up in Unison as Unimicron Reclaims NT$600 Mark - BigGo Finance",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
@@ -10484,7 +10636,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 83.10469036123555,
+    "price_risk": 83.10469036123558,
     "fundamental_uncertainty": {
      "score": 10,
      "evidence": [
@@ -10512,7 +10664,7 @@
     "positioning": null,
     "catalyst": 50.0,
     "low_entry": 100.0,
-    "price_risk": 83.10469036123555,
+    "price_risk": 83.10469036123558,
     "fundamental_uncertainty": 10,
     "earnings": 39.5,
     "ai": 60.0,
@@ -10554,7 +10706,7 @@
     "vs_theme_20d": -0.10435428268363822,
     "vs_theme_60d": -0.2140245025021339,
     "vs_theme_120d": -0.49081126905302674,
-    "vs_theme_252d": -0.31230525715857715
+    "vs_theme_252d": -0.3123054181929308
    },
    "technical_detail": {
     "dist_ma20": 0.05737316263632053,
@@ -10566,7 +10718,7 @@
     "breakout": false
    },
    "vol_63": 0.8394991123433077,
-   "beta": 1.5115465185765986,
+   "beta": 1.5115465185766006,
    "downside_risk": 0.5552260385361563,
    "coverage": 1.0,
    "entry": {
@@ -10646,12 +10798,12 @@
       "duration": "long",
       "title": "Delta Electronics stock: US subsidiary plans USD 64.5 million property purchase - AD HOC NEWS",
       "published": "2026-12-25",
-      "age_days": 7,
+      "age_days": 8,
       "priced_in": null,
       "effective": 0.0
      }
     ],
-    "news_count": 8,
+    "news_count": 9,
     "key_catalyst": "earnings（0，已反映 ?%）：Delta Electronics FY2026 Q3 Earnings Call: AI Data Center Revenue Share Tops 50%, Taiwan's Delta Electronics Posts 31% Q3 Revenue Growth, But Gross Margin Weighed Down by Inventory Provision - finance.biggo.com",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
@@ -10760,7 +10912,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 95.55646522563285,
+    "price_risk": 95.55646522563288,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -10786,7 +10938,7 @@
     "positioning": 94.3,
     "catalyst": 52.1,
     "low_entry": 100.0,
-    "price_risk": 95.55646522563285,
+    "price_risk": 95.55646522563288,
     "fundamental_uncertainty": 0,
     "earnings": 69.1,
     "ai": 50.0,
@@ -10803,12 +10955,12 @@
     "60d": -0.48316841028104784,
     "120d": -0.47639360527806074,
     "252d": -0.004045141521296092,
-    "756d": 1.2173760421323556
+    "756d": 1.2173762598575886
    },
    "low_entry": {
     "in_zone": true,
     "dd_52w": -0.6013471765944352,
-    "ret_3y": 1.2173760421323556,
+    "ret_3y": 1.2173762598575886,
     "score": 100.0,
     "long_term_broken": false
    },
@@ -10819,10 +10971,10 @@
     "vs_SPY_252d": -0.06871262418143487,
     "vs_QQQ_20d": -0.13082140430305278,
     "vs_QQQ_60d": -0.3568174799562869,
-    "vs_QQQ_120d": -0.4098352681409254,
-    "vs_QQQ_252d": -0.07912482370967644,
-    "vs_ind_20d": -0.084028061274391,
-    "vs_ind_60d": -0.16671501559832413,
+    "vs_QQQ_120d": -0.4098353484113304,
+    "vs_QQQ_252d": -0.07912471723107939,
+    "vs_ind_20d": -0.08402799746779233,
+    "vs_ind_60d": -0.16671508175882455,
     "vs_ind_120d": -0.21465944731908237,
     "vs_ind_252d": -0.19405713573549477,
     "vs_theme_20d": -0.06055905685964477,
@@ -10834,13 +10986,13 @@
     "dist_ma20": -0.071925909104673,
     "dist_ma50": -0.16055746772451818,
     "dist_52w_high": -0.6013471765944352,
-    "rsi14": 39.63037387053933,
+    "rsi14": 39.630373870229676,
     "volume_spike": 0.7410252663008358,
     "up_volume_ratio": 0.3622540152913215,
     "breakout": false
    },
-   "vol_63": 0.8308783479542887,
-   "beta": 3.156804317273601,
+   "vol_63": 0.830878347954289,
+   "beta": 3.1568009979555525,
    "downside_risk": 0.6013471765944352,
    "coverage": 1.0,
    "entry": {
@@ -10905,7 +11057,21 @@
       "duration": "long",
       "title": "Lam Research (LRCX) Stock May Be Near Fair Value After Export Control Law - Yahoo Finance",
       "published": "2026-12-29",
-      "age_days": 2,
+      "age_days": 3,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "capacity_expansion"
+      ],
+      "category": "capacity_expansion",
+      "direction": 0,
+      "magnitude": 27,
+      "duration": "long",
+      "title": "Lam Research Corporation (LRCX) Lagged in Q3 as Investors Question Pace of AI CapEx Returns - Yahoo Finance",
+      "published": "2026-12-16",
+      "age_days": 16,
       "priced_in": null,
       "effective": 0.0
      }
@@ -11024,7 +11190,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 91.75537943377321,
+    "price_risk": 91.7553794337732,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -11050,7 +11216,7 @@
     "positioning": 89.2,
     "catalyst": 73.4,
     "low_entry": 100.0,
-    "price_risk": 91.75537943377321,
+    "price_risk": 91.7553794337732,
     "fundamental_uncertainty": 0,
     "earnings": 63.8,
     "ai": 50.0,
@@ -11083,10 +11249,10 @@
     "vs_SPY_252d": 0.020379458056262845,
     "vs_QQQ_20d": -0.08267612429667248,
     "vs_QQQ_60d": -0.19278710013201006,
-    "vs_QQQ_120d": -0.3278400381875368,
-    "vs_QQQ_252d": 0.009967258528021272,
-    "vs_ind_20d": -0.0358827812680107,
-    "vs_ind_60d": -0.002684635774047317,
+    "vs_QQQ_120d": -0.3278401184579418,
+    "vs_QQQ_252d": 0.009967365006618323,
+    "vs_ind_20d": -0.03588271746141203,
+    "vs_ind_60d": -0.0026847019345477285,
     "vs_ind_120d": -0.13266421736569378,
     "vs_ind_252d": -0.10496505349779706,
     "vs_theme_20d": -0.0003774568516693999,
@@ -11103,8 +11269,8 @@
     "up_volume_ratio": 0.43868780707146127,
     "breakout": false
    },
-   "vol_63": 0.7717503467475834,
-   "beta": 2.816855467444188,
+   "vol_63": 0.7717503467475831,
+   "beta": 2.816853193847958,
    "downside_risk": 0.5538929106036696,
    "coverage": 1.0,
    "entry": {
@@ -11158,6 +11324,20 @@
       "age_days": 3,
       "priced_in": 0,
       "effective": 60.9
+     },
+     {
+      "categories": [
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Kla Stock Price Forecast. Should You Buy KLAC? - StockInvest.us",
+      "published": "2026-12-30",
+      "age_days": 2,
+      "priced_in": null,
+      "effective": 0.0
      },
      {
       "categories": [
@@ -11218,9 +11398,9 @@
    "batch_rank": 41,
    "rotation_view": {
     "better_than": [
-     "ARM",
      "2474.TW",
-     "6488.TWO"
+     "6488.TWO",
+     "OKLO"
     ],
     "worse_than": [
      "CEG",
@@ -11297,7 +11477,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 60.684212327183396,
+    "price_risk": 60.68419595364323,
     "fundamental_uncertainty": {
      "score": 20,
      "evidence": [
@@ -11325,7 +11505,7 @@
     "positioning": 91.8,
     "catalyst": 50.0,
     "low_entry": 92.4,
-    "price_risk": 60.684212327183396,
+    "price_risk": 60.68419595364323,
     "fundamental_uncertainty": 20,
     "earnings": 58.2,
     "ai": 45.0,
@@ -11341,7 +11521,7 @@
     "20d": 0.030359638478534734,
     "60d": 0.017289039679281526,
     "120d": -0.2417174633268856,
-    "252d": -0.3366556240543056,
+    "252d": -0.3366556880789022,
     "756d": 1.1725646386582675
    },
    "low_entry": {
@@ -11355,31 +11535,31 @@
     "vs_SPY_20d": 0.048078142229070475,
     "vs_SPY_60d": 0.08572982429753195,
     "vs_SPY_120d": -0.21288650600462433,
-    "vs_SPY_252d": -0.4013231067144444,
+    "vs_SPY_252d": -0.401323170739041,
     "vs_QQQ_20d": 0.0342376829324742,
     "vs_QQQ_60d": 0.1436399700040425,
-    "vs_QQQ_120d": -0.17515912618975027,
-    "vs_QQQ_252d": -0.41173530624268595,
+    "vs_QQQ_120d": -0.17515920646015526,
+    "vs_QQQ_252d": -0.4117352637886855,
     "vs_ind_20d": 0.06474170905851773,
     "vs_ind_60d": -0.02668570476241472,
     "vs_ind_120d": -0.18847934814669198,
-    "vs_ind_252d": -0.35776635455860506,
+    "vs_ind_252d": -0.3577664185832017,
     "vs_theme_20d": 0.05498862985387422,
     "vs_theme_60d": 0.2007720509857751,
     "vs_theme_120d": -0.10505921600183549,
-    "vs_theme_252d": -0.48026863379109225
+    "vs_theme_252d": -0.48026870139280153
    },
    "technical_detail": {
     "dist_ma20": 0.011072943849255612,
     "dist_ma50": 0.06975874149426553,
     "dist_52w_high": -0.42352256677867817,
-    "rsi14": 53.81140042864099,
+    "rsi14": 53.811400427847154,
     "volume_spike": 0.53192991679332,
     "up_volume_ratio": 0.47777996006878454,
     "breakout": false
    },
-   "vol_63": 0.6244523536721921,
-   "beta": 1.294168578286191,
+   "vol_63": 0.6244523536721922,
+   "beta": 1.2941673338971384,
    "downside_risk": 0.42352256677867817,
    "coverage": 1.0,
    "entry": {
@@ -11436,20 +11616,6 @@
      },
      {
       "categories": [
-       "earnings"
-      ],
-      "category": "earnings",
-      "direction": 0,
-      "magnitude": 42,
-      "duration": "medium",
-      "title": "NRG (NRG) Down 0% Since Last Earnings Report: Can It Rebound? - Nasdaq",
-      "published": "2026-12-09",
-      "age_days": 23,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
        "earnings",
        "guidance",
        "government_contract"
@@ -11461,6 +11627,20 @@
       "title": "NRG Fell 35% Despite Stronger Earnings. What Does Its 2027 Outlook Say? - Yahoo Finance",
       "published": "2026-12-05",
       "age_days": 27,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "earnings"
+      ],
+      "category": "earnings",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "medium",
+      "title": "NRG (NRG) Down 0% Since Last Earnings Report: Can It Rebound? - Yahoo Finance",
+      "published": "2026-12-09",
+      "age_days": 23,
       "priced_in": null,
       "effective": 0.0
      },
@@ -11602,7 +11782,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 92.05612367237592,
+    "price_risk": 92.05612367237595,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -11628,7 +11808,7 @@
     "positioning": 93.8,
     "catalyst": 50.0,
     "low_entry": 100.0,
-    "price_risk": 92.05612367237592,
+    "price_risk": 92.05612367237595,
     "fundamental_uncertainty": 0,
     "earnings": 53.2,
     "ai": 50.0,
@@ -11661,10 +11841,10 @@
     "vs_SPY_252d": 0.04197145760125642,
     "vs_QQQ_20d": -0.13194908249625148,
     "vs_QQQ_60d": -0.3330353385709025,
-    "vs_QQQ_120d": -0.4346881329877287,
-    "vs_QQQ_252d": 0.03155925807301485,
-    "vs_ind_20d": -0.0851557394675897,
-    "vs_ind_60d": -0.14293287421293976,
+    "vs_QQQ_120d": -0.43468821325813367,
+    "vs_QQQ_252d": 0.0315593645516119,
+    "vs_ind_20d": -0.08515567566099103,
+    "vs_ind_60d": -0.14293294037344018,
     "vs_ind_120d": -0.23951231216588564,
     "vs_ind_252d": -0.08337305395280348,
     "vs_theme_20d": -0.06196865460114315,
@@ -11676,13 +11856,13 @@
     "dist_ma20": -0.07226688958740868,
     "dist_ma50": -0.1583620843159511,
     "dist_52w_high": -0.6030735722367935,
-    "rsi14": 39.170472859824734,
+    "rsi14": 39.17047285986442,
     "volume_spike": 0.7900259173214098,
     "up_volume_ratio": 0.5018634834836166,
     "breakout": false
    },
-   "vol_63": 0.7764285904591808,
-   "beta": 2.873862939004576,
+   "vol_63": 0.7764285904591812,
+   "beta": 2.8738608100909486,
    "downside_risk": 0.6030735722367935,
    "coverage": 1.0,
    "entry": {
@@ -11753,20 +11933,6 @@
      },
      {
       "categories": [
-       "earnings"
-      ],
-      "category": "earnings",
-      "direction": 0,
-      "magnitude": 42,
-      "duration": "medium",
-      "title": "Applied Materials (AMAT) Reports Q4 Earnings: What Key Metrics Have to Say - Yahoo Finance",
-      "published": "2026-12-14",
-      "age_days": 18,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
        "capacity_expansion"
       ],
       "category": "capacity_expansion",
@@ -11789,7 +11955,7 @@
       "duration": "long",
       "title": "Applied Materials Stock Price Forecast — AMAT ($288.30) $350 Upside Target on China Export Law - TradingNEWS",
       "published": "2026-12-31",
-      "age_days": 0,
+      "age_days": 1,
       "priced_in": null,
       "effective": 0.0
      },
@@ -11916,7 +12082,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 91.59158098280896,
+    "price_risk": 91.59158098280889,
     "fundamental_uncertainty": {
      "score": 0,
      "evidence": [],
@@ -11942,7 +12108,7 @@
     "positioning": 87.7,
     "catalyst": 50.0,
     "low_entry": 100.0,
-    "price_risk": 91.59158098280896,
+    "price_risk": 91.59158098280889,
     "fundamental_uncertainty": 0,
     "earnings": 63.2,
     "ai": null,
@@ -11959,12 +12125,12 @@
     "60d": -0.3923146335548914,
     "120d": -0.43818502891877087,
     "252d": 0.16164655481408796,
-    "756d": 2.5558568715686913
+    "756d": 2.5558571069917915
    },
    "low_entry": {
     "in_zone": true,
-    "dd_52w": -0.5976614711411221,
-    "ret_3y": 2.5558568715686913,
+    "dd_52w": -0.5976614470290927,
+    "ret_3y": 2.5558571069917915,
     "score": 100.0,
     "long_term_broken": false
    },
@@ -11975,8 +12141,8 @@
     "vs_SPY_252d": 0.09697907215394919,
     "vs_QQQ_20d": -0.11095821693057306,
     "vs_QQQ_60d": -0.2659637032301304,
-    "vs_QQQ_120d": -0.37162669178163554,
-    "vs_QQQ_252d": 0.08656687262570761,
+    "vs_QQQ_120d": -0.37162677205204053,
+    "vs_QQQ_252d": 0.08656697910430466,
     "vs_ind_20d": -0.09711775763397679,
     "vs_ind_60d": -0.32387384893664095,
     "vs_ind_120d": -0.4093540715965096,
@@ -11989,15 +12155,15 @@
    "technical_detail": {
     "dist_ma20": -0.04276888483581287,
     "dist_ma50": -0.08478179421077259,
-    "dist_52w_high": -0.5976614711411221,
-    "rsi14": 42.30994901831522,
+    "dist_52w_high": -0.5976614470290927,
+    "rsi14": 42.309949019579314,
     "volume_spike": 1.1796133453503195,
     "up_volume_ratio": 0.3591086143161555,
     "breakout": false
    },
-   "vol_63": 0.7692023708436948,
-   "beta": 2.9378727270442413,
-   "downside_risk": 0.5976614711411221,
+   "vol_63": 0.769202370843694,
+   "beta": 2.937867663341957,
+   "downside_risk": 0.5976614470290927,
    "coverage": 0.92,
    "entry": {
     "zone_1": {
@@ -12116,21 +12282,22 @@
    "theme": "AI Compute",
    "sub_theme": "CPU IP",
    "valuation_class": "A",
-   "opportunity": 42.3,
+   "opportunity": 42.8,
    "opportunity_detail": {
-    "score": 42.3,
-    "raw": 42.3,
+    "score": 42.8,
+    "raw": 42.8,
     "penalty": 0.0,
-    "coverage": 0.94,
+    "coverage": 1.0,
     "components_used": [
      "ai_exposure",
+     "catalyst",
      "earnings_acceleration",
      "growth",
      "momentum_rank",
      "quality",
      "valuation"
     ],
-    "validated_share": 0.25
+    "validated_share": 0.24
    },
    "status": "WAIT",
    "flags": [
@@ -12197,7 +12364,7 @@
     "earnings_acceleration": 47.4,
     "valuation": 29.1,
     "positioning": 60.5,
-    "catalyst": null,
+    "catalyst": 50.0,
     "low_entry": 100.0,
     "price_risk": 100.0,
     "fundamental_uncertainty": 0,
@@ -12232,16 +12399,16 @@
     "vs_SPY_252d": 0.4828699213995029,
     "vs_QQQ_20d": -0.00912396722708353,
     "vs_QQQ_60d": -0.3066210456702829,
-    "vs_QQQ_120d": -0.3596431974891251,
-    "vs_QQQ_252d": 0.47245772187126134,
-    "vs_ind_20d": 0.03766937580157825,
-    "vs_ind_60d": -0.11651858131232018,
+    "vs_QQQ_120d": -0.3596432777595301,
+    "vs_QQQ_252d": 0.4724578283498584,
+    "vs_ind_20d": 0.037669439608176924,
+    "vs_ind_60d": -0.11651864747282059,
     "vs_ind_120d": -0.16446737666728206,
     "vs_ind_252d": 0.357525409845443,
     "vs_theme_20d": -0.004100259095989444,
     "vs_theme_60d": -0.11710840257666122,
-    "vs_theme_120d": -0.2546626935792786,
-    "vs_theme_252d": 0.03698899217261964
+    "vs_theme_120d": -0.25466268551625215,
+    "vs_theme_252d": 0.036988970465660076
    },
    "technical_detail": {
     "dist_ma20": -0.0071989133203262945,
@@ -12253,9 +12420,9 @@
     "breakout": false
    },
    "vol_63": 0.9268205159327347,
-   "beta": 3.557788078592981,
+   "beta": 3.5577814399588576,
    "downside_risk": 0.6096117942601591,
-   "coverage": 0.94,
+   "coverage": 1.0,
    "entry": {
     "zone_1": {
      "low": 153.68,
@@ -12294,10 +12461,70 @@
     }
    },
    "catalyst": {
-    "score": null,
-    "events": [],
-    "news_count": 0,
-    "note": "近 30 天無可分類事件（不當中性）"
+    "score": 50.0,
+    "events": [
+     {
+      "categories": [
+       "m_and_a"
+      ],
+      "category": "m_and_a",
+      "direction": 0,
+      "magnitude": 42,
+      "duration": "long",
+      "title": "1 Reason to Buy Arm Holdings Stock in December - Nasdaq",
+      "published": "2026-12-20",
+      "age_days": 12,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "hyperscaler_contract"
+      ],
+      "category": "hyperscaler_contract",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Arm stock jumps 11% on Anthropic partnership but sits far below its June high - Startup Fortune",
+      "published": "2026-12-19",
+      "age_days": 13,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "earnings",
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook - Yahoo Finance",
+      "published": "2026-12-16",
+      "age_days": 16,
+      "priced_in": null,
+      "effective": 0.0
+     },
+     {
+      "categories": [
+       "earnings",
+       "guidance"
+      ],
+      "category": "guidance",
+      "direction": 0,
+      "magnitude": 48,
+      "duration": "long",
+      "title": "Arm’s Next Growth Opportunity Could Change Its 2027 Earnings Outlook - 24/7 Wall St.",
+      "published": "2026-12-16",
+      "age_days": 16,
+      "priced_in": null,
+      "effective": 0.0
+     }
+    ],
+    "news_count": 39,
+    "key_catalyst": "m_and_a（0，已反映 ?%）：1 Reason to Buy Arm Holdings Stock in December - Nasdaq",
+    "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
    "positioning": {
     "score": 60.5,
@@ -12311,7 +12538,7 @@
    "sec_valuation": null,
    "shock": null,
    "holding": null,
-   "expected_excess_60d": -0.011550000000000005,
+   "expected_excess_60d": -0.010800000000000004,
    "narrative": {
     "why_now": "長線贏家（3 年 +134%）已自 52 週高點回落 61%，落入低檔布局區。低檔分數 100、品質 67、AI 曝險 65。",
     "why_not_chase": "估值分數僅 29",
@@ -12320,7 +12547,7 @@
     "thesis_invalidation": "收盤跌破 Zone 3 下緣 135.89；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
     "bull_thesis": "低檔分數 100、品質 67、AI 曝險 65",
     "bear_thesis": "技術 11、動能排名 21、估值 29",
-    "key_catalyst": "近 30 天無明確事件"
+    "key_catalyst": "m_and_a（0，已反映 ?%）：1 Reason to Buy Arm Holdings Stock in December - Nasdaq"
    },
    "batch_rank": 45,
    "rotation_view": {
@@ -12330,9 +12557,9 @@
      "OKLO"
     ],
     "worse_than": [
+     "3037.TW",
      "2308.TW",
-     "LRCX",
-     "KLAC"
+     "LRCX"
     ]
    },
    "target_weight": 0.0
@@ -12394,7 +12621,7 @@
    ],
    "low_price": null,
    "risk_detail": {
-    "price_risk": 9.888945988940005,
+    "price_risk": 9.88894598894002,
     "fundamental_uncertainty": {
      "score": 35,
      "evidence": [
@@ -12413,7 +12640,7 @@
     "technical": 67.3076923076923,
     "industry_momentum": null,
     "risk": 19.9,
-    "overextension": 26.95649249543111,
+    "overextension": 26.9564924954311,
     "ai_exposure": null,
     "quality": 11.4,
     "growth": 12.3,
@@ -12422,7 +12649,7 @@
     "positioning": 40.0,
     "catalyst": null,
     "low_entry": 40.9,
-    "price_risk": 9.888945988940005,
+    "price_risk": 9.88894598894002,
     "fundamental_uncertainty": 35,
     "earnings": 27.1,
     "ai": null,
@@ -12439,12 +12666,12 @@
     "60d": 0.015007171629806582,
     "120d": 0.07746916261171544,
     "252d": 0.18568734586624536,
-    "756d": 0.3100507004895803
+    "756d": 0.31005082730622635
    },
    "low_entry": {
     "in_zone": false,
     "dd_52w": -0.1533693197049314,
-    "ret_3y": 0.3100507004895803,
+    "ret_3y": 0.31005082730622635,
     "score": 40.9,
     "long_term_broken": false
    },
@@ -12470,13 +12697,13 @@
     "dist_ma20": 0.04817367591946131,
     "dist_ma50": 0.06728873020159787,
     "dist_52w_high": -0.1533693197049314,
-    "rsi14": 63.97274287678195,
+    "rsi14": 63.972742876781936,
     "volume_spike": 2.0143331940022247,
     "up_volume_ratio": 0.5032540542852575,
     "breakout": false
    },
-   "vol_63": 0.29156384239442457,
-   "beta": 0.3059546453424665,
+   "vol_63": 0.2915638423944248,
+   "beta": 0.305954645342467,
    "downside_risk": 0.1533693197049314,
    "coverage": 0.85,
    "entry": {
@@ -12519,7 +12746,7 @@
    "catalyst": {
     "score": null,
     "events": [],
-    "news_count": 1,
+    "news_count": 2,
     "note": "近 30 天無可分類事件（不當中性）"
    },
    "positioning": {
@@ -12628,7 +12855,7 @@
     ]
    },
    "risk_detail": {
-    "price_risk": 87.01677410799181,
+    "price_risk": 87.01677855447996,
     "fundamental_uncertainty": {
      "score": 35,
      "evidence": [
@@ -12648,7 +12875,7 @@
     "technical": 34.294871794871796,
     "industry_momentum": 25.806451612903224,
     "risk": 66.2,
-    "overextension": 48.75145081854029,
+    "overextension": 48.75145081999774,
     "ai_exposure": 25.0,
     "quality": 18.8,
     "growth": 41.6,
@@ -12657,7 +12884,7 @@
     "positioning": 66.7,
     "catalyst": null,
     "low_entry": 100.0,
-    "price_risk": 87.01677410799181,
+    "price_risk": 87.01677855447996,
     "fundamental_uncertainty": 35,
     "earnings": 28.9,
     "ai": 25.0,
@@ -12678,7 +12905,7 @@
    },
    "low_entry": {
     "in_zone": true,
-    "dd_52w": -0.5952134747335656,
+    "dd_52w": -0.5952134416185284,
     "ret_3y": 0.23781119892408786,
     "score": 100.0,
     "long_term_broken": false
@@ -12704,15 +12931,15 @@
    "technical_detail": {
     "dist_ma20": 0.12710323824458225,
     "dist_ma50": 0.03110728251360273,
-    "dist_52w_high": -0.5952134747335656,
-    "rsi14": 56.78578593791704,
+    "dist_52w_high": -0.5952134416185284,
+    "rsi14": 56.78578593935829,
     "volume_spike": 2.5477601524470574,
     "up_volume_ratio": 0.48504249995094434,
     "breakout": false
    },
-   "vol_63": 0.9850927178046003,
-   "beta": 1.5132748322073766,
-   "downside_risk": 0.5952134747335656,
+   "vol_63": 0.9850927178045996,
+   "beta": 1.5132751701404765,
+   "downside_risk": 0.5952134416185284,
    "coverage": 0.94,
    "entry": {
     "zone_1": {
@@ -12927,8 +13154,8 @@
     "vs_SPY_252d": -0.7960274514778394,
     "vs_QQQ_20d": -0.14779746206148936,
     "vs_QQQ_60d": -0.3745569775378794,
-    "vs_QQQ_120d": -0.5134460463087944,
-    "vs_QQQ_252d": -0.806439651006081,
+    "vs_QQQ_120d": -0.5134461265791994,
+    "vs_QQQ_252d": -0.8064395445274839,
     "vs_ind_20d": -0.11729343593544583,
     "vs_ind_60d": -0.5448826523043366,
     "vs_ind_120d": -0.5267662682657361,
@@ -12936,7 +13163,7 @@
     "vs_theme_20d": -0.1498009082643348,
     "vs_theme_60d": -0.38219951499888705,
     "vs_theme_120d": -0.48563200113576016,
-    "vs_theme_252d": -0.9243110216499116
+    "vs_theme_252d": -0.9243110172239497
    },
    "technical_detail": {
     "dist_ma20": -0.029483721287491105,
@@ -12948,7 +13175,7 @@
     "breakout": false
    },
    "vol_63": 0.9334598839229302,
-   "beta": 3.3082316166683374,
+   "beta": 3.3082282439677275,
    "downside_risk": 0.8173012988589885,
    "coverage": 1.0,
    "entry": {
@@ -12999,7 +13226,35 @@
       "direction": -1,
       "magnitude": 35,
       "duration": "short",
+      "title": "Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. - The Motley Fool",
+      "published": "2026-12-04",
+      "age_days": 28,
+      "priced_in": 54,
+      "effective": -0.3
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": -1,
+      "magnitude": 35,
+      "duration": "short",
       "title": "Oklo Just Sank 9% Despite a Buy Rating From Bank of America, Which Cut Its Price Target in Half. The Nuclear Stock Is Now Down 71% This Year - 24/7 Wall St.",
+      "published": "2026-12-04",
+      "age_days": 28,
+      "priced_in": 54,
+      "effective": -0.3
+     },
+     {
+      "categories": [
+       "analyst_revision"
+      ],
+      "category": "analyst_revision",
+      "direction": -1,
+      "magnitude": 35,
+      "duration": "short",
+      "title": "Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. - The Globe and Mail",
       "published": "2026-12-04",
       "age_days": 28,
       "priced_in": 54,
@@ -13015,7 +13270,7 @@
       "duration": "long",
       "title": "Oklo (OKLO) Stock May Be Below Fair Value As Isotope Plans Expand - Yahoo Finance",
       "published": "2026-12-30",
-      "age_days": 1,
+      "age_days": 2,
       "priced_in": null,
       "effective": 0.0
      },
@@ -13035,7 +13290,7 @@
      }
     ],
     "news_count": 39,
-    "key_catalyst": "analyst_revision（-，已反映 54%）：Oklo Just Sank 9% Despite a Buy Rating From Bank of America, Which Cut Its Price Target in Half. The Nuclear Stock Is Now Down 71% This Year - 24/7 Wall St.",
+    "key_catalyst": "analyst_revision（-，已反映 54%）：Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. - The Motley Fool",
     "method": "keyword rules（確定性）；LLM 只做解讀不改分數"
    },
    "positioning": {
@@ -13059,7 +13314,7 @@
     "thesis_invalidation": "收盤跌破 Zone 3 下緣 12.9；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
     "bull_thesis": "低檔分數 100、產業動能 96、財報加速 94",
     "bear_thesis": "估值 0、技術 1、動能排名 2",
-    "key_catalyst": "analyst_revision（-，已反映 54%）：Oklo Just Sank 9% Despite a Buy Rating From Bank of America, Which Cut Its Price Target in Half. The Nuclear Stock Is Now Down 71% This Year - 24/7 Wall St."
+    "key_catalyst": "analyst_revision（-，已反映 54%）：Bank of America Just Cut Its Oklo Price Target by 50%. Here's Why It Still Rates the Nuclear Stock a Buy. - The Motley Fool"
    },
    "batch_rank": 48,
    "rotation_view": {
@@ -13140,7 +13395,7 @@
     "confirmations": []
    },
    "risk_detail": {
-    "price_risk": 52.001725134124484,
+    "price_risk": 52.00172513412453,
     "fundamental_uncertainty": {
      "score": 10,
      "evidence": [
@@ -13168,7 +13423,7 @@
     "positioning": null,
     "catalyst": null,
     "low_entry": 100.0,
-    "price_risk": 52.001725134124484,
+    "price_risk": 52.00172513412453,
     "fundamental_uncertainty": 10,
     "earnings": 31.8,
     "ai": 45.0,
@@ -13185,12 +13440,12 @@
     "60d": -0.3027443900884611,
     "120d": -0.36604730256311657,
     "252d": -0.01252543711056664,
-    "756d": 0.051211075122032934
+    "756d": 0.05121128252236562
    },
    "low_entry": {
     "in_zone": true,
     "dd_52w": -0.508575319751159,
-    "ret_3y": 0.051211075122032934,
+    "ret_3y": 0.05121128252236562,
     "score": 100.0,
     "long_term_broken": false
    },
@@ -13210,7 +13465,7 @@
     "vs_theme_20d": -0.0014787224731839695,
     "vs_theme_60d": -0.058442115072339845,
     "vs_theme_120d": -0.30066672707393116,
-    "vs_theme_252d": -0.6061869125136607
+    "vs_theme_252d": -0.6061869342788638
    },
    "technical_detail": {
     "dist_ma20": 0.0005538505703528429,
@@ -13221,8 +13476,8 @@
     "up_volume_ratio": 0.5170187642455587,
     "breakout": false
    },
-   "vol_63": 0.5034466748029757,
-   "beta": 0.7895773561560655,
+   "vol_63": 0.5034466748029758,
+   "beta": 0.7895773561560678,
    "downside_risk": 0.508575319751159,
    "coverage": 0.94,
    "entry": {
@@ -13305,10 +13560,10 @@
    "theme": "AI Compute",
    "sub_theme": "CPU / foundry",
    "valuation_class": "D",
-   "opportunity": 25.0,
+   "opportunity": 25.1,
    "opportunity_detail": {
-    "score": 25.0,
-    "raw": 25.0,
+    "score": 25.1,
+    "raw": 25.1,
     "penalty": 0.0,
     "coverage": 1.0,
     "components_used": [
@@ -13389,7 +13644,7 @@
     "earnings_acceleration": 55.3,
     "valuation": 14.6,
     "positioning": 69.2,
-    "catalyst": 12.3,
+    "catalyst": 12.8,
     "low_entry": 100.0,
     "price_risk": 100.0,
     "fundamental_uncertainty": 10,
@@ -13424,16 +13679,16 @@
     "vs_SPY_252d": 0.42380440992371127,
     "vs_QQQ_20d": -0.07843599756649566,
     "vs_QQQ_60d": -0.38013795449511756,
-    "vs_QQQ_120d": -0.3950398108555061,
-    "vs_QQQ_252d": 0.4133922103954697,
-    "vs_ind_20d": -0.03164265453783388,
-    "vs_ind_60d": -0.19003549013715482,
+    "vs_QQQ_120d": -0.3950398911259111,
+    "vs_QQQ_252d": 0.41339231687406675,
+    "vs_ind_20d": -0.03164259073123521,
+    "vs_ind_60d": -0.19003555629765523,
     "vs_ind_120d": -0.19986399003366306,
     "vs_ind_252d": 0.29845989836965137,
     "vs_theme_20d": -0.08034349246934279,
     "vs_theme_60d": -0.1979770022839793,
-    "vs_theme_120d": -0.2935989682822977,
-    "vs_theme_252d": -0.027983070450751213
+    "vs_theme_120d": -0.29359896021927123,
+    "vs_theme_252d": -0.027983092157710776
    },
    "technical_detail": {
     "dist_ma20": -0.0185870866076,
@@ -13444,8 +13699,8 @@
     "up_volume_ratio": 0.505449542156414,
     "breakout": false
    },
-   "vol_63": 0.95246573796179,
-   "beta": 3.109882220637481,
+   "vol_63": 0.9524657379617892,
+   "beta": 3.1098787891601694,
    "downside_risk": 0.6060735100324317,
    "coverage": 1.0,
    "entry": {
@@ -13486,7 +13741,7 @@
     }
    },
    "catalyst": {
-    "score": 12.3,
+    "score": 12.8,
     "events": [
      {
       "categories": [
@@ -13498,9 +13753,9 @@
       "duration": "medium",
       "title": "Missed Intel (INTC)'s Run? What Holders Had To Believe - Yahoo Finance",
       "published": "2026-12-30",
-      "age_days": 1,
+      "age_days": 2,
       "priced_in": 7,
-      "effective": -62.3
+      "effective": -59.5
      },
      {
       "categories": [
@@ -13575,20 +13830,6 @@
      },
      {
       "categories": [
-       "capacity_expansion"
-      ],
-      "category": "capacity_expansion",
-      "direction": 0,
-      "magnitude": 27,
-      "duration": "long",
-      "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity - Yahoo Finance",
-      "published": "2026-12-16",
-      "age_days": 16,
-      "priced_in": null,
-      "effective": 0.0
-     },
-     {
-      "categories": [
        "major_customer"
       ],
       "category": "major_customer",
@@ -13618,15 +13859,15 @@
    "sec_valuation": null,
    "shock": null,
    "holding": null,
-   "expected_excess_60d": -0.0375,
+   "expected_excess_60d": -0.03735,
    "narrative": {
     "why_now": "長線贏家（3 年 +11%）已自 52 週高點回落 61%，落入低檔布局區。低檔分數 100。",
     "why_not_chase": "估值分數僅 15",
-    "key_risk": "技術 4、動能排名 9、催化 12",
+    "key_risk": "技術 4、動能排名 9、催化 13",
     "attractive_price": "50.65–52.04（1 ATR）起開始有吸引力",
     "thesis_invalidation": "收盤跌破 Zone 3 下緣 47.07；相對強度跌破 30（跑輸同業與大盤）；營收成長由加速轉為減速且 EPS 預估下修 >5%",
     "bull_thesis": "低檔分數 100",
-    "bear_thesis": "技術 4、動能排名 9、催化 12",
+    "bear_thesis": "技術 4、動能排名 9、催化 13",
     "key_catalyst": "earnings（-，已反映 7%）：Missed Intel (INTC)'s Run? What Holders Had To Believe - Yahoo Finance"
    },
    "batch_rank": 50,
@@ -13643,35 +13884,35 @@
  ],
  "rotations": [],
  "target_weights": {
-  "3653.TW": 0.0887,
-  "MSI": 0.083,
-  "CTSH": 0.0818,
-  "VRSN": 0.0613,
-  "2395.TW": 0.0555,
-  "ACN": 0.0545,
+  "3653.TW": 0.0886,
+  "MSI": 0.0829,
+  "CTSH": 0.0817,
+  "VRSN": 0.0612,
+  "2395.TW": 0.0554,
+  "ACN": 0.0544,
   "3443.TW": 0.05,
   "AVGO": 0.05,
-  "P": 0.0461,
-  "VRT": 0.0421,
-  "BE": 0.039,
+  "P": 0.044,
+  "VRT": 0.0426,
+  "BE": 0.0416,
   "RMBS": 0.038,
   "CRDO": 0.0349,
-  "2379.TW": 0.0342,
+  "2379.TW": 0.0341,
   "VST": 0.0323,
   "3529.TWO": 0.0321,
-  "2368.TW": 0.0226,
+  "2368.TW": 0.0225,
   "6274.TWO": 0.0177,
   "2360.TW": 0.0126,
   "2327.TW": 0.0124
  },
  "theme_exposure": {
-  "Cooling / Power Infrastructure": 0.1308,
-  "AI Data Center Power": 0.127,
-  "Software / AI Platform": 0.2368,
-  "Other": 0.2368,
+  "Cooling / Power Infrastructure": 0.1312,
+  "AI Data Center Power": 0.1298,
+  "Software / AI Platform": 0.2354,
+  "Other": 0.2354,
   "AI Semiconductors": 0.1,
   "Memory / Storage": 0.038,
-  "AI Networking / Optical": 0.0752,
+  "AI Networking / Optical": 0.0751,
   "Nuclear": 0.0323
  },
  "theme_cap": 0.35,
